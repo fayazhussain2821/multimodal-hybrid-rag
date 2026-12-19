@@ -1,0 +1,50 @@
+"""Connect to Qdrant and create our collection. Every search method uses this file."""
+
+import json
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+from qdrant_client import QdrantClient, models
+
+CHUNKS = Path("data/mmdocrag/chunks.jsonl")
+COLLECTION = "mmdocrag_chunks"
+
+# One chunk can have several vectors, each with its own name.
+BM25_VECTOR = "bm25"
+DENSE_VECTOR = "bge_m3"  # stays empty until the next step
+
+
+def get_client():
+    load_dotenv()
+    return QdrantClient(
+        url=os.environ["QDRANT_URL"], api_key=os.environ["QDRANT_API_KEY"], timeout=60
+    )
+
+
+def load_chunks():
+    with CHUNKS.open(encoding="utf-8") as file:
+        return [json.loads(line) for line in file]
+
+
+def create_collection(client):
+    """Delete the old collection, if there is one, and create an empty one."""
+    if client.collection_exists(COLLECTION):
+        client.delete_collection(COLLECTION)
+    client.create_collection(
+        COLLECTION,
+        # Modifier.IDF: Qdrant works out how rare each word is, which BM25 needs.
+        sparse_vectors_config={BM25_VECTOR: models.SparseVectorParams(modifier=models.Modifier.IDF)},
+        vectors_config={DENSE_VECTOR: models.VectorParams(size=1024, distance=models.Distance.COSINE)},
+    )
+    # Needed to filter by PDF.
+    client.create_payload_index(
+        COLLECTION, "doc_name", models.PayloadSchemaType.KEYWORD, wait=True
+    )
+
+
+def only_document(doc_name):
+    """A filter that searches inside one PDF."""
+    return models.Filter(
+        must=[models.FieldCondition(key="doc_name", match=models.MatchValue(value=doc_name))]
+    )
