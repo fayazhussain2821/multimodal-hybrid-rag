@@ -44,14 +44,14 @@ def likely_range(differences):
 
 
 def print_differences(name_a, name_b, a, b):
-    print(f"  {'':<12}{name_a:>12}{name_b:>12}{'change':>10}   95% range of the change")
+    print(f"  {'':<12}{name_a:>15}{name_b:>15}{'change':>10}   95% range of the change")
     for metric in a[0]["scores"]:
         scores_a, scores_b = column(a, metric), column(b, metric)
         change = scores_b - scores_a
         low, high = likely_range(change)
         verdict = "could be luck" if low <= 0 <= high else "clear difference"
         print(
-            f"  {metric:<12}{scores_a.mean():>12.1%}{scores_b.mean():>12.1%}"
+            f"  {metric:<12}{scores_a.mean():>15.1%}{scores_b.mean():>15.1%}"
             f"{100 * change.mean():>+10.1f}   {100 * low:+.1f} to {100 * high:+.1f}  ({verdict})"
         )
 
@@ -67,11 +67,11 @@ def print_overlap(name_a, name_b, a, b):
     domains = np.array([q["domain"] for q in a])
     groups = {"ALL QUESTIONS": domains != ""} | {d: domains == d for d in sorted(set(domains))}
 
-    print(f"\n  {'Correct page in the top 5':<32}{'both':>6}{'only ' + name_a:>17}{'only ' + name_b:>17}{'neither':>9}")
+    print(f"\n  {'Correct page in the top 5':<32}{'both':>6}{'only ' + name_a:>20}{'only ' + name_b:>20}{'neither':>9}")
     for label, group in groups.items():
         counts = [hit_a & hit_b, hit_a & ~hit_b, ~hit_a & hit_b, ~hit_a & ~hit_b]
         both, only_a, only_b, neither = [int((count & group).sum()) for count in counts]
-        print(f"  {label:<32}{both:>6}{only_a:>17}{only_b:>17}{neither:>9}")
+        print(f"  {label:<32}{both:>6}{only_a:>20}{only_b:>20}{neither:>9}")
     print(f"\n  At least one of the two is right: {(hit_a | hit_b).mean():.1%}")
 
     for name, wins in ((name_a, hit_a & ~hit_b), (name_b, hit_b & ~hit_a)):

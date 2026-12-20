@@ -8,7 +8,8 @@ from dotenv import load_dotenv
 from qdrant_client import QdrantClient, models
 
 CHUNKS = Path("data/mmdocrag/chunks.jsonl")
-COLLECTION = "mmdocrag_chunks"
+COLLECTION = "mmdocrag_chunks"  # one point per text chunk
+PAGES_COLLECTION = "mmdocrag_pages"  # one point per page image
 
 # One chunk can have several vectors, each with its own name.
 BM25_VECTOR = "bm25"

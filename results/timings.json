@@ -1,0 +1,3 @@
+{
+  "reranker": {"model": "BAAI/bge-reranker-v2-m3", "gpu": "Colab T4", "pairs": 6538, "seconds": 542}
+}
