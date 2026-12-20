@@ -102,12 +102,12 @@ def search(client, questions, inside_document=False, limit=50):
             using=BM25_VECTOR,
             filter=only_document(q["doc_name"]) if inside_document else None,
             limit=limit,
-            with_payload=["doc_name", "page_id"],
+            with_payload=["chunk_id", "doc_name", "page_id"],
         )
         for q in questions
     ]
     responses = client.query_batch_points(COLLECTION, requests=requests)
-    return [[point.payload for point in response.points] for response in responses]
+    return [[{**p.payload, "score": p.score} for p in response.points] for response in responses]
 
 
 # --------------------------------------------------------------
