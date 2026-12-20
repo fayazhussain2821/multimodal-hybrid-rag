@@ -10,16 +10,21 @@ from qdrant_client import QdrantClient, models
 CHUNKS = Path("data/mmdocrag/chunks.jsonl")
 COLLECTION = "mmdocrag_chunks"  # one point per text chunk
 PAGES_COLLECTION = "mmdocrag_pages"  # one point per page image
+COLQWEN2_COLLECTION = "mmdocrag_pages_colqwen2"  # one point per page, with many vectors each
 
 # One chunk can have several vectors, each with its own name.
 BM25_VECTOR = "bm25"
 DENSE_VECTOR = "bge_m3"  # stays empty until the next step
 
 
-def get_client():
+def get_client(fast_upload=False):
+    """fast_upload sends vectors as binary data (gRPC), which is much smaller than text."""
     load_dotenv()
     return QdrantClient(
-        url=os.environ["QDRANT_URL"], api_key=os.environ["QDRANT_API_KEY"], timeout=60
+        url=os.environ["QDRANT_URL"],
+        api_key=os.environ["QDRANT_API_KEY"],
+        timeout=60,
+        prefer_grpc=fast_upload,
     )
 
 

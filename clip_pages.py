@@ -102,6 +102,14 @@ def search(client, questions, question_vectors, inside_document=False, limit=50)
 # Part 4: Run it and score it
 # --------------------------------------------------------------
 
+
+def evaluate_pages(method, setting, questions, results):
+    """The normal scores, plus the PDF that no text search can read."""
+    scores = evaluate(method, setting, questions, [chunks_to_pages(r) for r in results])
+    scanned = [s["hit@5"] for q, s in zip(questions, scores) if q["doc_name"] == SCANNED_PDF]
+    print(f"  Scanned PDF: correct page in the top 5 for {sum(scanned):.0f} of {len(scanned)}")
+
+
 if __name__ == "__main__":
     client = get_client()
     questions = load_questions()
@@ -112,6 +120,4 @@ if __name__ == "__main__":
 
     for setting, inside_document in [("all_documents", False), ("inside_document", True)]:
         results = search(client, questions, question_vectors, inside_document)
-        scores = evaluate("clip", setting, questions, [chunks_to_pages(r) for r in results])
-        scanned = [s["hit@5"] for q, s in zip(questions, scores) if q["doc_name"] == SCANNED_PDF]
-        print(f"  Scanned PDF: correct page in the top 5 for {sum(scanned):.0f} of {len(scanned)}")
+        evaluate_pages("clip", setting, questions, results)
