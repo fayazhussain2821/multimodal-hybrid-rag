@@ -6,13 +6,11 @@ remembers its PDF and page. That lets us cite the source and check the answer ke
 
 import json
 import statistics
-from pathlib import Path
 
 import pymupdf
 
-QUESTIONS = Path("data/mmdocrag/questions_10pdfs.jsonl")
-PDF_DIR = Path("data/mmdocrag/pdfs")
-CHUNKS = Path("data/mmdocrag/chunks.jsonl")
+from utils.pdf_sets import PDF_DIR, QUESTIONS
+from utils.vector_db import CHUNKS
 
 CHUNK_WORDS = 200  # longest chunk
 OVERLAP_WORDS = 40  # words repeated in the next chunk, so a sentence cut in two is not lost
@@ -97,8 +95,7 @@ if __name__ == "__main__":
     print("Pages with text:", len({(chunk["doc_name"], chunk["page_id"]) for chunk in chunks}))
     print("Words per chunk: median", round(statistics.median(lengths)), "| longest", max(lengths))
 
-    # The Costco balance sheet: the gold table from the example in Step 2.
-    example = next(c for c in chunks if c["doc_name"] == "COSTCO_2021_10K" and c["page_id"] == 37)
+    example = chunks[len(chunks) // 2]  # any chunk, to see what one looks like
     print(f"\n--- {example['chunk_id']} ---\n{example['text'][:600]}...")
 
     show_ceiling(chunks)

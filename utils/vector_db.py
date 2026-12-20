@@ -2,15 +2,16 @@
 
 import json
 import os
-from pathlib import Path
 
 from dotenv import load_dotenv
 from qdrant_client import QdrantClient, models
 
-CHUNKS = Path("data/mmdocrag/chunks.jsonl")
-COLLECTION = "mmdocrag_chunks"  # one point per text chunk
-PAGES_COLLECTION = "mmdocrag_pages"  # one point per page image
-COLQWEN2_COLLECTION = "mmdocrag_pages_colqwen2"  # one point per page, with many vectors each
+from utils.pdf_sets import DATA_DIR, SUFFIX
+
+CHUNKS = DATA_DIR / "chunks.jsonl"
+COLLECTION = f"mmdocrag_chunks{SUFFIX}"  # one point per text chunk
+PAGES_COLLECTION = f"mmdocrag_pages{SUFFIX}"  # one point per page image
+COLQWEN2_COLLECTION = f"mmdocrag_pages_colqwen2{SUFFIX}"  # one point per page, with many vectors each
 
 # One chunk can have several vectors, each with its own name.
 BM25_VECTOR = "bm25"

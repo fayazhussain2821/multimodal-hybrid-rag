@@ -1,10 +1,9 @@
 """Score a search method. Every method uses this file, so the comparison is fair."""
 
 import json
-from pathlib import Path
 
-QUESTIONS = Path("data/mmdocrag/questions_10pdfs.jsonl")
-RESULTS_DIR = Path("results")
+from utils.pdf_sets import QUESTIONS, RESULTS_DIR
+
 TOP_K = 5
 
 

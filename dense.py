@@ -9,15 +9,14 @@ gives us one file of vectors. This script only stores and searches them.
     uv run dense.py
 """
 
-from pathlib import Path
-
 import numpy as np
 from qdrant_client import models
 
 from utils.evaluation import chunks_to_pages, evaluate, load_questions
+from utils.pdf_sets import DATA_DIR
 from utils.vector_db import COLLECTION, DENSE_VECTOR, get_client, load_chunks, only_document
 
-EMBEDDINGS = Path("data/mmdocrag/bge_m3.npz")
+EMBEDDINGS = DATA_DIR / "bge_m3.npz"
 BATCH = 128
 
 

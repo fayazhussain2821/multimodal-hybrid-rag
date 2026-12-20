@@ -12,16 +12,16 @@ The model runs on a free Colab GPU (notebooks/reranker.ipynb).
 
 import json
 import sys
-from pathlib import Path
 
 import bm25
 import dense
 from hybrid import rrf
 from utils.evaluation import chunks_to_pages, evaluate, load_questions
+from utils.pdf_sets import DATA_DIR
 from utils.vector_db import get_client, load_chunks
 
-PAIRS = Path("data/mmdocrag/rerank_pairs.jsonl")
-SCORES = Path("data/mmdocrag/rerank_scores.jsonl")
+PAIRS = DATA_DIR / "rerank_pairs.jsonl"
+SCORES = DATA_DIR / "rerank_scores.jsonl"
 DEPTH = 20  # how many chunks the reranker reads for each question
 
 

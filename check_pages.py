@@ -7,12 +7,10 @@ the page before page_id, page_id itself, or the page after.
 
 import json
 import re
-from pathlib import Path
 
 import pymupdf
 
-QUESTIONS = Path("data/mmdocrag/questions_10pdfs.jsonl")
-PDF_DIR = Path("data/mmdocrag/pdfs")
+from utils.pdf_sets import PDF_DIR, QUESTIONS
 
 
 def words(text):

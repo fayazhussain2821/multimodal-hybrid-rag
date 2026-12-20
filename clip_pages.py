@@ -9,19 +9,16 @@ own collection in Qdrant, because here one point is a page and not a text chunk.
     uv run clip_pages.py
 """
 
-from pathlib import Path
-
 import numpy as np
 import pymupdf
 from qdrant_client import models
 
 from utils.evaluation import chunks_to_pages, evaluate, load_questions
+from utils.pdf_sets import DATA_DIR, PDF_DIR, SCANNED_PDFS
 from utils.vector_db import PAGES_COLLECTION, get_client, only_document
 
-EMBEDDINGS = Path("data/mmdocrag/clip_pages.npz")
-PDF_DIR = Path("data/mmdocrag/pdfs")
+EMBEDDINGS = DATA_DIR / "clip_pages.npz"
 CLIP_VECTOR = "clip"
-SCANNED_PDF = "finalmediafindingspdf-141228031149-conversion-gate02_95"
 
 
 # --------------------------------------------------------------
@@ -104,10 +101,10 @@ def search(client, questions, question_vectors, inside_document=False, limit=50)
 
 
 def evaluate_pages(method, setting, questions, results):
-    """The normal scores, plus the PDF that no text search can read."""
+    """The normal scores, plus the PDFs that no text search can read."""
     scores = evaluate(method, setting, questions, [chunks_to_pages(r) for r in results])
-    scanned = [s["hit@5"] for q, s in zip(questions, scores) if q["doc_name"] == SCANNED_PDF]
-    print(f"  Scanned PDF: correct page in the top 5 for {sum(scanned):.0f} of {len(scanned)}")
+    scanned = [s["hit@5"] for q, s in zip(questions, scores) if q["doc_name"] in SCANNED_PDFS]
+    print(f"  Scanned PDFs: correct page in the top 5 for {sum(scanned):.0f} of {len(scanned)}")
 
 
 if __name__ == "__main__":

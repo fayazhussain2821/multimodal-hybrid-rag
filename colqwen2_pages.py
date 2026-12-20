@@ -11,16 +11,16 @@ these best matches are added up. So "liabilities" can match one exact row of a t
 """
 
 import sys
-from pathlib import Path
 
 import numpy as np
 from qdrant_client import models
 
 from clip_pages import evaluate_pages, list_pages
 from utils.evaluation import load_questions
+from utils.pdf_sets import DATA_DIR
 from utils.vector_db import COLQWEN2_COLLECTION, get_client, only_document
 
-EMBEDDINGS = Path("data/mmdocrag/colqwen2_pages.npz")
+EMBEDDINGS = DATA_DIR / "colqwen2_pages.npz"
 COLQWEN2_VECTOR = "colqwen2"
 BATCH = 8  # pages or questions per request; one page is already about 750 vectors
 
@@ -64,7 +64,7 @@ def build_index(client, pages, page_vectors):
                 multivector_config=models.MultiVectorConfig(
                     comparator=models.MultiVectorComparator.MAX_SIM
                 ),
-                # m=0 turns the HNSW search index off. With 453 pages we can compare them all.
+                # m=0 turns the HNSW search index off. With a few hundred pages we can compare them all.
                 hnsw_config=models.HnswConfigDiff(m=0),
             )
         },

@@ -12,7 +12,7 @@ import json
 
 import numpy as np
 
-from utils.evaluation import RESULTS_DIR
+from utils.pdf_sets import RESULTS_DIR
 
 SAMPLES = 10_000
 EXAMPLES = 3
