@@ -1,11 +1,15 @@
 """Step 15: are the answers really correct? A second model judges them.
 
 Reading 644 answers by hand takes too long, so an open model (Phi-4) compares every
-answer with the correct one. But a judge can be wrong too. So you first label 50
+answer with the correct one. But a judge can be wrong too. So you first label some
 answers yourself (label_answers.py), and we only trust the judge if it agrees with you.
 
-You and the judge follow the same RULES, and both see only the question, the correct
+You and the judge follow the same rules, and both see only the question, the correct
 answer and the model's answer. Neither can see which setup wrote the answer.
+
+Round 1 used three labels: correct, partly, wrong. The judge failed (kappa 0.29), mostly
+because "partly" was too vague. Its labels and verdicts are still in results/.
+Round 2 has two labels, clearer rules, and 40 new answers to test the judge on.
 
     uv run judge.py --prepare    write the prompts for notebooks/judge.ipynb
     uv run judge.py              compare the judge with you, then show the results
@@ -22,22 +26,35 @@ from compare import likely_range
 from utils.evaluation import load_questions
 from utils.pdf_sets import DATA_DIR, RESULTS_DIR, SCANNED_PDFS
 
-LABELS = ["correct", "partly", "wrong"]
-LABEL_COUNT = 50  # how many answers you label by hand
+ROUND = 2
+LABELS = ["correct", "not correct"]
+LABEL_COUNT = 40  # how many answers you label by hand
 
 RULES = """\
-correct  It says the same as the correct answer, with every important part. Another
-         unit, format or normal rounding is fine: "$21,365 million" is the same as
-         "$21.365 billion". Extra details are fine if they don't contradict the
-         correct answer.
-partly   The main point is right, but an important part is missing, or one part
-         contradicts the correct answer.
-wrong    The main point is missing or contradicts the correct answer."""
+An answer is "correct" only if all three are true:
+1. It answers the question, and its main point is the same as in the correct answer.
+2. It has every number, name or part that the question asks for, and they are right.
+3. Nothing in it contradicts the correct answer.
+Otherwise it is "not correct". There is no "partly": one wrong number, a wrong
+direction (up instead of down) or a missing part makes the answer not correct.
+
+These differences are fine:
+- other words, another number format, or normal rounding
+- another unit for the same amount, or a unit that the correct answer left out
+- extra details that the correct answer does not mention"""
+
+EXAMPLES = """\
+- Correct answer "$2,400 million", given answer "$2.4 billion": correct (same amount)
+- Correct answer "$2,400", given answer "$2,400 million": correct (the unit was left out)
+- Correct answer "It rose from 10% to 15%", given answer "It fell from 10% to 15%": not correct (wrong direction)
+- Correct answer "62% said yes, 30% said no", given answer "62% said yes": not correct (a part is missing)"""
 
 PROMPT = """You check answers to questions about documents. Compare the given answer with the correct answer. Trust the correct answer, even if you believe something else.
 
-Choose one verdict:
 {rules}
+
+Examples:
+{examples}
 
 Question: {question}
 
@@ -46,11 +63,11 @@ Correct answer: {correct_answer}
 Given answer: {answer}
 
 First explain your decision in one short sentence. Then write on a new line:
-Verdict: correct, partly or wrong"""
+Verdict: correct or not correct"""
 
-# We set these limits before seeing any verdict. Below them, we do not use the judge.
-MIN_AGREEMENT = 0.80  # same decision as you on "correct" or "not correct"
-MIN_KAPPA = 0.60  # agreement on all three labels, after removing lucky agreement
+# The same limits as in round 1. Below them, we do not use the judge.
+MIN_AGREEMENT = 0.80  # how often it gives the same label as you
+MIN_KAPPA = 0.60  # the same, after removing lucky agreement
 
 
 # --------------------------------------------------------------
@@ -70,7 +87,7 @@ def answer_id(row):
 
 
 def load_rows(model):
-    """All answers. NOT FOUND needs no judge: every question has an answer, so it is wrong."""
+    """All answers. NOT FOUND needs no judge: every question has an answer, so it is not correct."""
     path = RESULTS_DIR / f"answers_{model}.json"
     if not path.exists():
         raise SystemExit(f"{path} is missing. Run answers.py first.")
@@ -86,6 +103,7 @@ def write_prompts(rows, path):
         for row in rows:
             prompt = PROMPT.format(
                 rules=RULES,
+                examples=EXAMPLES,
                 question=row["question"],
                 correct_answer=row["correct_answer"],
                 answer=clean(row["answer"]),
@@ -101,8 +119,10 @@ def write_prompts(rows, path):
 
 def read_verdict(reply):
     """The last "Verdict: ..." in the reply, or None if the judge did not give one."""
-    found = re.findall(r"verdict:\W*(correct|partly|wrong)\b", reply.lower())
-    return found[-1] if found else None
+    found = re.findall(r"verdict:\W*(not correct|incorrect|correct)\b", reply.lower())
+    if not found:
+        return None
+    return "correct" if found[-1] == "correct" else "not correct"
 
 
 def load_lines(path):
@@ -121,12 +141,12 @@ def add_verdicts(rows, path):
     unclear = []
     for row in rows:
         row["judge_reply"] = replies.get(row["id"])
-        row["verdict"] = "wrong" if row["refused"] else read_verdict(row["judge_reply"])
+        row["verdict"] = "not correct" if row["refused"] else read_verdict(row["judge_reply"])
         if row["verdict"] is None:
             unclear.append(row["id"])
-            row["verdict"] = "wrong"  # the careful choice: never count an unclear answer as correct
+            row["verdict"] = "not correct"  # the careful choice: never count an unclear answer as correct
     print(f"Verdicts: {len(to_judge)} from the judge, {len(rows) - len(to_judge)} NOT FOUND")
-    print(f"Replies without a clear verdict (counted as wrong): {len(unclear)} {unclear[:5]}")
+    print(f"Replies without a clear verdict (counted as not correct): {len(unclear)} {unclear[:5]}")
 
 
 # --------------------------------------------------------------
@@ -146,20 +166,20 @@ def check_judge(rows, human_labels):
     verdicts = {row["id"]: row["verdict"] for row in rows}
     yours = [label["label"] for label in human_labels]
     judges = [verdicts[label["id"]] for label in human_labels]
-    both_correct = np.mean([(a == "correct") == (b == "correct") for a, b in zip(yours, judges)])
+    agreement = float(np.mean([a == b for a, b in zip(yours, judges, strict=True)]))
     score = kappa(yours, judges)
 
     print(f"\n=== You and the judge, on {len(yours)} answers ===")
-    print(f"  {'':<14}" + "".join(f"{'judge: ' + label:>16}" for label in LABELS))
+    print(f"  {'':<18}" + "".join(f"{'judge: ' + label:>20}" for label in LABELS))
     for mine in LABELS:
         counts = [sum(a == mine and b == label for a, b in zip(yours, judges)) for label in LABELS]
-        print(f"  {'you: ' + mine:<14}" + "".join(f"{count:>16}" for count in counts))
-    print(f"\n  Same decision on correct / not correct: {both_correct:.0%}  (we need {MIN_AGREEMENT:.0%})")
-    print(f"  Kappa, all three labels:                {score:.2f} (we need {MIN_KAPPA:.2f})")
-    print(f"  Share of correct answers:               you {yours.count('correct') / len(yours):.0%}, ", end="")
+        print(f"  {'you: ' + mine:<18}" + "".join(f"{count:>20}" for count in counts))
+    print(f"\n  Same label:                {agreement:.0%}  (we need {MIN_AGREEMENT:.0%})")
+    print(f"  Kappa:                     {score:.2f} (we need {MIN_KAPPA:.2f})")
+    print(f"  Share of correct answers:  you {yours.count('correct') / len(yours):.0%}, ", end="")
     print(f"judge {judges.count('correct') / len(judges):.0%}")
 
-    trusted = bool(both_correct >= MIN_AGREEMENT and score >= MIN_KAPPA)
+    trusted = bool(agreement >= MIN_AGREEMENT and score >= MIN_KAPPA)
     print(f"  -> {'We can use this judge.' if trusted else 'Do NOT use this judge yet.'}")
 
     print("\n  Where you disagree:")
@@ -171,8 +191,8 @@ def check_judge(rows, human_labels):
             print(f"    Question: {row['question'][:200]}")
             print(f"    Correct:  {row['correct_answer'][:200]}")
             print(f"    Answer:   {clean(row['answer'])[:300]}")
-            print(f"    Judge:    {(row['judge_reply'] or '').strip()[:300]}")
-    return {"answers": len(yours), "agreement": float(both_correct), "kappa": float(score), "trusted": trusted}
+            print(f"    Judge:    {(row['judge_reply'] or '').strip()}")
+    return {"answers": len(yours), "agreement": agreement, "kappa": float(score), "trusted": trusted}
 
 
 # --------------------------------------------------------------
@@ -189,10 +209,10 @@ def show_results(rows, questions):
     }
 
     print(f"\n=== Are the answers correct? {len(questions)} questions ===")
-    print(f"  {'setup':<14}" + "".join(f"{label:>10}" for label in LABELS) + f"{'readable':>12}{'scanned':>10}")
+    print(f"  {'setup':<14}" + "".join(f"{label:>13}" for label in LABELS) + f"{'readable':>12}{'scanned':>10}")
     for setup in SETUPS:
         verdicts = [row["verdict"] for row in rows if row["setup"] == setup]
-        shares = "".join(f"{verdicts.count(label) / len(verdicts):>10.1%}" for label in LABELS)
+        shares = "".join(f"{verdicts.count(label) / len(verdicts):>13.1%}" for label in LABELS)
         hits = [f"{correct[setup][group].sum():.0f}/{group.sum()}" for group in (~scanned, scanned)]
         print(f"  {setup:<14}{shares}{hits[0]:>12}{hits[1]:>10}")
 
@@ -217,11 +237,11 @@ def main():
 
     rows = load_rows(args.model)
     if args.prepare:
-        write_prompts([row for row in rows if not row["refused"]], DATA_DIR / "judge_prompts.jsonl")
+        write_prompts([row for row in rows if not row["refused"]], DATA_DIR / f"judge_prompts_{ROUND}.jsonl")
         return
 
-    verdicts = DATA_DIR / f"verdicts_{args.judge}.jsonl"
-    labels = RESULTS_DIR / f"human_labels_{args.model}.jsonl"
+    verdicts = DATA_DIR / f"verdicts_{args.judge}_{ROUND}.jsonl"
+    labels = RESULTS_DIR / f"human_labels_{args.model}_{ROUND}.jsonl"
     for path, step in [(labels, "Run label_answers.py first."), (verdicts, "Run notebooks/judge.ipynb on Colab.")]:
         if not path.exists():
             raise SystemExit(f"{path} is missing. {step}")
@@ -237,7 +257,7 @@ def main():
         print("\n  The judge did not pass our check, so do not draw conclusions from this table.")
 
     report = {"model": args.model, "judge": args.judge, "agreement_with_human": agreement, "answers": rows}
-    path = RESULTS_DIR / f"judged_{args.model}_by_{args.judge}.json"
+    path = RESULTS_DIR / f"judged_{args.model}_by_{args.judge}_{ROUND}.json"
     path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
