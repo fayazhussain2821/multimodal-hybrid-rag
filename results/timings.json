@@ -1,3 +1,4 @@
 {
-  "reranker": {"model": "BAAI/bge-reranker-v2-m3", "gpu": "Colab T4", "pairs": 6538, "seconds": 542}
+  "reranker": {"model": "BAAI/bge-reranker-v2-m3", "gpu": "Colab T4", "pairs": 6538, "seconds": 542},
+  "colqwen2_pages": {"model": "vidore/colqwen2-v1.0-hf", "gpu": "Colab T4", "pages": 453, "questions": 161, "seconds": 1756}
 }

@@ -1,0 +1,6920 @@
+{
+  "method": "rerank_image",
+  "setting": "inside_document",
+  "overall": {
+    "hit@1": 0.7453416149068323,
+    "hit@5": 0.9565217391304348,
+    "recall@5": 0.8755693581780538,
+    "mrr@5": 0.8368530020703933
+  },
+  "by_domain": {
+    "Academic paper": {
+      "hit@1": 0.5757575757575758,
+      "hit@5": 0.8787878787878788,
+      "recall@5": 0.8484848484848485,
+      "mrr@5": 0.703030303030303
+    },
+    "Financial report": {
+      "hit@1": 0.7529411764705882,
+      "hit@5": 0.9647058823529412,
+      "recall@5": 0.8437254901960785,
+      "mrr@5": 0.8470588235294118
+    },
+    "Research report / Introduction": {
+      "hit@1": 0.8604651162790697,
+      "hit@5": 1.0,
+      "recall@5": 0.9593023255813954,
+      "mrr@5": 0.9193798449612403
+    }
+  },
+  "questions": [
+    {
+      "q_id": 0,
+      "question": "what is Long-term Debt to Total Liabilities for COSTCO in FY2021? Round your answer to two decimal places.",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          32
+        ],
+        [
+          "COSTCO_2021_10K",
+          37
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          37
+        ],
+        [
+          "COSTCO_2021_10K",
+          39
+        ],
+        [
+          "COSTCO_2021_10K",
+          35
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          38
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1,
+      "question": "According to the survry,  what's the absolute percent change of dem/lean dem respondents viewing China's growing military power a very serious threat from 2020 to 2021?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          19
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          21
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          21
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          14
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          4
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          16
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          20
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 30,
+      "question": "How many % of voters reactions are \"uneasy\" and \"excited\" about Trump's victory?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          7
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          11
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          12
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          8
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          10
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 31,
+      "question": "What is total liabilities for costco in FY 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          37
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          37
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          2
+        ],
+        [
+          "COSTCO_2021_10K",
+          18
+        ],
+        [
+          "COSTCO_2021_10K",
+          49
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 32,
+      "question": "what is current liabilities to total liabilities for COSTCO in FY2021? Round your answer to three decimal places.",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          37
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          37
+        ],
+        [
+          "COSTCO_2021_10K",
+          46
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          35
+        ],
+        [
+          "COSTCO_2021_10K",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 33,
+      "question": "Assume that in a survey conducted after July 2020, the percentage of Americans who believe China has done a \"good\" job dealing with the coronavirus outbreak increased by 10 percentage points, then what percentage of Americans would believe China has done a \"bad\" job (assuming the percentage of all the other options stays the same)?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          4
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          4
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          10
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          19
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          11
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          12
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 34,
+      "question": "Please list all countries whose power and influence respondents would like to see diminished in the results of this report on Questions Q41a-t.",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          14
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          15
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          16
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          14
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          15
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          4
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          10
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 44,
+      "question": "Assume that after July 2020, the percentage of Republicans who believe \"China is an enemy of the U.S.\" increased by 10 percentage points, while the percentage of Democrats remained the same.  What would be the difference in the percentage between Republicans and Democrats at that time?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          9
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          16
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          6
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          14
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          18
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 45,
+      "question": "What is the highest point of % of voters who say there was more mudslinging than in past elections?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          6
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          33
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          6
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          33
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          22
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          30
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          35
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 58,
+      "question": "which age group experienced the greatest change in the percentage holding an \"unfavorable\" opinion of China between 2005 and 2010?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          8
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          9
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          3
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          7
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          16
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 76,
+      "question": "What is common equity  for COSTCO in FY2021? ",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          32
+        ],
+        [
+          "COSTCO_2021_10K",
+          37
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          38
+        ],
+        [
+          "COSTCO_2021_10K",
+          37
+        ],
+        [
+          "COSTCO_2021_10K",
+          1
+        ],
+        [
+          "COSTCO_2021_10K",
+          35
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 90,
+      "question": "How many membership warehouses did COSTCO operate at 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          2
+        ],
+        [
+          "COSTCO_2021_10K",
+          18
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          18
+        ],
+        [
+          "COSTCO_2021_10K",
+          2
+        ],
+        [
+          "COSTCO_2021_10K",
+          4
+        ],
+        [
+          "COSTCO_2021_10K",
+          5
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 91,
+      "question": "Among all valid respondents,  how many rep/lean rep independents (the exact number, not the ratio) favor building a strong relationship with China on trade? Please give your answer to the nearest hundred, such as 100, 200 or 300....",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          26
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          38
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          26
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          24
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          4
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          7
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 104,
+      "question": "What percentage does Republicans in the United States rate China's response good to the COVID-19 pandemic?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          10
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          11
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          10
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          12
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          9
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          6
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 105,
+      "question": "what is Operating cash flow to Current Liabilitiesfor COSTCO in FY2021? Round your answer to three decimal places.",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          28
+        ],
+        [
+          "COSTCO_2021_10K",
+          39
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          37
+        ],
+        [
+          "COSTCO_2021_10K",
+          28
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          39
+        ],
+        [
+          "COSTCO_2021_10K",
+          35
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 106,
+      "question": "Who has a higher median campaign grade? Trump or Clinton?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          3
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          27
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          27
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          28
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          6
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          30
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          29
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 127,
+      "question": "How much did the International Operated Markets contribute to the total franchised revenues in 2019?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          17
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          18
+        ],
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          19
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          54
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 128,
+      "question": "How many employees did the company have in Canada in 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          11
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          11
+        ],
+        [
+          "NASDAQ_COST_2022",
+          2
+        ],
+        [
+          "NASDAQ_COST_2022",
+          51
+        ],
+        [
+          "NASDAQ_COST_2022",
+          29
+        ],
+        [
+          "NASDAQ_COST_2022",
+          44
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 137,
+      "question": "What was the total revenue for the Company in the United States in 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          65
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          65
+        ],
+        [
+          "NASDAQ_COST_2022",
+          29
+        ],
+        [
+          "NASDAQ_COST_2022",
+          39
+        ],
+        [
+          "NASDAQ_COST_2022",
+          61
+        ],
+        [
+          "NASDAQ_COST_2022",
+          11
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 151,
+      "question": "What was the gross margin percentage for the year 2020?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          30
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          30
+        ],
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          26
+        ],
+        [
+          "NASDAQ_COST_2022",
+          27
+        ],
+        [
+          "NASDAQ_COST_2022",
+          31
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 175,
+      "question": "Who has the longest tenure as an executive officer at Costco?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          13
+        ],
+        [
+          "NASDAQ_COST_2022",
+          72
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          13
+        ],
+        [
+          "NASDAQ_COST_2022",
+          2
+        ],
+        [
+          "NASDAQ_COST_2022",
+          71
+        ],
+        [
+          "NASDAQ_COST_2022",
+          67
+        ],
+        [
+          "NASDAQ_COST_2022",
+          50
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 210,
+      "question": "What was the total average sales per warehouse for the company in the fiscal year 2013?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          25
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          25
+        ],
+        [
+          "NASDAQ_COST_2022",
+          44
+        ],
+        [
+          "NASDAQ_COST_2022",
+          9
+        ],
+        [
+          "NASDAQ_COST_2022",
+          29
+        ],
+        [
+          "NASDAQ_COST_2022",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 214,
+      "question": "Is the Pearson correlation for ESIM higher than 0.95 for the de-cs language pair?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          18
+        ],
+        [
+          "W19-5302",
+          17
+        ],
+        [
+          "W19-5302",
+          9
+        ],
+        [
+          "W19-5302",
+          14
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 224,
+      "question": "What is the future minimum payment for finance leases in 2025?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          57
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          56
+        ],
+        [
+          "NASDAQ_COST_2022",
+          48
+        ],
+        [
+          "NASDAQ_COST_2022",
+          31
+        ],
+        [
+          "NASDAQ_COST_2022",
+          47
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 225,
+      "question": "What was the total revenue for the company in 2019?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          30
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ],
+        [
+          "NYSE_MCD_2020",
+          55
+        ],
+        [
+          "NYSE_MCD_2020",
+          15
+        ],
+        [
+          "NYSE_MCD_2020",
+          18
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 234,
+      "question": "How many company-operated restaurants were there in the U.S. at the end of 2018?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          24
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ],
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          42
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 253,
+      "question": "What percentage of Clinton voters believe a female president will be elected in their lifetime?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          9
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          9
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          3
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          14
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          42
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          21
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 254,
+      "question": "What percentage of Clinton supporters are willing to give Trump a chance compared to those who cannot?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          3
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          14
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          14
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          3
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          24
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          31
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          13
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 255,
+      "question": "How do perceptions of Trump's potential impact on Washington differ between Trump and Clinton voters?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          16
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          16
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          22
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          17
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          14
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          9
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 256,
+      "question": "How do voter perceptions of partisan relations differ between those who voted for Trump and Clinton in 2016?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          22
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          22
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          21
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          42
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          39
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          36
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 257,
+      "question": "How did voter satisfaction with presidential candidates change from 1988 to 2016?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          32
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          32
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          2
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          28
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          10
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          30
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 258,
+      "question": "How do Trump and Clinton voters differ in their views on the press's treatment of the candidates?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          36
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          36
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          30
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          9
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          31
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          27
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 259,
+      "question": "What were the public perceptions of mudslinging in the 2016 election compared to previous years?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          6
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          33
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          33
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          6
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          2
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          10
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          32
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 260,
+      "question": "What were the predominant emotions among voters regarding Trump's victory?",
+      "doc_name": "11-21-16-Updated-Post-Election-Release",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          7
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          11
+        ]
+      ],
+      "found_pages": [
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          8
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          11
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          7
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          10
+        ],
+        [
+          "11-21-16-Updated-Post-Election-Release",
+          12
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 376,
+      "question": "How many total warehouses are operated in each region, and what is the distribution between owned and leased properties?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          18
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          18
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          16
+        ],
+        [
+          "COSTCO_2021_10K",
+          3
+        ],
+        [
+          "COSTCO_2021_10K",
+          26
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 377,
+      "question": "How did SG&A expenses as a percentage of net sales change from 2019 to 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          26
+        ],
+        [
+          "COSTCO_2021_10K",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          26
+        ],
+        [
+          "COSTCO_2021_10K",
+          23
+        ],
+        [
+          "COSTCO_2021_10K",
+          21
+        ],
+        [
+          "COSTCO_2021_10K",
+          24
+        ],
+        [
+          "COSTCO_2021_10K",
+          25
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 378,
+      "question": "How did Costco's net income attributable to noncontrolling interests change over the three years?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          2
+        ],
+        [
+          "COSTCO_2021_10K",
+          22
+        ],
+        [
+          "COSTCO_2021_10K",
+          32
+        ],
+        [
+          "COSTCO_2021_10K",
+          35
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          35
+        ],
+        [
+          "COSTCO_2021_10K",
+          36
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          39
+        ],
+        [
+          "COSTCO_2021_10K",
+          59
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.4,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 379,
+      "question": "How did the total liabilities of Costco change from August 30, 2020, to August 29, 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          32
+        ],
+        [
+          "COSTCO_2021_10K",
+          34
+        ],
+        [
+          "COSTCO_2021_10K",
+          37
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          35
+        ],
+        [
+          "COSTCO_2021_10K",
+          37
+        ],
+        [
+          "COSTCO_2021_10K",
+          2
+        ],
+        [
+          "COSTCO_2021_10K",
+          39
+        ],
+        [
+          "COSTCO_2021_10K",
+          36
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.3333333333333333,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 380,
+      "question": "How did the cash flows from operating activities change over the three fiscal years?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          28
+        ],
+        [
+          "COSTCO_2021_10K",
+          39
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          28
+        ],
+        [
+          "COSTCO_2021_10K",
+          39
+        ],
+        [
+          "COSTCO_2021_10K",
+          53
+        ],
+        [
+          "COSTCO_2021_10K",
+          62
+        ],
+        [
+          "COSTCO_2021_10K",
+          27
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 381,
+      "question": "How have the total cardholders changed from 2019 to 2021, and what categories contribute to this change?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          4
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          4
+        ],
+        [
+          "COSTCO_2021_10K",
+          25
+        ],
+        [
+          "COSTCO_2021_10K",
+          23
+        ],
+        [
+          "COSTCO_2021_10K",
+          47
+        ],
+        [
+          "COSTCO_2021_10K",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 382,
+      "question": "What changes occurred in the recorded basis of total short-term investments from 2020 to 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          49
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          49
+        ],
+        [
+          "COSTCO_2021_10K",
+          41
+        ],
+        [
+          "COSTCO_2021_10K",
+          50
+        ],
+        [
+          "COSTCO_2021_10K",
+          28
+        ],
+        [
+          "COSTCO_2021_10K",
+          30
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 383,
+      "question": "What are the present values of lease liabilities for operating and finance leases as of 2021, and how are they calculated?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          44
+        ],
+        [
+          "COSTCO_2021_10K",
+          53
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          53
+        ],
+        [
+          "COSTCO_2021_10K",
+          52
+        ],
+        [
+          "COSTCO_2021_10K",
+          44
+        ],
+        [
+          "COSTCO_2021_10K",
+          57
+        ],
+        [
+          "COSTCO_2021_10K",
+          50
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 384,
+      "question": "How did the number of units outstanding change from the end of 2020 to the end of 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          54
+        ],
+        [
+          "COSTCO_2021_10K",
+          55
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          55
+        ],
+        [
+          "COSTCO_2021_10K",
+          54
+        ],
+        [
+          "COSTCO_2021_10K",
+          27
+        ],
+        [
+          "COSTCO_2021_10K",
+          29
+        ],
+        [
+          "COSTCO_2021_10K",
+          49
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 385,
+      "question": "How did the number of Restricted Stock Units (RSUs) change from 2019 to 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          59
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          54
+        ],
+        [
+          "COSTCO_2021_10K",
+          55
+        ],
+        [
+          "COSTCO_2021_10K",
+          59
+        ],
+        [
+          "COSTCO_2021_10K",
+          38
+        ],
+        [
+          "COSTCO_2021_10K",
+          47
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 386,
+      "question": "How did the total revenue for United States operations change from 2019 to 2021?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          63
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          63
+        ],
+        [
+          "COSTCO_2021_10K",
+          44
+        ],
+        [
+          "COSTCO_2021_10K",
+          21
+        ],
+        [
+          "COSTCO_2021_10K",
+          26
+        ],
+        [
+          "COSTCO_2021_10K",
+          22
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 387,
+      "question": "What is the filing date for the 'Description of Common Stock' exhibit related to Costco?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          66
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          67
+        ],
+        [
+          "COSTCO_2021_10K",
+          66
+        ],
+        [
+          "COSTCO_2021_10K",
+          0
+        ],
+        [
+          "COSTCO_2021_10K",
+          2
+        ],
+        [
+          "COSTCO_2021_10K",
+          74
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 388,
+      "question": "Which jurisdictions are Costco subsidiaries incorporated in?",
+      "doc_name": "COSTCO_2021_10K",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "COSTCO_2021_10K",
+          70
+        ]
+      ],
+      "found_pages": [
+        [
+          "COSTCO_2021_10K",
+          70
+        ],
+        [
+          "COSTCO_2021_10K",
+          40
+        ],
+        [
+          "COSTCO_2021_10K",
+          2
+        ],
+        [
+          "COSTCO_2021_10K",
+          32
+        ],
+        [
+          "COSTCO_2021_10K",
+          71
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 429,
+      "question": "How do different age groups perceive China's handling of the coronavirus outbreak?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          10
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          10
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          8
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          6
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          16
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 430,
+      "question": "What percentage of Americans believe the U.S. should hold China responsible for the coronavirus outbreak, even if it worsens relations?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          11
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          12
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          12
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          5
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          4
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          11
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          15
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 431,
+      "question": "How have American perceptions of the U.S. and China as leading economic powers changed from 2008 to 2020?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          5
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          17
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          17
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          5
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          18
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          13
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          16
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 432,
+      "question": "What percentage of Americans believe China is to blame for the global spread of the coronavirus?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          4
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          11
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          4
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          12
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          3
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          10
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 433,
+      "question": "Which age group has the highest percentage of unfavorable views towards China?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          7
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          8
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          7
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          3
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          9
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          6
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 437,
+      "question": "How have Americans' negative views of China changed over time according to different survey methods?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          3
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          9
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          10
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          11
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          10
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          11
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          9
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          4
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.75,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 438,
+      "question": "Which country is considered the greatest threat by Republicans compared to Democrats?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          14
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          16
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          16
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          14
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          8
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          13
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          7
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 439,
+      "question": "How did perceptions of China's growing military power as a problem for the U.S. change from 2020 to 2021 among different political affiliations?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          20
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          21
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          21
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          19
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          6
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          20
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          4
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 440,
+      "question": "How do Americans perceive China's and the U.S.'s handling of the coronavirus pandemic?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          7
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          22
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          22
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          7
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          23
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          25
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 441,
+      "question": "What percentage of Americans view U.S.-China economic relations as 'somewhat good' or better?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          25
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          25
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          23
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          6
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          3
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          24
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 442,
+      "question": "How do opinions on U.S. economic policies towards China differ by race?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          26
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          26
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          24
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          25
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          13
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 443,
+      "question": "How do perceptions of international students as an asset differ across age groups?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          29
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          29
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          30
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          26
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          31
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          23
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 444,
+      "question": "What percentage of Americans prioritize promoting human rights over economic relations with China?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          3
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          24
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          24
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          23
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          3
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          7
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          25
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 445,
+      "question": "How do Democrats and Republicans differ in their views on limiting Chinese students studying in the U.S.?",
+      "doc_name": "PG_2021.03.04_US-Views-on-China_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          8
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          30
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          30
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          29
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          7
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          8
+        ],
+        [
+          "PG_2021.03.04_US-Views-on-China_FINAL",
+          16
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 511,
+      "question": "How does the religious composition of the population change from the initial measurement to September 2014?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          9
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          9
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          10
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          8
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          2
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 512,
+      "question": "How do radio listening habits differ between males and females?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          15
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          15
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          17
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          35
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          16
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          20
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 513,
+      "question": "What percentage of respondents listened to News and Folk Music on the radio in the past week?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          19
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          19
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          18
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          20
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          22
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          34
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 514,
+      "question": "What is the most popular time to listen to the radio for news in the Terai region?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          20
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          20
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          19
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          32
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          15
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          17
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 515,
+      "question": "What percentage of people access the radio every day?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          35
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          35
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          39
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          15
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          16
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          41
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 516,
+      "question": "What percentage of respondents never read the newspaper, according to the infographic?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          36
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          36
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          24
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          32
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          42
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 517,
+      "question": "What percentage of people never watch television according to the infographic?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          37
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          37
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          21
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          23
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          22
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          42
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 518,
+      "question": "What percentage of people access media through newspapers daily?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          39
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          36
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          40
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          42
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          41
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          39
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.2
+      }
+    },
+    {
+      "q_id": 572,
+      "question": "How does the number of entities in a sentence affect the performance of DyGIE and DyGIE-RelProp systems?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          2
+        ],
+        [
+          "N19-1308",
+          4
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 627,
+      "question": "What is the trend in total paid members from 2020 to 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          10
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          10
+        ],
+        [
+          "NASDAQ_COST_2022",
+          30
+        ],
+        [
+          "NASDAQ_COST_2022",
+          27
+        ],
+        [
+          "NASDAQ_COST_2022",
+          11
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 628,
+      "question": "How has the number of employees in the United States changed from 2020 to 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          11
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          11
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ],
+        [
+          "NASDAQ_COST_2022",
+          51
+        ],
+        [
+          "NASDAQ_COST_2022",
+          10
+        ],
+        [
+          "NASDAQ_COST_2022",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 629,
+      "question": "Who among the executive officers has served the longest in their current position?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          13
+        ],
+        [
+          "NASDAQ_COST_2022",
+          72
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          13
+        ],
+        [
+          "NASDAQ_COST_2022",
+          72
+        ],
+        [
+          "NASDAQ_COST_2022",
+          71
+        ],
+        [
+          "NASDAQ_COST_2022",
+          67
+        ],
+        [
+          "NASDAQ_COST_2022",
+          58
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 630,
+      "question": "How many membership warehouses are owned versus leased by Costco?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          23
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          23
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ],
+        [
+          "NASDAQ_COST_2022",
+          44
+        ],
+        [
+          "NASDAQ_COST_2022",
+          2
+        ],
+        [
+          "NASDAQ_COST_2022",
+          28
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 631,
+      "question": "How does the 5-year cumulative total return for Costco Wholesale compare to the S&P 500 and S&P 500 Retail Index?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          25
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          25
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ],
+        [
+          "NASDAQ_COST_2022",
+          39
+        ],
+        [
+          "NASDAQ_COST_2022",
+          38
+        ],
+        [
+          "NASDAQ_COST_2022",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 632,
+      "question": "What were the net sales for the company in 2022, and how did they compare to previous years?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          2
+        ],
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          29
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          29
+        ],
+        [
+          "NASDAQ_COST_2022",
+          2
+        ],
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          30
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 633,
+      "question": "How did the SG&A expenses as a percentage of net sales change from 2020 to 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          31
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          31
+        ],
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          27
+        ],
+        [
+          "NASDAQ_COST_2022",
+          51
+        ],
+        [
+          "NASDAQ_COST_2022",
+          47
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 634,
+      "question": "How do the total assets and total liabilities of Costco Wholesale Corporation compare between August 28, 2022, and August 29, 2021?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          36
+        ],
+        [
+          "NASDAQ_COST_2022",
+          38
+        ],
+        [
+          "NASDAQ_COST_2022",
+          41
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          41
+        ],
+        [
+          "NASDAQ_COST_2022",
+          39
+        ],
+        [
+          "NASDAQ_COST_2022",
+          36
+        ],
+        [
+          "NASDAQ_COST_2022",
+          38
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.75,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 635,
+      "question": "How did the Total Costco Stockholders’ Equity change between August 30, 2020, and August 28, 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          42
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          41
+        ],
+        [
+          "NASDAQ_COST_2022",
+          42
+        ],
+        [
+          "NASDAQ_COST_2022",
+          36
+        ],
+        [
+          "NASDAQ_COST_2022",
+          44
+        ],
+        [
+          "NASDAQ_COST_2022",
+          38
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 636,
+      "question": "How did the net cash provided by operating activities change over the three fiscal years?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          33
+        ],
+        [
+          "NASDAQ_COST_2022",
+          43
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          33
+        ],
+        [
+          "NASDAQ_COST_2022",
+          32
+        ],
+        [
+          "NASDAQ_COST_2022",
+          43
+        ],
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 637,
+      "question": "How did the merchandise inventories change from 2021 to 2022 across different regions?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          46
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          46
+        ],
+        [
+          "NASDAQ_COST_2022",
+          33
+        ],
+        [
+          "NASDAQ_COST_2022",
+          19
+        ],
+        [
+          "NASDAQ_COST_2022",
+          29
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 638,
+      "question": "What adjustments were made to the financial totals for Canada and Other International, and how do these affect the final totals?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          48
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          48
+        ],
+        [
+          "NASDAQ_COST_2022",
+          65
+        ],
+        [
+          "NASDAQ_COST_2022",
+          29
+        ],
+        [
+          "NASDAQ_COST_2022",
+          31
+        ],
+        [
+          "NASDAQ_COST_2022",
+          46
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 639,
+      "question": "What were the total adjustments made to the long-term debt in 2022 compared to 2021?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          46
+        ],
+        [
+          "NASDAQ_COST_2022",
+          55
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          55
+        ],
+        [
+          "NASDAQ_COST_2022",
+          54
+        ],
+        [
+          "NASDAQ_COST_2022",
+          35
+        ],
+        [
+          "NASDAQ_COST_2022",
+          32
+        ],
+        [
+          "NASDAQ_COST_2022",
+          31
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 640,
+      "question": "How did the total lease liabilities change from 2021 to 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          56
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          56
+        ],
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          60
+        ],
+        [
+          "NASDAQ_COST_2022",
+          41
+        ],
+        [
+          "NASDAQ_COST_2022",
+          47
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 641,
+      "question": "What is the present value of lease liabilities for operating and finance leases?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          48
+        ],
+        [
+          "NASDAQ_COST_2022",
+          57
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          56
+        ],
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          48
+        ],
+        [
+          "NASDAQ_COST_2022",
+          60
+        ],
+        [
+          "NASDAQ_COST_2022",
+          43
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 642,
+      "question": "What is the weighted-average grant date fair value of RSUs granted in 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          58
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          58
+        ],
+        [
+          "NASDAQ_COST_2022",
+          51
+        ],
+        [
+          "NASDAQ_COST_2022",
+          52
+        ],
+        [
+          "NASDAQ_COST_2022",
+          53
+        ],
+        [
+          "NASDAQ_COST_2022",
+          55
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 643,
+      "question": "What is the trend in stock-based compensation expenses from 2020 to 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          59
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          59
+        ],
+        [
+          "NASDAQ_COST_2022",
+          51
+        ],
+        [
+          "NASDAQ_COST_2022",
+          31
+        ],
+        [
+          "NASDAQ_COST_2022",
+          43
+        ],
+        [
+          "NASDAQ_COST_2022",
+          32
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 644,
+      "question": "How did the total revenue change across the three regions from 2020 to 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          65
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          65
+        ],
+        [
+          "NASDAQ_COST_2022",
+          10
+        ],
+        [
+          "NASDAQ_COST_2022",
+          59
+        ],
+        [
+          "NASDAQ_COST_2022",
+          39
+        ],
+        [
+          "NASDAQ_COST_2022",
+          30
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 645,
+      "question": "What is the filing date for the 'First Supplemental Indenture' exhibit of Costco Wholesale Corporation?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          68
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          68
+        ],
+        [
+          "NASDAQ_COST_2022",
+          8
+        ],
+        [
+          "NASDAQ_COST_2022",
+          6
+        ],
+        [
+          "NASDAQ_COST_2022",
+          69
+        ],
+        [
+          "NASDAQ_COST_2022",
+          74
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 933,
+      "question": "How did the revenue distribution by segment change from 2019 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          17
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          22
+        ],
+        [
+          "NYSE_MCD_2020",
+          54
+        ],
+        [
+          "NYSE_MCD_2020",
+          12
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 934,
+      "question": "What are the key changes in Selling, General & Administrative Expenses and Other Operating (Income) Expenses between 2019 and 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          20
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          20
+        ],
+        [
+          "NYSE_MCD_2020",
+          52
+        ],
+        [
+          "NYSE_MCD_2020",
+          22
+        ],
+        [
+          "NYSE_MCD_2020",
+          42
+        ],
+        [
+          "NYSE_MCD_2020",
+          50
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 935,
+      "question": "How has the number of franchised and company-operated restaurants changed in the U.S. from 2018 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          24
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ],
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          7
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 936,
+      "question": "What is the total amount of contractual cash inflows compared to cash outflows from 2021 onwards?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          28
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          28
+        ],
+        [
+          "NYSE_MCD_2020",
+          56
+        ],
+        [
+          "NYSE_MCD_2020",
+          23
+        ],
+        [
+          "NYSE_MCD_2020",
+          27
+        ],
+        [
+          "NYSE_MCD_2020",
+          52
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 937,
+      "question": "What trend is observed in McDonald's total revenues from 2016 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          13
+        ],
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          9
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 938,
+      "question": "How did McDonald's Corporation's total return compare with the S&P 500 Index and Dow Jones Industrials over the five-year period?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          38
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          18
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 939,
+      "question": "Where can you find the consolidated statement of cash flows for the three years ending December 31, 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          41
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          41
+        ],
+        [
+          "NYSE_MCD_2020",
+          65
+        ],
+        [
+          "NYSE_MCD_2020",
+          45
+        ],
+        [
+          "NYSE_MCD_2020",
+          67
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 940,
+      "question": "What are the trends in 'Net Income' and 'Earnings per Common Share—Basic' over the years 2018 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          42
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          42
+        ],
+        [
+          "NYSE_MCD_2020",
+          15
+        ],
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ],
+        [
+          "NYSE_MCD_2020",
+          62
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 941,
+      "question": "What is the total value of 'Net Property and Equipment' for 2020 and how does it compare to 2019?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          44
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          55
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          44
+        ],
+        [
+          "NYSE_MCD_2020",
+          58
+        ],
+        [
+          "NYSE_MCD_2020",
+          16
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 942,
+      "question": "What was the trend in the net cash flow from financing activities over the three years, and what might have caused these changes?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          23
+        ],
+        [
+          "NYSE_MCD_2020",
+          45
+        ],
+        [
+          "NYSE_MCD_2020",
+          62
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          45
+        ],
+        [
+          "NYSE_MCD_2020",
+          23
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          12
+        ],
+        [
+          "NYSE_MCD_2020",
+          27
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.6666666666666666,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 943,
+      "question": "What was the total shareholders' equity (deficit) at the end of 2020, and how did it compare to the previous year?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          25
+        ],
+        [
+          "NYSE_MCD_2020",
+          46
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          30
+        ],
+        [
+          "NYSE_MCD_2020",
+          44
+        ],
+        [
+          "NYSE_MCD_2020",
+          46
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          68
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 944,
+      "question": "How did the total number of McDonald's restaurants change from 2018 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          25
+        ],
+        [
+          "NYSE_MCD_2020",
+          13
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 945,
+      "question": "How do the derivative assets and liabilities measured at fair value differ between December 31, 2020, and December 31, 2019?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          51
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          51
+        ],
+        [
+          "NYSE_MCD_2020",
+          52
+        ],
+        [
+          "NYSE_MCD_2020",
+          60
+        ],
+        [
+          "NYSE_MCD_2020",
+          56
+        ],
+        [
+          "NYSE_MCD_2020",
+          53
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 946,
+      "question": "What is the total value of derivative assets and liabilities for 2020, as categorized into designated and non-designated hedging instruments?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          52
+        ],
+        [
+          "NYSE_MCD_2020",
+          60
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          52
+        ],
+        [
+          "NYSE_MCD_2020",
+          51
+        ],
+        [
+          "NYSE_MCD_2020",
+          60
+        ],
+        [
+          "NYSE_MCD_2020",
+          53
+        ],
+        [
+          "NYSE_MCD_2020",
+          61
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 947,
+      "question": "How did McDonald's total assets change from 2018 to 2020, and which segment experienced the most significant increase?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          54
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          54
+        ],
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          31
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1225,
+      "question": "Which metric shows the highest correlation for the en-fi language pair in newstest2019?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          9
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          13
+        ],
+        [
+          "W19-5302",
+          15
+        ],
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          10
+        ],
+        [
+          "W19-5302",
+          9
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.2
+      }
+    },
+    {
+      "q_id": 1282,
+      "question": "How have American perceptions of the U.S. as a leading global economy and confidence in Chinese President Xi Jinping changed from 2014 to 2020?",
+      "doc_name": "PG_20.07.30_U.S.-Views-China_final",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          17
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          18
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          19
+        ]
+      ],
+      "found_pages": [
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          19
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          5
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          17
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          18
+        ],
+        [
+          "PG_20.07.30_U.S.-Views-China_final",
+          4
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1299,
+      "question": "How does the sample distribution by ecological region compare to the regional distribution of districts in the Wave-III Survey map of Nepal?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          8
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          10
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          11
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          11
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          8
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          10
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          9
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1300,
+      "question": "How do radio listening habits vary between urban and rural populations, and what percentage of each population listens to the radio daily?",
+      "doc_name": "finalmediafindingspdf-141228031149-conversion-gate02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          15
+        ]
+      ],
+      "found_pages": [
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          15
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          17
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          20
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          16
+        ],
+        [
+          "finalmediafindingspdf-141228031149-conversion-gate02_95",
+          35
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1328,
+      "question": "How did the trends in SG&A expenses and interest income from 2020 to 2022 impact the company's financial performance, and what are the possible implications of these trends?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          31
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          31
+        ],
+        [
+          "NASDAQ_COST_2022",
+          27
+        ],
+        [
+          "NASDAQ_COST_2022",
+          28
+        ],
+        [
+          "NASDAQ_COST_2022",
+          51
+        ],
+        [
+          "NASDAQ_COST_2022",
+          47
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1329,
+      "question": "Compare the company's investments in government and agency securities for the years 2021 and 2022 in terms of cost basis and fair value. How do these compare to the fair value of such investments measured at Level 2 in the same years?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          54
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          54
+        ],
+        [
+          "NASDAQ_COST_2022",
+          53
+        ],
+        [
+          "NASDAQ_COST_2022",
+          35
+        ],
+        [
+          "NASDAQ_COST_2022",
+          45
+        ],
+        [
+          "NASDAQ_COST_2022",
+          49
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1330,
+      "question": "What are the differences in the financial liabilities related to leases and long-term debt between 2022 and 2021?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          41
+        ],
+        [
+          "NASDAQ_COST_2022",
+          55
+        ],
+        [
+          "NASDAQ_COST_2022",
+          56
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          56
+        ],
+        [
+          "NASDAQ_COST_2022",
+          32
+        ],
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          60
+        ],
+        [
+          "NASDAQ_COST_2022",
+          54
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.3333333333333333,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1331,
+      "question": "How do the long-term debt maturities from 2023 to 2027 compare with the present value of lease liabilities for operating and finance leases?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          32
+        ],
+        [
+          "NASDAQ_COST_2022",
+          35
+        ],
+        [
+          "NASDAQ_COST_2022",
+          46
+        ],
+        [
+          "NASDAQ_COST_2022",
+          48
+        ],
+        [
+          "NASDAQ_COST_2022",
+          57
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          56
+        ],
+        [
+          "NASDAQ_COST_2022",
+          55
+        ],
+        [
+          "NASDAQ_COST_2022",
+          41
+        ],
+        [
+          "NASDAQ_COST_2022",
+          35
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.4,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1332,
+      "question": "How did the company's use of cash flows for operating and finance leases change between 2021 and 2022, and how does this relate to the changes in lease liabilities?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          57
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          56
+        ],
+        [
+          "NASDAQ_COST_2022",
+          33
+        ],
+        [
+          "NASDAQ_COST_2022",
+          32
+        ],
+        [
+          "NASDAQ_COST_2022",
+          48
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1333,
+      "question": "How does the stock repurchase activity compare with the restricted stock unit (RSU) transactions in terms of total costs and unit numbers over the recent years?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          33
+        ],
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          58
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          58
+        ],
+        [
+          "NASDAQ_COST_2022",
+          57
+        ],
+        [
+          "NASDAQ_COST_2022",
+          52
+        ],
+        [
+          "NASDAQ_COST_2022",
+          24
+        ],
+        [
+          "NASDAQ_COST_2022",
+          33
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1334,
+      "question": "How did the stock-based compensation expense and related tax benefits change from 2020 to 2022?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          59
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          59
+        ],
+        [
+          "NASDAQ_COST_2022",
+          32
+        ],
+        [
+          "NASDAQ_COST_2022",
+          31
+        ],
+        [
+          "NASDAQ_COST_2022",
+          60
+        ],
+        [
+          "NASDAQ_COST_2022",
+          58
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1335,
+      "question": "What are the changes in the company's deferred tax assets and liabilities from 2021 to 2022, and how do these changes reflect on the net deferred tax position?",
+      "doc_name": "NASDAQ_COST_2022",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_COST_2022",
+          52
+        ],
+        [
+          "NASDAQ_COST_2022",
+          60
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_COST_2022",
+          60
+        ],
+        [
+          "NASDAQ_COST_2022",
+          52
+        ],
+        [
+          "NASDAQ_COST_2022",
+          61
+        ],
+        [
+          "NASDAQ_COST_2022",
+          49
+        ],
+        [
+          "NASDAQ_COST_2022",
+          32
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1407,
+      "question": "How did the revenue from International Operated Markets change from 2019 to 2020, and what impact did this have on McDonald's overall revenue and earnings per share?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          18
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          54
+        ],
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          18
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.6666666666666666,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1408,
+      "question": "How have McDonald's selling, general, and administrative expenses changed over time, and how do these changes correspond with the shifts in operating income across different segments?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          20
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          50
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          20
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          15
+        ],
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          54
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.75,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1409,
+      "question": "How did McDonald's capital expenditures and shareholder returns change from 2018 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          23
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          25
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          25
+        ],
+        [
+          "NYSE_MCD_2020",
+          13
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.6666666666666666,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1410,
+      "question": "How did McDonald's stock repurchase activities in Q4 2020 correlate with its stock performance compared to the S&P 500 and Dow Jones Industrial averages during the same period?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          32
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          38
+        ],
+        [
+          "NYSE_MCD_2020",
+          32
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          16
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1411,
+      "question": "How did the net property and equipment value change from 2019 to 2020, and what were the implications for franchised restaurant revenues during the same period?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          17
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          55
+        ],
+        [
+          "NYSE_MCD_2020",
+          56
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          55
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          56
+        ],
+        [
+          "NYSE_MCD_2020",
+          15
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.75,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1501,
+      "question": "How does the Dice Loss approach improve F1 scores across different datasets for POS tagging compared to other methods?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          4
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          0
+        ],
+        [
+          "2020.acl-main.45",
+          3
+        ],
+        [
+          "2020.acl-main.45",
+          1
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1502,
+      "question": "How does the performance of BERT-MRC+DSC compare across different datasets and tasks, and what are the implications for data imbalance in NLP tasks?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          0
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          0
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1503,
+      "question": "How does the Dice loss criterion impact the performance of different NLP models across various datasets, and how does it compare to other techniques like FL and DL?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          3
+        ],
+        [
+          "2020.acl-main.45",
+          0
+        ],
+        [
+          "2020.acl-main.45",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1504,
+      "question": "Which models achieved the highest F1 scores across different datasets for both Chinese and English POS tagging and NER tasks?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          11
+        ],
+        [
+          "2020.acl-main.45",
+          0
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1505,
+      "question": "How does the performance of BERT+DSC compare to other models across different datasets, and what specific improvements does it show?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1506,
+      "question": "Which model achieved the highest F1 score on the CTB5 and English WSJ datasets, and how does its performance compare to other models on these datasets?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          4
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          0
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1507,
+      "question": "How do the enhancements FL, DL, and DSC affect the performance of BERT and XLNet models across different datasets?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1508,
+      "question": "What are the performance improvements of BERT-MRC+DSC over BERT-MRC on different datasets?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          5
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          11
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1509,
+      "question": "Compare the performance improvements of the BERT-MRC+DSC model over the BERT-MRC model across different datasets mentioned in the provided figures.",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          5
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          3
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1510,
+      "question": "How do different variants of BERT and XLNet perform on different datasets and tasks including question answering, paraphrase identification, and sentiment analysis?",
+      "doc_name": "2020.acl-main.45",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.45",
+          6
+        ],
+        [
+          "2020.acl-main.45",
+          7
+        ],
+        [
+          "2020.acl-main.45",
+          4
+        ],
+        [
+          "2020.acl-main.45",
+          5
+        ],
+        [
+          "2020.acl-main.45",
+          11
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1582,
+      "question": "How does the DyGIE system perform in comparison to other systems on the entity and relation metrics across different datasets, and what are the characteristics of these datasets?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          5
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          1
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1583,
+      "question": "How does the DyGIE system's performance in overlapping entity extraction vary across different datasets, and what are the implications of removing coreference and relation propagation layers?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          1
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1584,
+      "question": "How do the iterations of CorefProp and RelProp affect the F1 scores for entity and relation extraction across different datasets?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          4
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1585,
+      "question": "How does the performance of DyGIE and DyGIE-RelProp systems compare across different datasets and number of entities in sentences?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          5
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1586,
+      "question": "How does the DyGIE system perform in comparison to other systems across different datasets in terms of entity and relation extraction, and how do different components affect its performance?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1587,
+      "question": "How does the performance of DyGIE compare to other models on different datasets, and what impact does the number of iterations have on its performance for entity and relation extraction?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          6
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1588,
+      "question": "How does the performance of the DyGIE system compare across different datasets and how does it handle sentences with varying numbers of entities?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          1
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1589,
+      "question": "How does the performance of DyGIE compare across different datasets and configurations for entity and relation extraction, and what impact does the number of iterations have on these tasks?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          6
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1590,
+      "question": "How does the performance of the DyGIE system compare to other systems across different datasets, and what impact does relation propagation have on its performance?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          4
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          1
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1591,
+      "question": "How does the performance of entity and relation extraction vary with the number of iterations and the presence of CorefProp and RelProp?",
+      "doc_name": "N19-1308",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "N19-1308",
+          7
+        ],
+        [
+          "N19-1308",
+          8
+        ],
+        [
+          "N19-1308",
+          5
+        ],
+        [
+          "N19-1308",
+          6
+        ],
+        [
+          "N19-1308",
+          4
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1719,
+      "question": "How did the total operating costs and expenses change over the years 2018, 2019, and 2020, and what could be the contributing factors to these changes?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          15
+        ],
+        [
+          "NYSE_MCD_2020",
+          19
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          42
+        ],
+        [
+          "NYSE_MCD_2020",
+          15
+        ],
+        [
+          "NYSE_MCD_2020",
+          22
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          54
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1720,
+      "question": "How did McDonald's GAAP and Non-GAAP earnings per share change from 2019 to 2020, and what are the future contractual cash obligations and inflows?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          28
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          27
+        ],
+        [
+          "NYSE_MCD_2020",
+          28
+        ],
+        [
+          "NYSE_MCD_2020",
+          13
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1721,
+      "question": "How did the total revenues and operating income for McDonald's change from 2018 to 2020 across different segments, and what were the main contributing factors to these changes?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          19
+        ],
+        [
+          "NYSE_MCD_2020",
+          54
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          21
+        ],
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          13
+        ],
+        [
+          "NYSE_MCD_2020",
+          54
+        ],
+        [
+          "NYSE_MCD_2020",
+          31
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1722,
+      "question": "How did McDonald's contractual obligations and shareholders' equity change over the years 2020, 2019, and 2018?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          28
+        ],
+        [
+          "NYSE_MCD_2020",
+          46
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          25
+        ],
+        [
+          "NYSE_MCD_2020",
+          65
+        ],
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          67
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1723,
+      "question": "How did the number of McDonald's restaurants and their financial performance compare over the years 2018 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          25
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 1724,
+      "question": "Compare the company's share repurchase activities and derivative financial instruments for the year 2020.",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          32
+        ],
+        [
+          "NYSE_MCD_2020",
+          51
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          32
+        ],
+        [
+          "NYSE_MCD_2020",
+          25
+        ],
+        [
+          "NYSE_MCD_2020",
+          23
+        ],
+        [
+          "NYSE_MCD_2020",
+          16
+        ],
+        [
+          "NYSE_MCD_2020",
+          52
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1725,
+      "question": "How did the adjustments from business acquisitions, net restaurant purchases, and currency translation affect the consolidated financial balance in 2020 compared to 2019?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          44
+        ],
+        [
+          "NYSE_MCD_2020",
+          49
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          49
+        ],
+        [
+          "NYSE_MCD_2020",
+          45
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ],
+        [
+          "NYSE_MCD_2020",
+          15
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1726,
+      "question": "How did McDonald's shareholders' equity and the number of restaurants change from 2018 to 2020?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          46
+        ],
+        [
+          "NYSE_MCD_2020",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          7
+        ],
+        [
+          "NYSE_MCD_2020",
+          25
+        ],
+        [
+          "NYSE_MCD_2020",
+          24
+        ],
+        [
+          "NYSE_MCD_2020",
+          13
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1727,
+      "question": "What are the differences in total assets and total liabilities & shareholders' equity for McDonald's Corporation between the years 2019 and 2020, and what is the trading symbol of McDonald's Corporation?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          5
+        ],
+        [
+          "NYSE_MCD_2020",
+          44
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          31
+        ],
+        [
+          "NYSE_MCD_2020",
+          44
+        ],
+        [
+          "NYSE_MCD_2020",
+          54
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          30
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1728,
+      "question": "How did McDonald's derivative assets and liabilities change from 2019 to 2020, and what were the impacts on gains or losses due to these derivatives?",
+      "doc_name": "NYSE_MCD_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_MCD_2020",
+          52
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_MCD_2020",
+          53
+        ],
+        [
+          "NYSE_MCD_2020",
+          26
+        ],
+        [
+          "NYSE_MCD_2020",
+          20
+        ],
+        [
+          "NYSE_MCD_2020",
+          52
+        ],
+        [
+          "NYSE_MCD_2020",
+          51
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1863,
+      "question": "Which metrics show the highest correlation with human assessment for translations involving English and non-English language pairs, and how do these metrics compare with those for translations not involving English?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          9
+        ],
+        [
+          "W19-5302",
+          12
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          10
+        ],
+        [
+          "W19-5302",
+          9
+        ],
+        [
+          "W19-5302",
+          1
+        ],
+        [
+          "W19-5302",
+          17
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1864,
+      "question": "How do the correlation values of different evaluation metrics with human judgments compare across different language pairs in the newstest2019 dataset?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          14
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          9
+        ],
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          16
+        ],
+        [
+          "W19-5302",
+          1
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1865,
+      "question": "Which evaluation metric consistently performs the best across different language pairs in newstest2019?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          13
+        ],
+        [
+          "W19-5302",
+          14
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          13
+        ],
+        [
+          "W19-5302",
+          14
+        ],
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          10
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1866,
+      "question": "Which language pairs have the highest and lowest average DA scores, and how do their correlations with various metrics compare?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          3
+        ],
+        [
+          "W19-5302",
+          9
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          17
+        ],
+        [
+          "W19-5302",
+          14
+        ],
+        [
+          "W19-5302",
+          13
+        ],
+        [
+          "W19-5302",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1867,
+      "question": "How do the correlation values of the BLEU metric with human assessments compare among the language pairs de-cs, de-fr, and fr-de, and what can you infer from these comparisons?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          12
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          17
+        ],
+        [
+          "W19-5302",
+          16
+        ],
+        [
+          "W19-5302",
+          14
+        ],
+        [
+          "W19-5302",
+          10
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1868,
+      "question": "Compare the dARR values and evaluation metrics for the language pairs 'de-en' and 'fi-en'. What insights can you draw from these comparisons?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          3
+        ],
+        [
+          "W19-5302",
+          13
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          3
+        ],
+        [
+          "W19-5302",
+          13
+        ],
+        [
+          "W19-5302",
+          15
+        ],
+        [
+          "W19-5302",
+          14
+        ],
+        [
+          "W19-5302",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1869,
+      "question": "How do the different metrics for evaluating translation quality compare across multiple language pairs translating into English?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          3
+        ],
+        [
+          "W19-5302",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          2
+        ],
+        [
+          "W19-5302",
+          1
+        ],
+        [
+          "W19-5302",
+          14
+        ],
+        [
+          "W19-5302",
+          16
+        ],
+        [
+          "W19-5302",
+          5
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1870,
+      "question": "Which metrics show the highest correlation for the language pairs en-de and en-ru across both tables?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          9
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          17
+        ],
+        [
+          "W19-5302",
+          9
+        ],
+        [
+          "W19-5302",
+          15
+        ],
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          10
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1871,
+      "question": "Which metric showed the highest correlation with human judgments across all language pairs in the newstest2019 dataset, and how did it compare to other metrics in terms of statistical significance?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          12
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          10
+        ],
+        [
+          "W19-5302",
+          9
+        ],
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          13
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1872,
+      "question": "Which metrics show the highest correlation with human judgment for the de-en and ru-en language pairs in newstest2019, and how do these metrics compare across the other language pairs?",
+      "doc_name": "W19-5302",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          13
+        ]
+      ],
+      "found_pages": [
+        [
+          "W19-5302",
+          8
+        ],
+        [
+          "W19-5302",
+          9
+        ],
+        [
+          "W19-5302",
+          12
+        ],
+        [
+          "W19-5302",
+          13
+        ],
+        [
+          "W19-5302",
+          17
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    }
+  ]
+}
