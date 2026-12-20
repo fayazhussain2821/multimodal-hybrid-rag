@@ -32,3 +32,18 @@ inside one set, and look at readable and scanned PDFs separately.
 2. Adding ColQwen2 pages (`rerank_image_fair`) beats text search alone (`rrf_rerank`) in hit@5.
 3. Fair RRF finds more scanned pages than normal RRF and loses nothing on readable PDFs.
 4. Hybrid search with a reranker is not clearly better than BM25 with a reranker.
+
+# Results (added after the test)
+
+127 questions: 110 about readable PDFs, 17 about scanned PDFs. Search over all documents.
+The range is the 95% range of the change.
+
+| Expectation | Result | Verdict |
+|---|---|---|
+| 1. Reranking raises hit@1 over RRF | 72 → 73 questions, +0.8 points (-6.3 to +7.1) | Not confirmed |
+| 2. `rerank_image_fair` beats `rrf_rerank` in hit@5 | 99 → 119 questions, +15.7 points (+9.4 to +22.1) | Confirmed, but 17 of the 20 extra questions are about scanned PDFs |
+| 3. Fair RRF finds more scanned pages and loses nothing | Scanned 1 → 17 of 17, readable 102 → 102 of 110 | Confirmed |
+| 4. Hybrid + reranker is not clearly better than BM25 + reranker | hit@1 73 and 73, hit@5 99 and 102 questions | Confirmed |
+
+We did not expect this: BM25 clearly beat BGE-M3 (hit@5 78.7% and 69.3%), and ColQwen2
+alone had a higher hit@5 than `rerank_image_fair` (96.9% and 93.7%).

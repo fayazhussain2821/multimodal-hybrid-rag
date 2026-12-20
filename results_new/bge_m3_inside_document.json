@@ -1,0 +1,4975 @@
+{
+  "method": "bge_m3",
+  "setting": "inside_document",
+  "overall": {
+    "hit@1": 0.5196850393700787,
+    "hit@5": 0.7244094488188977,
+    "recall@5": 0.6669291338582677,
+    "mrr@5": 0.600262467191601
+  },
+  "by_domain": {
+    "Academic paper": {
+      "hit@1": 0.5833333333333334,
+      "hit@5": 0.75,
+      "recall@5": 0.7222222222222222,
+      "mrr@5": 0.6666666666666666
+    },
+    "Financial report": {
+      "hit@1": 0.5842696629213483,
+      "hit@5": 0.8314606741573034,
+      "recall@5": 0.7531835205992509,
+      "mrr@5": 0.6767790262172285
+    },
+    "Research report / Introduction": {
+      "hit@1": 0.2692307692307692,
+      "hit@5": 0.34615384615384615,
+      "recall@5": 0.34615384615384615,
+      "mrr@5": 0.3076923076923077
+    }
+  },
+  "questions": [
+    {
+      "q_id": 8,
+      "question": "Among all interviewees in the survey, what percentage of people are 18-29 years old and think possible for computers to make decisions without human bias? ",
+      "doc_name": "PI_2018.11.19_algorithms_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          8
+        ]
+      ],
+      "found_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          8
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          14
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          15
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          21
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          9
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 25,
+      "question": "What is the combined percentage of Album Sales % and Song Sales % for the Country genre?",
+      "doc_name": "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+          8
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 29,
+      "question": "Between Java and WP, how large is the difference in percentage of their global developers mindshare?",
+      "doc_name": "reportq32015-151009093138-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "reportq32015-151009093138-lva1-app6891_95",
+          8
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 51,
+      "question": "which model performs best in 0-shot setting on QUAC dataset according to Table 23?",
+      "doc_name": "2307.09288v2",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2307.09288v2",
+          49
+        ]
+      ],
+      "found_pages": [
+        [
+          "2307.09288v2",
+          49
+        ],
+        [
+          "2307.09288v2",
+          47
+        ],
+        [
+          "2307.09288v2",
+          54
+        ],
+        [
+          "2307.09288v2",
+          33
+        ],
+        [
+          "2307.09288v2",
+          11
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 53,
+      "question": "Among the US adults who think it's acceptable for companies to use automatic peronsal finance scores, what proportion of these people thinks because it would be effective? ",
+      "doc_name": "PI_2018.11.19_algorithms_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          11
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          12
+        ]
+      ],
+      "found_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          10
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          11
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          9
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          12
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          4
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 54,
+      "question": "How many slots are missed in Table 21?",
+      "doc_name": "2307.09288v2",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2307.09288v2",
+          48
+        ]
+      ],
+      "found_pages": [
+        [
+          "2307.09288v2",
+          70
+        ],
+        [
+          "2307.09288v2",
+          49
+        ],
+        [
+          "2307.09288v2",
+          52
+        ],
+        [
+          "2307.09288v2",
+          47
+        ],
+        [
+          "2307.09288v2",
+          53
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 62,
+      "question": "Compared to Trump in January 2019, what higher percentage of Republicans believed that Clinton in February 1995 would be an unsuccessful president in the long run?",
+      "doc_name": "PP_2019.01.17_Trump-economy_FINAL2",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          14
+        ]
+      ],
+      "found_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          13
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          14
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          4
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          24
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          11
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 72,
+      "question": "list the top-3 models in Figure 3",
+      "doc_name": "2307.09288v2",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2307.09288v2",
+          3
+        ]
+      ],
+      "found_pages": [
+        [
+          "2307.09288v2",
+          6
+        ],
+        [
+          "2307.09288v2",
+          7
+        ],
+        [
+          "2307.09288v2",
+          68
+        ],
+        [
+          "2307.09288v2",
+          17
+        ],
+        [
+          "2307.09288v2",
+          52
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 89,
+      "question": "Regarding the global iOS breakdown, what percentage of the pie chart was iOS 9?",
+      "doc_name": "reportq32015-151009093138-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "reportq32015-151009093138-lva1-app6891_95",
+          6
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 92,
+      "question": "On the chart showing average exit cap, there is one point that US, Europe, and China have the same average exit cap value. What is this value in USD million? Give me an integer",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          25
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 101,
+      "question": "What is the proportion of people who say they are very confident in Trump's ability to handle an international crisis?",
+      "doc_name": "PP_2019.01.17_Trump-economy_FINAL2",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          6
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          7
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          15
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          3
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 112,
+      "question": "What is the difference of listening time in Avg. weekly hours between 2013 and 2014?",
+      "doc_name": "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+          3
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 116,
+      "question": "What was the company's operating income for Europe in 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          46
+        ],
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          103
+        ],
+        [
+          "NYSE_ACN_2020",
+          8
+        ],
+        [
+          "NYSE_ACN_2020",
+          104
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 119,
+      "question": "What was the total revenue for UnitedHealth Group in 2019?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          84
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          55
+        ],
+        [
+          "NYSE_UNH_2020",
+          54
+        ],
+        [
+          "NYSE_UNH_2020",
+          57
+        ],
+        [
+          "NYSE_UNH_2020",
+          39
+        ],
+        [
+          "NYSE_UNH_2020",
+          96
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 141,
+      "question": "What was the amount of medical costs payable of UnitedHealth Group at the end of 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          44
+        ],
+        [
+          "NYSE_UNH_2020",
+          46
+        ],
+        [
+          "NYSE_UNH_2020",
+          53
+        ],
+        [
+          "NYSE_UNH_2020",
+          60
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          54
+        ],
+        [
+          "NYSE_UNH_2020",
+          55
+        ],
+        [
+          "NYSE_UNH_2020",
+          57
+        ],
+        [
+          "NYSE_UNH_2020",
+          98
+        ],
+        [
+          "NYSE_UNH_2020",
+          53
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.25,
+        "mrr@5": 0.2
+      }
+    },
+    {
+      "q_id": 144,
+      "question": "What was the company's operating income for the fiscal year 2018?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          40
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          72
+        ],
+        [
+          "NYSE_ACN_2020",
+          67
+        ],
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          8
+        ],
+        [
+          "NYSE_ACN_2020",
+          104
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 201,
+      "question": "By how much did the net assets of the Europe market increase from fiscal 2018 to fiscal 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          103
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          103
+        ],
+        [
+          "NYSE_ACN_2020",
+          46
+        ],
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          83
+        ],
+        [
+          "NYSE_ACN_2020",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 218,
+      "question": "Which geographic market of the company contributed the most to the fiscal 2020 revenue for the company?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          16
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          46
+        ],
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          45
+        ],
+        [
+          "NYSE_ACN_2020",
+          15
+        ],
+        [
+          "NYSE_ACN_2020",
+          16
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.2
+      }
+    },
+    {
+      "q_id": 245,
+      "question": "By how much did the earnings from operations for UnitedHealthcare grow from 2018 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          36
+        ],
+        [
+          "NYSE_UNH_2020",
+          84
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          36
+        ],
+        [
+          "NYSE_UNH_2020",
+          39
+        ],
+        [
+          "NYSE_UNH_2020",
+          37
+        ],
+        [
+          "NYSE_UNH_2020",
+          57
+        ],
+        [
+          "NYSE_UNH_2020",
+          54
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 269,
+      "question": "What is the predominant language in the data distribution, and how does it compare to the 'unknown' category?",
+      "doc_name": "2307.09288v2",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2307.09288v2",
+          20
+        ],
+        [
+          "2307.09288v2",
+          21
+        ]
+      ],
+      "found_pages": [
+        [
+          "2307.09288v2",
+          21
+        ],
+        [
+          "2307.09288v2",
+          20
+        ],
+        [
+          "2307.09288v2",
+          48
+        ],
+        [
+          "2307.09288v2",
+          52
+        ],
+        [
+          "2307.09288v2",
+          68
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 270,
+      "question": "What does the distribution shift in the Llama 2-Chat models indicate?",
+      "doc_name": "2307.09288v2",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2307.09288v2",
+          9
+        ],
+        [
+          "2307.09288v2",
+          31
+        ]
+      ],
+      "found_pages": [
+        [
+          "2307.09288v2",
+          35
+        ],
+        [
+          "2307.09288v2",
+          30
+        ],
+        [
+          "2307.09288v2",
+          3
+        ],
+        [
+          "2307.09288v2",
+          7
+        ],
+        [
+          "2307.09288v2",
+          0
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 456,
+      "question": "What is the margin of error for the age group 18-29 in the survey?",
+      "doc_name": "PI_2018.11.19_algorithms_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          29
+        ]
+      ],
+      "found_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          29
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          28
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          14
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          26
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          21
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 457,
+      "question": "Which automated process is viewed as the least acceptable by the majority of Americans?",
+      "doc_name": "PI_2018.11.19_algorithms_FINAL",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          3
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          11
+        ]
+      ],
+      "found_pages": [
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          3
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          9
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          13
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          10
+        ],
+        [
+          "PI_2018.11.19_algorithms_FINAL",
+          11
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 458,
+      "question": "How did the perception of Trump's potential success differ between Republicans and Democrats in January 2019?",
+      "doc_name": "PP_2019.01.17_Trump-economy_FINAL2",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          14
+        ]
+      ],
+      "found_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          14
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          13
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          10
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          7
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          2
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 459,
+      "question": "How do the expectations for personal financial improvement differ between Republicans and Democrats from 2004 to 2019?",
+      "doc_name": "PP_2019.01.17_Trump-economy_FINAL2",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          19
+        ]
+      ],
+      "found_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          19
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          18
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          12
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          3
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          21
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 460,
+      "question": "What is the margin of error for the 'Rep/Lean Rep' group in the survey?",
+      "doc_name": "PP_2019.01.17_Trump-economy_FINAL2",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          27
+        ]
+      ],
+      "found_pages": [
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          27
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          21
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          19
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          18
+        ],
+        [
+          "PP_2019.01.17_Trump-economy_FINAL2",
+          10
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 495,
+      "question": "What major trend occurred in the European venture capital market from 2000 to 2010?",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          12
+        ],
+        [
+          "earlybird-110722143746-phpapp02_95",
+          39
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 496,
+      "question": "What trend is depicted in the graphic comparing the number of VC funds in Europe from 1999 to 2011?",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          15
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 497,
+      "question": "How has the percentage of latent entrepreneurs in Europe changed from 2006 to 2009?",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          20
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 498,
+      "question": "Which company had the highest venture-backed exit value in Germany as of March 2011, and who was the acquirer?",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          34
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 499,
+      "question": "How does the revenue traction of the 2007 Fund compare to the 1998 and 2000 Funds over five years?",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          38
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 521,
+      "question": "Which music genre has the highest percentage in streams compared to other formats?",
+      "doc_name": "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+          9
+        ],
+        [
+          "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+          11
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 522,
+      "question": "How did the average weekly music listening hours change from 2013 to 2014?",
+      "doc_name": "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+          3
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 526,
+      "question": "How did the number of apps in the Google Play Store compare to the Apple App Store from 2012 to 2015?",
+      "doc_name": "reportq32015-151009093138-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "reportq32015-151009093138-lva1-app6891_95",
+          9
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 527,
+      "question": "What trend is shown in the adoption rate of iOS 8 from Q2 to Q3 of 2015 in Vietnam?",
+      "doc_name": "reportq32015-151009093138-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "reportq32015-151009093138-lva1-app6891_95",
+          14
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 528,
+      "question": "What is the peak time for smartphone downloads according to the user behavior data?",
+      "doc_name": "reportq32015-151009093138-lva1-app6891_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "reportq32015-151009093138-lva1-app6891_95",
+          19
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 646,
+      "question": "What was the average price paid per share during the share repurchase from August 23 to September 26, 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          39
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          39
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          80
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 647,
+      "question": "How did the gross margin change from 2020 to 2021, and what were the contributing factors?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          38
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 648,
+      "question": "How did the Selling, General, and Administrative expenses change in absolute terms and as a percentage of revenues from 2020 to 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          75
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 649,
+      "question": "How did the effective tax rate change from 2020 to 2021, and what factors contributed to this change?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 650,
+      "question": "How did the EBT as a percentage of revenues change from 2020 to 2021 for licensing revenues?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          87
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          75
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 651,
+      "question": "What are the significant changes in assets and liabilities from 2020 to 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          46
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          48
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          65
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 652,
+      "question": "How did the stock repurchase program change from 2020 to 2021 in terms of shares and average price paid per share?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          39
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          80
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 653,
+      "question": "What is the filing form type for the Officers' Certificate dated May 26, 2017?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          53
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          53
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          54
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          93
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          95
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          96
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 654,
+      "question": "Who is listed as the Chair of the Board, and what is their signature date?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          57
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          57
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          56
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          94
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          19
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          50
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 655,
+      "question": "What is the change in total assets from September 27, 2020, to September 26, 2021, and how does it relate to the changes in liabilities and stockholders' equity?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          60
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          58
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          46
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          48
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          39
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 656,
+      "question": "How did the total revenues and net income change from 2019 to 2021, and what can be inferred from the trend?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          61
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          58
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 657,
+      "question": "How did the foreign currency translation gains (losses) impact comprehensive income over the years 2019 to 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          62
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          50
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          76
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          62
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 658,
+      "question": "What were the net cash flows from investing activities for the year ended September 26, 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          46
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          63
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          63
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          46
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          67
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          49
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 659,
+      "question": "What trends can be observed in the revenue contribution percentages of Customer/licensee (w) over the three years?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          71
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          71
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          70
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          69
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          21
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 660,
+      "question": "How did the total inventory values change between September 27, 2020, and September 26, 2021, and what are the contributing factors?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          73
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          48
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          58
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          84
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          46
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 661,
+      "question": "How did the goodwill allocated to the QCT and QTL segments change from September 27, 2020, to September 26, 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          48
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          74
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          74
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          48
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          85
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 662,
+      "question": "How did the revenue from handsets compare across the years 2019, 2020, and 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          75
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          75
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 663,
+      "question": "How did the effective tax rate change from 2019 to 2021, and what are the contributing factors?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          77
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          80
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          77
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 664,
+      "question": "What are the key differences between deferred tax assets and liabilities for the fiscal years 2020 and 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          72
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          65
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          77
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 665,
+      "question": "What changes occurred in the unamortized discount and hedge accounting adjustments for long-term debt between September 26, 2021, and September 27, 2020?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          81
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          67
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          81
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          50
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          49
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          65
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 666,
+      "question": "How did the revenues from China (including Hong Kong) change from 2019 to 2021, and how does it compare to the overall revenue trend?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          86
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          86
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          87
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 667,
+      "question": "What are the changes in unallocated research and development expenses between 2019, 2020, and 2021, and how do they compare across the years?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          87
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          87
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 709,
+      "question": "How does the net income attributable to Accenture plc change from 2016 to 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          48
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          105
+        ],
+        [
+          "NYSE_ACN_2020",
+          48
+        ],
+        [
+          "NYSE_ACN_2020",
+          80
+        ],
+        [
+          "NYSE_ACN_2020",
+          69
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 710,
+      "question": "How did the revenue from Growth Markets change from 2019 to 2020 in terms of both U.S. Dollars and local currency?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          42
+        ],
+        [
+          "NYSE_ACN_2020",
+          46
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          46
+        ],
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          42
+        ],
+        [
+          "NYSE_ACN_2020",
+          41
+        ],
+        [
+          "NYSE_ACN_2020",
+          83
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 711,
+      "question": "How did the operating income and margin change for Europe from 2019 to 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          46
+        ],
+        [
+          "NYSE_ACN_2020",
+          103
+        ],
+        [
+          "NYSE_ACN_2020",
+          43
+        ],
+        [
+          "NYSE_ACN_2020",
+          42
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 712,
+      "question": "What is the primary reason for the increase in net cash from operating activities in 2020 compared to 2019?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          49
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          8
+        ],
+        [
+          "NYSE_ACN_2020",
+          49
+        ],
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          43
+        ],
+        [
+          "NYSE_ACN_2020",
+          72
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 713,
+      "question": "What is the largest category of contractual cash obligations due in the next 3-5 years?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          50
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          50
+        ],
+        [
+          "NYSE_ACN_2020",
+          85
+        ],
+        [
+          "NYSE_ACN_2020",
+          79
+        ],
+        [
+          "NYSE_ACN_2020",
+          74
+        ],
+        [
+          "NYSE_ACN_2020",
+          49
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 714,
+      "question": "What is the total number of shares remaining available for future issuance under equity compensation plans?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          55
+        ],
+        [
+          "NYSE_ACN_2020",
+          98
+        ],
+        [
+          "NYSE_ACN_2020",
+          99
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          55
+        ],
+        [
+          "NYSE_ACN_2020",
+          98
+        ],
+        [
+          "NYSE_ACN_2020",
+          39
+        ],
+        [
+          "NYSE_ACN_2020",
+          66
+        ],
+        [
+          "NYSE_ACN_2020",
+          101
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.6666666666666666,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 715,
+      "question": "What is the change in 'Total Non-current Assets' from August 31, 2019, to August 31, 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          66
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          66
+        ],
+        [
+          "NYSE_ACN_2020",
+          82
+        ],
+        [
+          "NYSE_ACN_2020",
+          103
+        ],
+        [
+          "NYSE_ACN_2020",
+          90
+        ],
+        [
+          "NYSE_ACN_2020",
+          72
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 716,
+      "question": "How did the comprehensive income attributable to Accenture PLC change from 2018 to 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          68
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          68
+        ],
+        [
+          "NYSE_ACN_2020",
+          69
+        ],
+        [
+          "NYSE_ACN_2020",
+          80
+        ],
+        [
+          "NYSE_ACN_2020",
+          48
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 717,
+      "question": "How did Accenture's net income affect total shareholders' equity from August 31, 2017, to August 31, 2018?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          69
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          69
+        ],
+        [
+          "NYSE_ACN_2020",
+          66
+        ],
+        [
+          "NYSE_ACN_2020",
+          73
+        ],
+        [
+          "NYSE_ACN_2020",
+          80
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 718,
+      "question": "What is the impact of share-based compensation expense on total shareholders' equity?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          70
+        ],
+        [
+          "NYSE_ACN_2020",
+          75
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          98
+        ],
+        [
+          "NYSE_ACN_2020",
+          25
+        ],
+        [
+          "NYSE_ACN_2020",
+          55
+        ],
+        [
+          "NYSE_ACN_2020",
+          93
+        ],
+        [
+          "NYSE_ACN_2020",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 719,
+      "question": "How does share-based compensation affect the shareholders' equity in the table?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          71
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          25
+        ],
+        [
+          "NYSE_ACN_2020",
+          98
+        ],
+        [
+          "NYSE_ACN_2020",
+          55
+        ],
+        [
+          "NYSE_ACN_2020",
+          48
+        ],
+        [
+          "NYSE_ACN_2020",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 720,
+      "question": "What was the trend in net cash provided by (used in) operating activities from 2018 to 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          49
+        ],
+        [
+          "NYSE_ACN_2020",
+          72
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          72
+        ],
+        [
+          "NYSE_ACN_2020",
+          49
+        ],
+        [
+          "NYSE_ACN_2020",
+          8
+        ],
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          46
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 721,
+      "question": "How did the value of equity method investments and investments without readily determinable fair values change from August 31, 2019, to August 31, 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          76
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          76
+        ],
+        [
+          "NYSE_ACN_2020",
+          51
+        ],
+        [
+          "NYSE_ACN_2020",
+          96
+        ],
+        [
+          "NYSE_ACN_2020",
+          98
+        ],
+        [
+          "NYSE_ACN_2020",
+          77
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 722,
+      "question": "How did the ending balance of cash flow hedges change over the fiscal years 2018 to 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          81
+        ],
+        [
+          "NYSE_ACN_2020",
+          86
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          86
+        ],
+        [
+          "NYSE_ACN_2020",
+          87
+        ],
+        [
+          "NYSE_ACN_2020",
+          72
+        ],
+        [
+          "NYSE_ACN_2020",
+          51
+        ],
+        [
+          "NYSE_ACN_2020",
+          49
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 723,
+      "question": "How did the total consideration for business acquisitions change from 2018 to 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          82
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          73
+        ],
+        [
+          "NYSE_ACN_2020",
+          15
+        ],
+        [
+          "NYSE_ACN_2020",
+          46
+        ],
+        [
+          "NYSE_ACN_2020",
+          82
+        ],
+        [
+          "NYSE_ACN_2020",
+          42
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1122,
+      "question": "Which Optum segment experienced the highest revenue growth from 2019 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          37
+        ],
+        [
+          "NYSE_UNH_2020",
+          39
+        ],
+        [
+          "NYSE_UNH_2020",
+          40
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          40
+        ],
+        [
+          "NYSE_UNH_2020",
+          84
+        ],
+        [
+          "NYSE_UNH_2020",
+          39
+        ],
+        [
+          "NYSE_UNH_2020",
+          36
+        ],
+        [
+          "NYSE_UNH_2020",
+          34
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.6666666666666666,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1123,
+      "question": "How did the number of individuals served through Medicaid and Medicare Advantage change from 2019 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          40
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          40
+        ],
+        [
+          "NYSE_UNH_2020",
+          8
+        ],
+        [
+          "NYSE_UNH_2020",
+          36
+        ],
+        [
+          "NYSE_UNH_2020",
+          35
+        ],
+        [
+          "NYSE_UNH_2020",
+          9
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1124,
+      "question": "What was the net increase in cash and cash equivalents from 2019 to 2020, and what were the main contributing factors?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          42
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          57
+        ],
+        [
+          "NYSE_UNH_2020",
+          81
+        ],
+        [
+          "NYSE_UNH_2020",
+          97
+        ],
+        [
+          "NYSE_UNH_2020",
+          67
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1125,
+      "question": "How do changes in completion factors affect medical costs payable?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          45
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          45
+        ],
+        [
+          "NYSE_UNH_2020",
+          46
+        ],
+        [
+          "NYSE_UNH_2020",
+          72
+        ],
+        [
+          "NYSE_UNH_2020",
+          44
+        ],
+        [
+          "NYSE_UNH_2020",
+          18
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1126,
+      "question": "How does a change in the medical cost PMPM quarterly trend affect the medical costs payable?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          46
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          46
+        ],
+        [
+          "NYSE_UNH_2020",
+          45
+        ],
+        [
+          "NYSE_UNH_2020",
+          72
+        ],
+        [
+          "NYSE_UNH_2020",
+          18
+        ],
+        [
+          "NYSE_UNH_2020",
+          60
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1127,
+      "question": "How does a 2% increase in market interest rate affect the fair value of financial liabilities in 2020 and 2019?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          48
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          48
+        ],
+        [
+          "NYSE_UNH_2020",
+          47
+        ],
+        [
+          "NYSE_UNH_2020",
+          67
+        ],
+        [
+          "NYSE_UNH_2020",
+          73
+        ],
+        [
+          "NYSE_UNH_2020",
+          66
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1128,
+      "question": "What is the trend in total assets from December 31, 2019, to December 31, 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          53
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          81
+        ],
+        [
+          "NYSE_UNH_2020",
+          69
+        ],
+        [
+          "NYSE_UNH_2020",
+          71
+        ],
+        [
+          "NYSE_UNH_2020",
+          83
+        ],
+        [
+          "NYSE_UNH_2020",
+          37
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1129,
+      "question": "How did UnitedHealth Group's basic and diluted earnings per share change from 2018 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          36
+        ],
+        [
+          "NYSE_UNH_2020",
+          54
+        ],
+        [
+          "NYSE_UNH_2020",
+          64
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          55
+        ],
+        [
+          "NYSE_UNH_2020",
+          56
+        ],
+        [
+          "NYSE_UNH_2020",
+          57
+        ],
+        [
+          "NYSE_UNH_2020",
+          54
+        ],
+        [
+          "NYSE_UNH_2020",
+          37
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.3333333333333333,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1130,
+      "question": "How did the comprehensive income attributable to UnitedHealth Group common shareholders change from 2018 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          55
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          55
+        ],
+        [
+          "NYSE_UNH_2020",
+          56
+        ],
+        [
+          "NYSE_UNH_2020",
+          57
+        ],
+        [
+          "NYSE_UNH_2020",
+          37
+        ],
+        [
+          "NYSE_UNH_2020",
+          54
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1131,
+      "question": "How did the retained earnings change from 2018 to 2020 for the company?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          56
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          37
+        ],
+        [
+          "NYSE_UNH_2020",
+          76
+        ],
+        [
+          "NYSE_UNH_2020",
+          63
+        ],
+        [
+          "NYSE_UNH_2020",
+          39
+        ],
+        [
+          "NYSE_UNH_2020",
+          81
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1132,
+      "question": "How did the cash flows from operating activities change from 2018 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          57
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          37
+        ],
+        [
+          "NYSE_UNH_2020",
+          79
+        ],
+        [
+          "NYSE_UNH_2020",
+          97
+        ],
+        [
+          "NYSE_UNH_2020",
+          36
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1133,
+      "question": "How did the acquisitions impact redeemable noncontrolling interests from 2019 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          63
+        ],
+        [
+          "NYSE_UNH_2020",
+          81
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          63
+        ],
+        [
+          "NYSE_UNH_2020",
+          56
+        ],
+        [
+          "NYSE_UNH_2020",
+          81
+        ],
+        [
+          "NYSE_UNH_2020",
+          71
+        ],
+        [
+          "NYSE_UNH_2020",
+          82
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1134,
+      "question": "How did the fair value of available-for-sale debt securities change from 2019 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          65
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          66
+        ],
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          69
+        ],
+        [
+          "NYSE_UNH_2020",
+          65
+        ],
+        [
+          "NYSE_UNH_2020",
+          67
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1135,
+      "question": "What is the total fair value of available-for-sale debt securities due after ten years, and how does it compare to held-to-maturity securities in this category?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          66
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          66
+        ],
+        [
+          "NYSE_UNH_2020",
+          65
+        ],
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          67
+        ],
+        [
+          "NYSE_UNH_2020",
+          69
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1136,
+      "question": "How did the total fair value of debt securities available-for-sale change from December 31, 2019, to December 31, 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          69
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          66
+        ],
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          65
+        ],
+        [
+          "NYSE_UNH_2020",
+          69
+        ],
+        [
+          "NYSE_UNH_2020",
+          73
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1137,
+      "question": "What was the trend in net carrying value for customer-related intangible assets from 2019 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          71
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          71
+        ],
+        [
+          "NYSE_UNH_2020",
+          83
+        ],
+        [
+          "NYSE_UNH_2020",
+          63
+        ],
+        [
+          "NYSE_UNH_2020",
+          81
+        ],
+        [
+          "NYSE_UNH_2020",
+          84
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1138,
+      "question": "What are the differences in total short-term borrowings and long-term debt between December 31, 2020, and December 31, 2019?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          73
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          73
+        ],
+        [
+          "NYSE_UNH_2020",
+          74
+        ],
+        [
+          "NYSE_UNH_2020",
+          98
+        ],
+        [
+          "NYSE_UNH_2020",
+          69
+        ],
+        [
+          "NYSE_UNH_2020",
+          48
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1139,
+      "question": "What is the trend in the total provision for income taxes from 2018 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          74
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          74
+        ],
+        [
+          "NYSE_UNH_2020",
+          75
+        ],
+        [
+          "NYSE_UNH_2020",
+          76
+        ],
+        [
+          "NYSE_UNH_2020",
+          72
+        ],
+        [
+          "NYSE_UNH_2020",
+          55
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1140,
+      "question": "How did the gross unrecognized tax benefits change from 2018 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          76
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          76
+        ],
+        [
+          "NYSE_UNH_2020",
+          75
+        ],
+        [
+          "NYSE_UNH_2020",
+          55
+        ],
+        [
+          "NYSE_UNH_2020",
+          81
+        ],
+        [
+          "NYSE_UNH_2020",
+          78
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1141,
+      "question": "How did the common share repurchase activities change from 2019 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          77
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          77
+        ],
+        [
+          "NYSE_UNH_2020",
+          31
+        ],
+        [
+          "NYSE_UNH_2020",
+          44
+        ],
+        [
+          "NYSE_UNH_2020",
+          78
+        ],
+        [
+          "NYSE_UNH_2020",
+          64
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1142,
+      "question": "How did the expected volatility for stock options change from 2018 to 2020?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          79
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          78
+        ],
+        [
+          "NYSE_UNH_2020",
+          79
+        ],
+        [
+          "NYSE_UNH_2020",
+          77
+        ],
+        [
+          "NYSE_UNH_2020",
+          39
+        ],
+        [
+          "NYSE_UNH_2020",
+          31
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1280,
+      "question": "How do the LLaMA 1 and LLaMA 2 models compare in terms of truthfulness and toxicity across different parameter sizes?",
+      "doc_name": "2307.09288v2",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2307.09288v2",
+          7
+        ],
+        [
+          "2307.09288v2",
+          21
+        ],
+        [
+          "2307.09288v2",
+          22
+        ]
+      ],
+      "found_pages": [
+        [
+          "2307.09288v2",
+          30
+        ],
+        [
+          "2307.09288v2",
+          21
+        ],
+        [
+          "2307.09288v2",
+          22
+        ],
+        [
+          "2307.09288v2",
+          69
+        ],
+        [
+          "2307.09288v2",
+          68
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.6666666666666666,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1296,
+      "question": "How did the venture capital landscape change in Europe between 1999 and 2011, and what were the implications for early-stage VC fundraising?",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          15
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1297,
+      "question": "How does the growth trajectory of the 2007 fund compare to the 1998 and 2000 funds over the first five years, and what does this suggest about the market environment during that period?",
+      "doc_name": "earlybird-110722143746-phpapp02_95",
+      "domain": "Research report / Introduction",
+      "gold_pages": [
+        [
+          "earlybird-110722143746-phpapp02_95",
+          38
+        ]
+      ],
+      "found_pages": [],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1336,
+      "question": "How did the changes in interest and dividend income and the net gains on marketable securities impact the investment and other income, net, from 2020 to 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          76
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          49
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          66
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1337,
+      "question": "How did the changes in Selling, General and Administrative (SG&A) expenses and income tax expenses between 2020 and 2021 affect the company's financial performance?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          58
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1338,
+      "question": "How did the earnings before tax (EBT) and revenues change across different segments from 2020 to 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          87
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1339,
+      "question": "How did the changes in deferred tax assets and liabilities affect Qualcomm's financial statements in 2021, and what were the main factors influencing these changes over the prior year?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          54
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          18
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          46
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1340,
+      "question": "What are the different levels of fair value measurements for assets and liabilities, and how do they relate to the marketable securities and their maturity dates?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          66
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          67
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          68
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          88
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          88
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          68
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          67
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          66
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          69
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1351,
+      "question": "How did the operating expenses and operating income change from fiscal year 2019 to 2020, and what were the contributing factors?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          47
+        ],
+        [
+          "NYSE_ACN_2020",
+          43
+        ],
+        [
+          "NYSE_ACN_2020",
+          8
+        ],
+        [
+          "NYSE_ACN_2020",
+          46
+        ],
+        [
+          "NYSE_ACN_2020",
+          41
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1352,
+      "question": "What are the main categories of cash obligations and their distribution over the next five years for Accenture as mentioned in the 2020 financial report?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          50
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          101
+        ],
+        [
+          "NYSE_ACN_2020",
+          69
+        ],
+        [
+          "NYSE_ACN_2020",
+          38
+        ],
+        [
+          "NYSE_ACN_2020",
+          59
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1353,
+      "question": "What are the key financial documents and leadership roles mentioned in Accenture's Form 10-K, and how do they relate to the company's governance and financial reporting?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          53
+        ],
+        [
+          "NYSE_ACN_2020",
+          58
+        ],
+        [
+          "NYSE_ACN_2020",
+          59
+        ],
+        [
+          "NYSE_ACN_2020",
+          60
+        ],
+        [
+          "NYSE_ACN_2020",
+          63
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          57
+        ],
+        [
+          "NYSE_ACN_2020",
+          11
+        ],
+        [
+          "NYSE_ACN_2020",
+          59
+        ],
+        [
+          "NYSE_ACN_2020",
+          54
+        ],
+        [
+          "NYSE_ACN_2020",
+          14
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.2,
+        "mrr@5": 0.3333333333333333
+      }
+    },
+    {
+      "q_id": 1354,
+      "question": "How did the issuance of Class A shares for employee share programs affect the total shareholders' equity and what were the net cash changes in financing activities related to share transactions for the year 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          71
+        ],
+        [
+          "NYSE_ACN_2020",
+          72
+        ],
+        [
+          "NYSE_ACN_2020",
+          76
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          101
+        ],
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          12
+        ],
+        [
+          "NYSE_ACN_2020",
+          70
+        ],
+        [
+          "NYSE_ACN_2020",
+          39
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1355,
+      "question": "How did the adoption of ASU 2016-02 (Topic 842) affect the balance sheet, and what are the ranges of useful lives for different asset categories?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          63
+        ],
+        [
+          "NYSE_ACN_2020",
+          77
+        ],
+        [
+          "NYSE_ACN_2020",
+          78
+        ],
+        [
+          "NYSE_ACN_2020",
+          84
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          77
+        ],
+        [
+          "NYSE_ACN_2020",
+          78
+        ],
+        [
+          "NYSE_ACN_2020",
+          40
+        ],
+        [
+          "NYSE_ACN_2020",
+          103
+        ],
+        [
+          "NYSE_ACN_2020",
+          63
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.75,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1356,
+      "question": "What are the changes in deferred revenues and earnings per share from 2019 to 2020?",
+      "doc_name": "NYSE_ACN_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_ACN_2020",
+          48
+        ],
+        [
+          "NYSE_ACN_2020",
+          79
+        ],
+        [
+          "NYSE_ACN_2020",
+          80
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_ACN_2020",
+          79
+        ],
+        [
+          "NYSE_ACN_2020",
+          90
+        ],
+        [
+          "NYSE_ACN_2020",
+          48
+        ],
+        [
+          "NYSE_ACN_2020",
+          89
+        ],
+        [
+          "NYSE_ACN_2020",
+          43
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.6666666666666666,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1458,
+      "question": "How do the fair values and gross unrealized losses of U.S. agency mortgage-backed securities change from 2019 to 2020 for available-for-sale debt securities?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          66
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          66
+        ],
+        [
+          "NYSE_UNH_2020",
+          65
+        ],
+        [
+          "NYSE_UNH_2020",
+          42
+        ],
+        [
+          "NYSE_UNH_2020",
+          69
+        ],
+        [
+          "NYSE_UNH_2020",
+          63
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1459,
+      "question": "How did the net carrying value of customer-related intangible assets change from 2019 to 2020, and how is this related to the amortization expenses in those years?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          71
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          71
+        ],
+        [
+          "NYSE_UNH_2020",
+          63
+        ],
+        [
+          "NYSE_UNH_2020",
+          84
+        ],
+        [
+          "NYSE_UNH_2020",
+          70
+        ],
+        [
+          "NYSE_UNH_2020",
+          79
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1460,
+      "question": "How did the net deferred income tax liabilities change from 2019 to 2020, and what were the major contributing factors?",
+      "doc_name": "NYSE_UNH_2020",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NYSE_UNH_2020",
+          75
+        ]
+      ],
+      "found_pages": [
+        [
+          "NYSE_UNH_2020",
+          75
+        ],
+        [
+          "NYSE_UNH_2020",
+          74
+        ],
+        [
+          "NYSE_UNH_2020",
+          79
+        ],
+        [
+          "NYSE_UNH_2020",
+          76
+        ],
+        [
+          "NYSE_UNH_2020",
+          63
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1486,
+      "question": "How does the SPECTER model perform in comparison to SciBERT in terms of clustering academic topics and various evaluation metrics?",
+      "doc_name": "2020.acl-main.207",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ],
+        [
+          "2020.acl-main.207",
+          6
+        ],
+        [
+          "2020.acl-main.207",
+          5
+        ],
+        [
+          "2020.acl-main.207",
+          8
+        ],
+        [
+          "2020.acl-main.207",
+          0
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1487,
+      "question": "How does the inclusion of venue information and the removal of abstract data affect the performance of the SPECTER model across different tasks?",
+      "doc_name": "2020.acl-main.207",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.207",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.207",
+          6
+        ],
+        [
+          "2020.acl-main.207",
+          7
+        ],
+        [
+          "2020.acl-main.207",
+          2
+        ],
+        [
+          "2020.acl-main.207",
+          8
+        ],
+        [
+          "2020.acl-main.207",
+          5
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1488,
+      "question": "How do the clustering patterns and performance metrics compare between the SPECTER and SciBERT models across different tasks?",
+      "doc_name": "2020.acl-main.207",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ],
+        [
+          "2020.acl-main.207",
+          6
+        ],
+        [
+          "2020.acl-main.207",
+          5
+        ],
+        [
+          "2020.acl-main.207",
+          1
+        ],
+        [
+          "2020.acl-main.207",
+          0
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1489,
+      "question": "How does the performance of the SPECTER model vary with different configurations and how does it compare to other models across different tasks?",
+      "doc_name": "2020.acl-main.207",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.207",
+          5
+        ],
+        [
+          "2020.acl-main.207",
+          6
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ],
+        [
+          "2020.acl-main.207",
+          6
+        ],
+        [
+          "2020.acl-main.207",
+          1
+        ],
+        [
+          "2020.acl-main.207",
+          5
+        ],
+        [
+          "2020.acl-main.207",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1490,
+      "question": "How does SPECTER's performance compare to SciBERT when using different training signals across various evaluation metrics?",
+      "doc_name": "2020.acl-main.207",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.207",
+          6
+        ],
+        [
+          "2020.acl-main.207",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ],
+        [
+          "2020.acl-main.207",
+          6
+        ],
+        [
+          "2020.acl-main.207",
+          5
+        ],
+        [
+          "2020.acl-main.207",
+          1
+        ],
+        [
+          "2020.acl-main.207",
+          8
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1491,
+      "question": "How do the clustering patterns and performance metrics compare between SPECTER and SciBERT models?",
+      "doc_name": "2020.acl-main.207",
+      "domain": "Academic paper",
+      "gold_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ]
+      ],
+      "found_pages": [
+        [
+          "2020.acl-main.207",
+          7
+        ],
+        [
+          "2020.acl-main.207",
+          6
+        ],
+        [
+          "2020.acl-main.207",
+          1
+        ],
+        [
+          "2020.acl-main.207",
+          5
+        ],
+        [
+          "2020.acl-main.207",
+          11
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1624,
+      "question": "Compare the share repurchase activities and dividends between 2020 and 2021, and explain the trends observed.",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          39
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1625,
+      "question": "How did the share repurchases and comprehensive income of Qualcomm Inc. change from fiscal year 2020 to fiscal year 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          39
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          62
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          54
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          55
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          18
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1626,
+      "question": "How did the financial metrics for research and development expenses and net cash provided by operating activities change from 2020 to 2021, and what were the key factors influencing these changes?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          46
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1627,
+      "question": "How did the company's financial performance in terms of revenue, cost of revenues, and research and development expenses change from 2020 to 2021, and what impact did these changes have on the gross margin?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          47
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1628,
+      "question": "How did the changes in restricted stock units (RSUs) and tax benefits associated with share-based awards impact the financial outcomes for the company in 2021 compared to 2020?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          80
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          80
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          71
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 0.5,
+        "mrr@5": 0.5
+      }
+    },
+    {
+      "q_id": 1629,
+      "question": "Compare the changes in EBT (Earnings Before Tax) for the QCT and QSI segments between 2020 and 2021.",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          44
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          86
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1630,
+      "question": "What are the key changes in inventory and property, plant, and equipment values from 2020 to 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          73
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          38
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          48
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          40
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 0.0,
+        "recall@5": 0.0,
+        "mrr@5": 0.0
+      }
+    },
+    {
+      "q_id": 1631,
+      "question": "How did the changes in tax benefits related to share-based awards and research and development tax credits impact the effective tax rate from 2019 to 2021?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          77
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          41
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          77
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          75
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.25
+      }
+    },
+    {
+      "q_id": 1632,
+      "question": "How did the total gross deferred tax assets and total net deferred tax assets change from September 27, 2020 to September 26, 2021, and what might have contributed to these changes based on the financial data provided?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          78
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          76
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ]
+      ],
+      "scores": {
+        "hit@1": 1.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 1.0
+      }
+    },
+    {
+      "q_id": 1633,
+      "question": "How has the effective tax rate changed over the years 2019 to 2021, and what are the significant factors influencing these changes?",
+      "doc_name": "NASDAQ_QCOM_2021",
+      "domain": "Financial report",
+      "gold_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          77
+        ]
+      ],
+      "found_pages": [
+        [
+          "NASDAQ_QCOM_2021",
+          43
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          42
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          79
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          77
+        ],
+        [
+          "NASDAQ_QCOM_2021",
+          37
+        ]
+      ],
+      "scores": {
+        "hit@1": 0.0,
+        "hit@5": 1.0,
+        "recall@5": 1.0,
+        "mrr@5": 0.25
+      }
+    }
+  ]
+}
