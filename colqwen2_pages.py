@@ -18,7 +18,7 @@ from qdrant_client import models
 from clip_pages import evaluate_pages, list_pages
 from utils.evaluation import load_questions
 from utils.pdf_sets import DATA_DIR
-from utils.vector_db import COLQWEN2_COLLECTION, get_client, only_document
+from utils.vector_db import COLQWEN2_COLLECTION, get_client, pdf_filter
 
 EMBEDDINGS = DATA_DIR / "colqwen2_pages.npz"
 COLQWEN2_VECTOR = "colqwen2"
@@ -98,7 +98,7 @@ def search(client, questions, question_vectors, inside_document=False, limit=50)
         models.QueryRequest(
             query=vectors.tolist(),
             using=COLQWEN2_VECTOR,
-            filter=only_document(q["doc_name"]) if inside_document else None,
+            filter=pdf_filter(q, inside_document),
             limit=limit,
             with_payload=True,
         )

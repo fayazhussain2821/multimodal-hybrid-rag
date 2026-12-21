@@ -26,7 +26,7 @@ from utils.vector_db import (
     create_collection,
     get_client,
     load_chunks,
-    only_document,
+    pdf_filter,
 )
 
 K1 = 1.2  # the usual starting values for BM25
@@ -100,7 +100,7 @@ def search(client, questions, inside_document=False, limit=50):
         models.QueryRequest(
             query=question_vector(q["question"]),
             using=BM25_VECTOR,
-            filter=only_document(q["doc_name"]) if inside_document else None,
+            filter=pdf_filter(q, inside_document),
             limit=limit,
             with_payload=["chunk_id", "doc_name", "page_id"],
         )

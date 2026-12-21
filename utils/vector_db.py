@@ -55,3 +55,22 @@ def only_document(doc_name):
     return models.Filter(
         must=[models.FieldCondition(key="doc_name", match=models.MatchValue(value=doc_name))]
     )
+
+
+def pdf_filter(question, inside_document):
+    """Which PDFs may this question search? None means all of them.
+
+    inside_document   only the correct PDF (we tell the search which one it is)
+    only_pdfs         the PDFs that pdf_filter.py picked from the words of the question
+    """
+    if inside_document:
+        return only_document(question["doc_name"])
+    if question.get("only_pdfs"):
+        return models.Filter(
+            must=[
+                models.FieldCondition(
+                    key="doc_name", match=models.MatchAny(any=question["only_pdfs"])
+                )
+            ]
+        )
+    return None
