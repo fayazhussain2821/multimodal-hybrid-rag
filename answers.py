@@ -14,8 +14,11 @@ import random
 import re
 import statistics
 
+import numpy as np
+
+from compare import likely_range
 from utils.evaluation import load_questions
-from utils.pdf_sets import DATA_DIR, QUESTIONS, RESULTS_DIR
+from utils.pdf_sets import DATA_DIR, QUESTIONS, RESULTS_DIR, SCANNED_PDFS
 
 SETUPS = ["no_pages", "page_text", "page_images", "gold_images"]
 SEARCHED = {"page_text", "page_images"}  # these get pages that can be wrong
@@ -35,7 +38,7 @@ def load_answer_key():
 def load_answers(model, questions):
     path = DATA_DIR / f"answers_{model}.jsonl"
     if not path.exists():
-        raise SystemExit(f"{path} is missing. Run notebooks/answers.ipynb on Colab first.")
+        raise SystemExit(f"{path} is missing. Run notebooks/answers.ipynb first.")
     with path.open(encoding="utf-8") as file:
         rows = [json.loads(line) for line in file]
     answers = {(row["q_id"], row["setup"]): row for row in rows}
@@ -120,6 +123,30 @@ def print_table(rows):
     print("  tokens, seconds   the middle value (median) for one question")
 
 
+def print_changes(rows, questions):
+    """Compare the numbers score question by question, also for readable and scanned PDFs."""
+    scores = {(r["q_id"], r["setup"]): r["checks"]["numbers"] for r in rows}
+    questions = [q for q in questions if scores[q["q_id"], SETUPS[0]] is not None]
+    values = {s: np.array([scores[q["q_id"], s] for q in questions]) for s in SETUPS}
+    scanned = np.array([q["doc_name"] in SCANNED_PDFS for q in questions])
+    groups = {"all": scanned | True, "readable": ~scanned, "scanned": scanned}
+
+    print("\n  Numbers score" + "".join(f"{f'{name} ({g.sum()})':>16}" for name, g in groups.items()))
+    for setup in SETUPS:
+        print(f"  {setup:<13}" + "".join(f"{values[setup][g].mean():>16.1%}" for g in groups.values()))
+
+    print("\n  Change in the numbers score, with its 95% range")
+    for a, b in [("page_text", "page_images"), ("page_images", "gold_images")]:
+        for name, group in groups.items():
+            change = (values[b] - values[a])[group]
+            low, high = likely_range(change)
+            verdict = "could be luck" if low <= 0 <= high else "clear difference"
+            print(
+                f"  {a + ' -> ' + b:<28}{name:<10}{100 * change.mean():>+6.1f}"
+                f"   {100 * low:+.1f} to {100 * high:+.1f}  ({verdict})"
+            )
+
+
 def show_examples(questions, answers, answer_key, count):
     for q in random.Random(0).sample(questions, count):
         print(f"\n{'=' * 80}\nq_id {q['q_id']} | {q['doc_name']}\nQUESTION: {q['question']}")
@@ -150,6 +177,7 @@ def main():
 
     print(f"\n=== {args.model} | {len(questions)} questions ===")
     print_table(rows)
+    print_changes(rows, questions)
     RESULTS_DIR.mkdir(exist_ok=True)
     path = RESULTS_DIR / f"answers_{args.model}.json"
     path.write_text(json.dumps(rows, indent=2, ensure_ascii=False), encoding="utf-8")
