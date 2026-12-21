@@ -26,3 +26,9 @@ On the first PDFs: no pages 0.0%, page text 41.8%, page pictures 49.3%, correct 
 2. Over all questions, page pictures beat page text.
 3. On readable PDFs alone, page pictures are not clearly better than page text.
 4. With the correct pages, the answers are better than with the pages we found.
+
+## One technical change during the test
+
+The first try stopped with "out of memory" on the first question with page pictures. We had
+seen two replies by then, both NOT FOUND, and no score. We now split the same model over
+Kaggle's two GPUs. The model, prompt, pages and picture size stay the same.
