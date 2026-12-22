@@ -1,0 +1,4701 @@
+[
+  {
+    "q_id": 8,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        8
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        2
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        14
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        3
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        20
+      ]
+    ],
+    "answer": "Answer: 43%\nSource: Page 2",
+    "input_tokens": 2484,
+    "output_tokens": 12,
+    "seconds": 2.61,
+    "question": "Among all interviewees in the survey, what percentage of people are 18-29 years old and think possible for computers to make decisions without human bias? ",
+    "correct_answer": "50%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 25,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        8
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        11
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        10
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        14
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        13
+      ]
+    ],
+    "answer": "Answer: 11%\nSource: Page 1",
+    "input_tokens": 1192,
+    "output_tokens": 12,
+    "seconds": 1.33,
+    "question": "What is the combined percentage of Album Sales % and Song Sales % for the Country genre?",
+    "correct_answer": "23",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 29,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        8
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        7
+      ],
+      [
+        "2307.09288v2",
+        76
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        5
+      ],
+      [
+        "2307.09288v2",
+        68
+      ]
+    ],
+    "answer": "Answer: Java developers outnumber Windows Phone developers by 17.2%.\nSource: Page 1, Line 1",
+    "input_tokens": 2590,
+    "output_tokens": 26,
+    "seconds": 3.95,
+    "question": "Between Java and WP, how large is the difference in percentage of their global developers mindshare?",
+    "correct_answer": "17.5",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 51,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2307.09288v2",
+        47
+      ],
+      [
+        "2307.09288v2",
+        49
+      ],
+      [
+        "2307.09288v2",
+        6
+      ],
+      [
+        "2307.09288v2",
+        33
+      ],
+      [
+        "2307.09288v2",
+        48
+      ]
+    ],
+    "answer": "Answer: Llama 2 performs best on all evaluation settings and models except the QUAC 0-shot where Llama 1 30B performs slightly better.\nSource: Page 2, Table 23",
+    "input_tokens": 5981,
+    "output_tokens": 45,
+    "seconds": 13.88,
+    "question": "which model performs best in 0-shot setting on QUAC dataset according to Table 23?",
+    "correct_answer": "Llama 1 33B",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 53,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        10
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        9
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        12
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        11
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        18
+      ]
+    ],
+    "answer": "Answer: 31% of US adults who think it's acceptable for companies to use automatic personal finance scores think it would be effective.\nSource: Page 5, line 18",
+    "input_tokens": 2609,
+    "output_tokens": 39,
+    "seconds": 4.61,
+    "question": "Among the US adults who think it's acceptable for companies to use automatic peronsal finance scores, what proportion of these people thinks because it would be effective? ",
+    "correct_answer": "31%",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 54,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2307.09288v2",
+        48
+      ],
+      [
+        "2307.09288v2",
+        47
+      ],
+      [
+        "2307.09288v2",
+        65
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        91
+      ],
+      [
+        "NYSE_UNH_2020",
+        39
+      ]
+    ],
+    "answer": "Answer: 0\nSource: Page 2",
+    "input_tokens": 4814,
+    "output_tokens": 11,
+    "seconds": 7.53,
+    "question": "How many slots are missed in Table 21?",
+    "correct_answer": "8",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 62,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        4
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        13
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        14
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        24
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        9
+      ]
+    ],
+    "answer": "Answer: 18 percentage points higher\nSource: Page 2, line 2",
+    "input_tokens": 2276,
+    "output_tokens": 19,
+    "seconds": 2.82,
+    "question": "Compared to Trump in January 2019, what higher percentage of Republicans believed that Clinton in February 1995 would be an unsuccessful president in the long run?",
+    "correct_answer": "45%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 72,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        10
+      ],
+      [
+        "2307.09288v2",
+        3
+      ],
+      [
+        "2307.09288v2",
+        57
+      ],
+      [
+        "2307.09288v2",
+        33
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        31
+      ]
+    ],
+    "answer": "Answer: Toolformer, Llama 2-Chat, and GPT-3\nSource: Page 3, file: 2307.09288v2",
+    "input_tokens": 2679,
+    "output_tokens": 40,
+    "seconds": 4.76,
+    "question": "list the top-3 models in Figure 3",
+    "correct_answer": "['Vicuna13b-v1.3', 'PaLM Bison', 'Vicuna13b-v1.1']",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 89,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        6
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        14
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        5
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        8
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        7
+      ]
+    ],
+    "answer": "Answer: 8%\nSource: Page 1",
+    "input_tokens": 930,
+    "output_tokens": 11,
+    "seconds": 1.05,
+    "question": "Regarding the global iOS breakdown, what percentage of the pie chart was iOS 9?",
+    "correct_answer": "51%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 92,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        25
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        5
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        26
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        27
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        6
+      ]
+    ],
+    "answer": "Answer: $400M\nSource: Page 1",
+    "input_tokens": 1014,
+    "output_tokens": 14,
+    "seconds": 1.27,
+    "question": "On the chart showing average exit cap, there is one point that US, Europe, and China have the same average exit cap value. What is this value in USD million? Give me an integer",
+    "correct_answer": "300 million",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 101,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        6
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        7
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        15
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        3
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        8
+      ]
+    ],
+    "answer": "Answer: 31%\nSource: 32",
+    "input_tokens": 2645,
+    "output_tokens": 12,
+    "seconds": 3.14,
+    "question": "What is the proportion of people who say they are very confident in Trump's ability to handle an international crisis?",
+    "correct_answer": "26%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 112,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        3
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        17
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        4
+      ],
+      [
+        "2307.09288v2",
+        51
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        10
+      ]
+    ],
+    "answer": "Answer: The difference in Avg. weekly hours between 2013 and 2014 is 2 hours.\nSource: Page 1",
+    "input_tokens": 1731,
+    "output_tokens": 32,
+    "seconds": 2.94,
+    "question": "What is the difference of listening time in Avg. weekly hours between 2013 and 2014?",
+    "correct_answer": "6",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 116,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        103
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        4
+      ],
+      [
+        "NYSE_ACN_2020",
+        46
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        6
+      ]
+    ],
+    "answer": "Answer: $1,799,431 million\nSource: Page 2, Line 16",
+    "input_tokens": 3776,
+    "output_tokens": 25,
+    "seconds": 6.04,
+    "question": "What was the company's operating income for Europe in 2020?",
+    "correct_answer": "The operating income for Europe in 2020 was $1,799 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 119,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        96
+      ],
+      [
+        "NYSE_UNH_2020",
+        32
+      ],
+      [
+        "NYSE_UNH_2020",
+        98
+      ],
+      [
+        "NYSE_UNH_2020",
+        58
+      ],
+      [
+        "NYSE_UNH_2020",
+        37
+      ]
+    ],
+    "answer": "Answer: $242,155 million\nSource: Page 1, NYSE_UNH_2020",
+    "input_tokens": 5018,
+    "output_tokens": 28,
+    "seconds": 9.39,
+    "question": "What was the total revenue for UnitedHealth Group in 2019?",
+    "correct_answer": "The total revenue for UnitedHealth Group in 2019 was $ 242,155million.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 141,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        37
+      ],
+      [
+        "NYSE_UNH_2020",
+        72
+      ],
+      [
+        "NYSE_UNH_2020",
+        58
+      ],
+      [
+        "NYSE_UNH_2020",
+        98
+      ],
+      [
+        "NYSE_UNH_2020",
+        60
+      ]
+    ],
+    "answer": "Answer: $21,872 million\nSource: Page 7, 2020",
+    "input_tokens": 5687,
+    "output_tokens": 23,
+    "seconds": 11.06,
+    "question": "What was the amount of medical costs payable of UnitedHealth Group at the end of 2020?",
+    "correct_answer": "The amount of medical costs payable at the end of 2020 was $21,872 million.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 144,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        48
+      ],
+      [
+        "NYSE_ACN_2020",
+        40
+      ],
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        103
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        40
+      ]
+    ],
+    "answer": "Answer: $2,708,674 million\nSource: Page 4, Line 10",
+    "input_tokens": 5302,
+    "output_tokens": 25,
+    "seconds": 10.26,
+    "question": "What was the company's operating income for the fiscal year 2018?",
+    "correct_answer": "The operating income for the fiscal year 2018 was $5,899 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 201,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        46
+      ],
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        103
+      ],
+      [
+        "NYSE_ACN_2020",
+        83
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        41
+      ]
+    ],
+    "answer": "Answer: $1,079,904 - $814,358 = $265,546\nSource: Page 3, fiscal 2019 and fiscal 2020 net assets.",
+    "input_tokens": 5087,
+    "output_tokens": 54,
+    "seconds": 11.84,
+    "question": "By how much did the net assets of the Europe market increase from fiscal 2018 to fiscal 2020?",
+    "correct_answer": "The net assets of the Europe market increased by $677,933 from fiscal 2018 to fiscal 2020 ($1,079,904 in 2020 minus $1,402,971 in 2018).",
+    "checks": {
+      "numbers": 0.3333333333333333,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 218,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        16
+      ],
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        15
+      ],
+      [
+        "NYSE_ACN_2020",
+        46
+      ],
+      [
+        "NYSE_ACN_2020",
+        42
+      ]
+    ],
+    "answer": "Answer: North America\nSource: Page 3, Line 10",
+    "input_tokens": 4798,
+    "output_tokens": 16,
+    "seconds": 7.87,
+    "question": "Which geographic market of the company contributed the most to the fiscal 2020 revenue for the company?",
+    "correct_answer": "North America contributed the most with 47% of the fiscal 2020 revenue.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 245,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        36
+      ],
+      [
+        "NYSE_UNH_2020",
+        82
+      ],
+      [
+        "NYSE_UNH_2020",
+        39
+      ],
+      [
+        "NYSE_UNH_2020",
+        40
+      ],
+      [
+        "NYSE_UNH_2020",
+        83
+      ]
+    ],
+    "answer": "Answer: The earnings from operations for UnitedHealthcare increased by $2,033 million from 2018 to 2020.\nSource: Page 3, Line 11",
+    "input_tokens": 4543,
+    "output_tokens": 43,
+    "seconds": 9.43,
+    "question": "By how much did the earnings from operations for UnitedHealthcare grow from 2018 to 2020?",
+    "correct_answer": "The earnings from operations for UnitedHealthcare grew by $3,246 million from 2018 ($9,113 million) to 2020 ($12,359 million).",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 269,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2307.09288v2",
+        21
+      ],
+      [
+        "2307.09288v2",
+        20
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        9
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        7
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        11
+      ]
+    ],
+    "answer": "Answer: The predominant language in the data distribution is English, with 89.70% of the data. The 'unknown' category, which includes programming code data, accounts for 8.38% of the data.\nSource: Page 1 (file: 2307.09288v2)",
+    "input_tokens": 2540,
+    "output_tokens": 71,
+    "seconds": 6.49,
+    "question": "What is the predominant language in the data distribution, and how does it compare to the 'unknown' category?",
+    "correct_answer": "English is the predominant language at 89.70%, compared to 8.38% for the 'unknown' category.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 270,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2307.09288v2",
+        31
+      ],
+      [
+        "2307.09288v2",
+        23
+      ],
+      [
+        "2307.09288v2",
+        4
+      ],
+      [
+        "2307.09288v2",
+        57
+      ],
+      [
+        "2307.09288v2",
+        71
+      ]
+    ],
+    "answer": "Answer: The distribution shift in the Llama 2-Chat models indicates that the worst answers are progressively removed, shifting the distribution to the right. This is shown in Figure 20, where the worst answers are progressively removed, shifting the distribution to the right.\nSource: Page 2, file: 2307.09288v2",
+    "input_tokens": 4153,
+    "output_tokens": 76,
+    "seconds": 10.81,
+    "question": "What does the distribution shift in the Llama 2-Chat models indicate?",
+    "correct_answer": "The distribution shift indicates a progression in model performance and alignment with human feedback from SFT to RLHF.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 456,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        29
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        28
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        8
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        26
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        6
+      ]
+    ],
+    "answer": "Answer: 7.5 percentage points\nSource: Page 1, file: PI_2018.11.19_algorithms_FINAL",
+    "input_tokens": 3030,
+    "output_tokens": 33,
+    "seconds": 4.94,
+    "question": "What is the margin of error for the age group 18-29 in the survey?",
+    "correct_answer": "±7.5 percentage points",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 457,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        9
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        18
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        3
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        12
+      ],
+      [
+        "PI_2018.11.19_algorithms_FINAL",
+        13
+      ]
+    ],
+    "answer": "Answer: The automated personal finance score is viewed as the least acceptable by the majority of Americans, with 67% of Americans saying it is unacceptable.\nSource: Page 4, line 12",
+    "input_tokens": 2366,
+    "output_tokens": 42,
+    "seconds": 4.28,
+    "question": "Which automated process is viewed as the least acceptable by the majority of Americans?",
+    "correct_answer": "The personal finance score using many types of consumer data.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 458,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        14
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        8
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        3
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        5
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        9
+      ]
+    ],
+    "answer": "Answer: Republicans are more likely to say Trump will be successful in the long run (65%) compared to Democrats (80%). Republicans are also more likely to say it is too early to tell whether Trump will be successful (25% vs. 16%).\nSource: Page 1, file: PP_2019.01.17_Trump-economy_FINAL2",
+    "input_tokens": 2458,
+    "output_tokens": 83,
+    "seconds": 6.63,
+    "question": "How did the perception of Trump's potential success differ between Republicans and Democrats in January 2019?",
+    "correct_answer": "65% of Republicans thought Trump would be successful, while 80% of Democrats believed he would be unsuccessful.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 459,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        18
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        19
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        3
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        14
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        4
+      ]
+    ],
+    "answer": "Answer: Republicans are more likely than Democrats to expect their personal financial situation to improve over the next year, with 65% of Republicans expecting improvement compared to 43% of Democrats. This difference has remained consistent over the years, from 2004 to 2019.\nSource: Page 2, Survey of U.S. adults conducted Jan. 9-14, 2019.",
+    "input_tokens": 2306,
+    "output_tokens": 89,
+    "seconds": 6.66,
+    "question": "How do the expectations for personal financial improvement differ between Republicans and Democrats from 2004 to 2019?",
+    "correct_answer": "Republicans consistently have higher expectations for financial improvement than Democrats, with notable fluctuations and a peak at 84% in 2019.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 460,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        27
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        21
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        14
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        15
+      ],
+      [
+        "PP_2019.01.17_Trump-economy_FINAL2",
+        12
+      ]
+    ],
+    "answer": "Answer: 4.5 percentage points\nSource: Page 1",
+    "input_tokens": 2347,
+    "output_tokens": 15,
+    "seconds": 2.78,
+    "question": "What is the margin of error for the 'Rep/Lean Rep' group in the survey?",
+    "correct_answer": "4.5 percentage points.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 495,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        12
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        30
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        11
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        14
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        23
+      ]
+    ],
+    "answer": "Answer: The European venture capital market experienced a significant imbalance between supply and demand, with a 50% drop in venture deal flow from 2005 onwards, leading to a major gap in supply of capital compared to the demand for deals.\nSource: Page 1",
+    "input_tokens": 1159,
+    "output_tokens": 57,
+    "seconds": 3.81,
+    "question": "What major trend occurred in the European venture capital market from 2000 to 2010?",
+    "correct_answer": "A significant supply gap in venture capital emerged by 2010.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 496,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        15
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        12
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        38
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        26
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        10
+      ]
+    ],
+    "answer": "Answer: The number of VC funds in Germany decreased from 1,600 in 1999 to 1,000 in 2011.\nSource: Page 1",
+    "input_tokens": 1189,
+    "output_tokens": 43,
+    "seconds": 3.01,
+    "question": "What trend is depicted in the graphic comparing the number of VC funds in Europe from 1999 to 2011?",
+    "correct_answer": "The number of VC funds in Europe decreased by 63% from 1999 to 2011.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 497,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        20
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        12
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        33
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        23
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        30
+      ]
+    ],
+    "answer": "Answer: The percentage of latent entrepreneurs in Europe has increased from 50% in 2006 to 5.2% in 2009.\nSource: Page 1, line 10",
+    "input_tokens": 1193,
+    "output_tokens": 46,
+    "seconds": 3.18,
+    "question": "How has the percentage of latent entrepreneurs in Europe changed from 2006 to 2009?",
+    "correct_answer": "The percentage increased from 5.2% in 2006 to 7.4% in 2009.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 498,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        34
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        4
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        15
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        32
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        31
+      ]
+    ],
+    "answer": "Answer: Summit & TA Associates acquired Big Point for $600 million.\nSource: Page 1",
+    "input_tokens": 1208,
+    "output_tokens": 22,
+    "seconds": 1.87,
+    "question": "Which company had the highest venture-backed exit value in Germany as of March 2011, and who was the acquirer?",
+    "correct_answer": "Big Point with $600 million, acquired by Summit & TA Associates.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 499,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        38
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        37
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        30
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        14
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        15
+      ]
+    ],
+    "answer": "Answer: The 2007 Fund generated €66.6M in revenue traction over five years, while the 1998 Fund generated €14.5M and the 2000 Fund generated €1a5M.\nSource: Page 1, Year 2007 Fund, Year 1-5 Revenue Traction per Fund Generation (Year 1-5)",
+    "input_tokens": 1354,
+    "output_tokens": 86,
+    "seconds": 5.6,
+    "question": "How does the revenue traction of the 2007 Fund compare to the 1998 and 2000 Funds over five years?",
+    "correct_answer": "The 2007 Fund shows significantly higher revenue traction, reaching €84.5 in Year 5, compared to €6.6 for the 1998 Fund and €7.6 for the 2000 Fund.",
+    "checks": {
+      "numbers": 0.25,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 521,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        9
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        11
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        10
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        8
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        6
+      ]
+    ],
+    "answer": "Answer: Dance/Elec has the highest percentage in streams compared to other formats, with 51% of total equivalent streams.\nSource: Page 1, Line 10",
+    "input_tokens": 868,
+    "output_tokens": 37,
+    "seconds": 2.44,
+    "question": "Which music genre has the highest percentage in streams compared to other formats?",
+    "correct_answer": "Rock has the highest percentage in streams at 82%.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 522,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        3
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        4
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        17
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        20
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        5
+      ]
+    ],
+    "answer": "Answer: The average weekly music listening hours increased by 30% from 2013 to 2014.\nSource: Page 1",
+    "input_tokens": 876,
+    "output_tokens": 33,
+    "seconds": 2.24,
+    "question": "How did the average weekly music listening hours change from 2013 to 2014?",
+    "correct_answer": "The average weekly music listening hours increased by 30% from 19 hours in 2013 to 25 hours in 2014.",
+    "checks": {
+      "numbers": 0.3333333333333333,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 526,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        9
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        30
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        10
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        6
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        28
+      ]
+    ],
+    "answer": "Answer: Google Play Store grew by more than 50% last year, with over 1.6 million apps compared to Apple's App Store with 1.5 million apps.\nSource: Page 1, 2015\nAnswer: The number of apps in the Google Play Store grew by more than 50% last year, with over 1.6 million apps compared to Apple's App Store with 1.5 million apps.\nSource: Page 1, 2015",
+    "input_tokens": 999,
+    "output_tokens": 106,
+    "seconds": 6.32,
+    "question": "How did the number of apps in the Google Play Store compare to the Apple App Store from 2012 to 2015?",
+    "correct_answer": "The Google Play Store overtook the Apple App Store in 2014 and maintained a lead in 2015.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 527,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        14
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        6
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        5
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        15
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        8
+      ]
+    ],
+    "answer": "Answer: iOS 8's adoption rate in Vietnam saw a decline from 20% in Q2 to 13% in Q3 of 2015.\nSource: Page 1",
+    "input_tokens": 961,
+    "output_tokens": 42,
+    "seconds": 2.83,
+    "question": "What trend is shown in the adoption rate of iOS 8 from Q2 to Q3 of 2015 in Vietnam?",
+    "correct_answer": "The adoption rate of iOS 8 increased from 29% in Q2/2015 to 52% in Q3/2015.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 528,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        19
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        24
+      ],
+      [
+        "reportq32015-151009093138-lva1-app6891_95",
+        18
+      ],
+      [
+        "nielsen2015musicbizpresentation-final-150526143534-lva1-app6891_95",
+        15
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        7
+      ]
+    ],
+    "answer": "Answer: The peak time for smartphone downloads is between 12:00 PM and 2:00 PM.\nSource: Page 1, file: reportq32015-151009093138-lva1-app6891_95",
+    "input_tokens": 2198,
+    "output_tokens": 65,
+    "seconds": 5.52,
+    "question": "What is the peak time for smartphone downloads according to the user behavior data?",
+    "correct_answer": "Around 19:00 (7 PM).",
+    "checks": {
+      "numbers": 0.3333333333333333,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 646,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        39
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        39
+      ],
+      [
+        "NYSE_UNH_2020",
+        77
+      ],
+      [
+        "NYSE_UNH_2020",
+        31
+      ]
+    ],
+    "answer": "Answer: $141.32\nSource: Page 2, NASDAQ_QCOM_2021",
+    "input_tokens": 4572,
+    "output_tokens": 26,
+    "seconds": 8.18,
+    "question": "What was the average price paid per share during the share repurchase from August 23 to September 26, 2021?",
+    "correct_answer": "$141.32",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 647,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        41
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        42
+      ],
+      [
+        "NYSE_ACN_2020",
+        43
+      ]
+    ],
+    "answer": "Answer: The gross margin percentage decreased from 61% in 2020 to 58% in 2021. The decrease was primarily due to lower licensing revenues from Huawei recorded in fiscal 2020 and lower higher margin QTL licensing revenues in proportion to QCT revenues.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 4444,
+    "output_tokens": 80,
+    "seconds": 12.02,
+    "question": "How did the gross margin change from 2020 to 2021, and what were the contributing factors?",
+    "correct_answer": "The gross margin decreased from 61% in 2020 to 58% in 2021, mainly due to decreased licensing revenues from Huawei and increased QCT gross margin.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 648,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        42
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        61
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        87
+      ],
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ]
+    ],
+    "answer": "Answer: Selling, general, and administrative expenses increased by $265 million in absolute terms and as a percentage of revenues from 2020 to 2021, from 9% to 7%.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 4130,
+    "output_tokens": 63,
+    "seconds": 9.71,
+    "question": "How did the Selling, General, and Administrative expenses change in absolute terms and as a percentage of revenues from 2020 to 2021?",
+    "correct_answer": "The SG&A expenses increased by $265 but decreased from 9% to 7% of revenues.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 649,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ],
+      [
+        "NYSE_ACN_2020",
+        44
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        77
+      ],
+      [
+        "NYSE_ACN_2020",
+        43
+      ],
+      [
+        "NYSE_ACN_2020",
+        48
+      ]
+    ],
+    "answer": "Answer: The effective tax rate increased from 23.5% in fiscal 2020 to 12% in fiscal 2021. This increase was primarily due to lower benefits from final determinations of prior year taxes and the phased-in effects of U.S. tax reform, partially offset by higher tax benefits from share-based payments.\nSource: Page 3, NASDAQ_QCOM_2021",
+    "input_tokens": 5309,
+    "output_tokens": 89,
+    "seconds": 15.95,
+    "question": "How did the effective tax rate change from 2020 to 2021, and what factors contributed to this change?",
+    "correct_answer": "The effective tax rate increased from 9% in 2020 to 12% in 2021 due to changes in benefits and provisions.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 650,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        87
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        41
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        86
+      ]
+    ],
+    "answer": "Answer: The EBT as a percentage of revenues increased from 68% in 2020 to 73% in 2021 for licensing revenues.\nSource: Page 2, NASDAQ_QCOM_2021",
+    "input_tokens": 4517,
+    "output_tokens": 53,
+    "seconds": 10.14,
+    "question": "How did the EBT as a percentage of revenues change from 2020 to 2021 for licensing revenues?",
+    "correct_answer": "The EBT as a percentage of revenues for licensing increased by 5 percentage points from 2020 to 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 651,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ],
+      [
+        "NYSE_ACN_2020",
+        95
+      ],
+      [
+        "NYSE_ACN_2020",
+        87
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        60
+      ],
+      [
+        "NYSE_UNH_2020",
+        67
+      ]
+    ],
+    "answer": "Answer: The significant changes in assets and liabilities from 2020 to 2021 include a decrease in current liabilities from $8,672 million to $11,951 million, an increase in deferred tax assets from $1,351 million to $1,591 million, and an increase in long-term debt from $15,226 million to $13,701 million. The total assets increased from $35,594 million to $41,240 million, while the total liabilities increased from $29,517 million to $31,290 million.\nSource: Page 3 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 3605,
+    "output_tokens": 160,
+    "seconds": 15.01,
+    "question": "What are the significant changes in assets and liabilities from 2020 to 2021?",
+    "correct_answer": "Cash increased by $1,165 million, inventories by $630 million, and short-term debt by $1,544 million, while accounts receivable decreased by $424 million, long-term debt by $1,525 million, and noncurrent income taxes by $159 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 652,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        39
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        47
+      ],
+      [
+        "NYSE_UNH_2020",
+        31
+      ],
+      [
+        "NYSE_UNH_2020",
+        77
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        79
+      ]
+    ],
+    "answer": "Answer: In 2021, the stock repurchase program saw a decrease in the number of shares repurchased from 22 million to 14 million, while the average price paid per share increased from $245.97 to $300.58.\nSource: Page 3, NASDAQ_QCOM_2021",
+    "input_tokens": 4834,
+    "output_tokens": 76,
+    "seconds": 12.95,
+    "question": "How did the stock repurchase program change from 2020 to 2021 in terms of shares and average price paid per share?",
+    "correct_answer": "The shares repurchased decreased from 31 in 2020 to 24 in 2021, while the average price paid per share increased from $79.32 to $141.17.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 653,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        53
+      ],
+      [
+        "NYSE_ACN_2020",
+        58
+      ],
+      [
+        "NYSE_UNH_2020",
+        90
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        82
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        2
+      ]
+    ],
+    "answer": "Answer: Officers' Certificate, dated May 26, 2017, for the Floating Rate Notes due 2019, the Floating Rate Notes due 2020, the Floating Rate Notes due 2023, the 1.850% Notes due 2019, the 2.100% Notes due 2020, the 2.600% Notes due 2023, the 2.900% Notes due 2024, the 3.250% Notes due 2027 and the 4.300% Notes due 2047.\nSource: Page 2 (file: NYSE_ACN_2020)",
+    "input_tokens": 6084,
+    "output_tokens": 167,
+    "seconds": 26.31,
+    "question": "What is the filing form type for the Officers' Certificate dated May 26, 2017?",
+    "correct_answer": "The filing form type for the Officers' Certificate dated May 26, 2017, is 8-K.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 654,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        57
+      ],
+      [
+        "NYSE_ACN_2020",
+        60
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        58
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        15
+      ],
+      [
+        "NYSE_UNH_2020",
+        31
+      ]
+    ],
+    "answer": "Answer: Mark D. McLaughlin is listed as the Chair of the Board, and their signature date is November 3, 2021.\nSource: Page 3 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 3663,
+    "output_tokens": 51,
+    "seconds": 7.59,
+    "question": "Who is listed as the Chair of the Board, and what is their signature date?",
+    "correct_answer": "Mark D. McLaughlin is listed as the Chair of the Board, and the signature date is November 3, 2021.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 655,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        60
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        64
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        84
+      ]
+    ],
+    "answer": "Answer: The change in total assets from September 27, 2020, to September 26, 2021, is $5,656 million (41,240 - 35,594). This increase is primarily due to an increase in current assets by $1,556 million (20,075 - 18,519) and a decrease in liabilities by $1,414 million (31,290 - 29,517). The increase in stockholders' equity is $1,776 million (9,950 - 6,077), which includes an increase in retained earnings of $4,538 million (9,822 - 5,284) and an increase in accumulated other comprehensive income of $128 million (128 - 207).\nSource: Page 1 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 3934,
+    "output_tokens": 220,
+    "seconds": 20.7,
+    "question": "What is the change in total assets from September 27, 2020, to September 26, 2021, and how does it relate to the changes in liabilities and stockholders' equity?",
+    "correct_answer": "The total assets increased by $5,646 million, which corresponds to an increase in both liabilities by $1,773 million and stockholders' equity by $3,873 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 656,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        61
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        40
+      ],
+      [
+        "NYSE_UNH_2020",
+        37
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        86
+      ],
+      [
+        "NYSE_UNH_2020",
+        96
+      ]
+    ],
+    "answer": "Answer: The total revenues increased from $24,273 million in 2019 to $33,566 million in 2021, representing a 36% increase. The net income also increased from $4,386 million in 2019 to $9,043 million in 2021, showing a 114% increase. This trend suggests a significant growth in both revenue and profitability for the company over the two years.\nSource: Page 1 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 4920,
+    "output_tokens": 126,
+    "seconds": 17.34,
+    "question": "How did the total revenues and net income change from 2019 to 2021, and what can be inferred from the trend?",
+    "correct_answer": "Total revenues and net income increased significantly from 2019 to 2021, indicating strong growth.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 657,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        62
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        71
+      ],
+      [
+        "NYSE_UNH_2020",
+        55
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        84
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        67
+      ]
+    ],
+    "answer": "Answer: The foreign currency translation gains (losses) had a net impact of $1,191 million on comprehensive income from 2019 to 2021. In 2021, the gain was $40 million, in 2020 it was $60 million, and in 2019 it was $110 million.\nSource: Page 1 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 4401,
+    "output_tokens": 101,
+    "seconds": 13.52,
+    "question": "How did the foreign currency translation gains (losses) impact comprehensive income over the years 2019 to 2021?",
+    "correct_answer": "Foreign currency translation gains (losses) contributed positively in 2020 and 2021 but negatively in 2019.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 658,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        63
+      ],
+      [
+        "NYSE_ACN_2020",
+        72
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        66
+      ],
+      [
+        "NYSE_UNH_2020",
+        97
+      ]
+    ],
+    "answer": "Answer: $3,356 million\nSource: Page 2, NASDAQ_QCOM_2021",
+    "input_tokens": 6228,
+    "output_tokens": 26,
+    "seconds": 13.35,
+    "question": "What were the net cash flows from investing activities for the year ended September 26, 2021?",
+    "correct_answer": "Net cash used by investing activities was $(3,356) million.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 659,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        71
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        70
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        40
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        38
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        21
+      ]
+    ],
+    "answer": "Answer: Customer/licensee (w) had a revenue contribution of 23% in 2021, 10% in 2020, and 24% in 2019.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 4863,
+    "output_tokens": 63,
+    "seconds": 12.54,
+    "question": "What trends can be observed in the revenue contribution percentages of Customer/licensee (w) over the three years?",
+    "correct_answer": "The revenue contribution of Customer/licensee (w) decreased from 24% in 2019 to 10% in 2020 and then increased to 23% in 2021.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 660,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        67
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        73
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        84
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ]
+    ],
+    "answer": "Answer: The total inventory values increased by $630 million between September 27, 2020, and September 26, 2021. The increase was primarily driven by the increase in demand for 5G products.\nSource: Page 3, September 26, 2021, September 27, 2020, and the increase in inventories.",
+    "input_tokens": 4798,
+    "output_tokens": 89,
+    "seconds": 13.95,
+    "question": "How did the total inventory values change between September 27, 2020, and September 26, 2021, and what are the contributing factors?",
+    "correct_answer": "The total inventory values increased from $2,598 million in 2020 to $3,228 million in 2021, driven by increases in raw materials, work-in-process, and finished goods.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 661,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        74
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        86
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        85
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        71
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        75
+      ]
+    ],
+    "answer": "Answer: The goodwill allocated to the QCT segment increased from $5,605 million at September 27, 2020 to $6,523 million at September 26, 2021, while the goodwill allocated to the QTL segment increased from $718 million to $723 million during the same period.\nSource: Page 1 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 4674,
+    "output_tokens": 96,
+    "seconds": 14.18,
+    "question": "How did the goodwill allocated to the QCT and QTL segments change from September 27, 2020, to September 26, 2021?",
+    "correct_answer": "Goodwill increased for QCT by $918 million and for QTL by $5 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 662,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        75
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ],
+      [
+        "NYSE_UNH_2020",
+        59
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        40
+      ]
+    ],
+    "answer": "Answer: In 2021, the revenue from handsets was $16,830 million, in 2020 it was $10,461 million, and in 2019 it was $9,793 million.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 5393,
+    "output_tokens": 74,
+    "seconds": 14.72,
+    "question": "How did the revenue from handsets compare across the years 2019, 2020, and 2021?",
+    "correct_answer": "Revenue from handsets increased each year, from $9,793 million in 2019 to $16,830 million in 2021.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 663,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        77
+      ],
+      [
+        "NYSE_ACN_2020",
+        44
+      ],
+      [
+        "NYSE_ACN_2020",
+        43
+      ],
+      [
+        "NYSE_ACN_2020",
+        48
+      ]
+    ],
+    "answer": "Answer: The effective tax rate increased from 22.5% in 2019 to 23.5% in 2020. The higher effective tax rate for fiscal 2020 was primarily due to lower benefits from final determinations of prior year taxes and the phased-in effects of U.S. tax reform, partially offset by higher tax benefits from share-based payments.\nSource: Page 2, NASDAQ_QCOM_2021",
+    "input_tokens": 5308,
+    "output_tokens": 99,
+    "seconds": 16.81,
+    "question": "How did the effective tax rate change from 2019 to 2021, and what are the contributing factors?",
+    "correct_answer": "The effective tax rate decreased from 41% in 2019 to 12% in 2021, influenced by factors such as FDII deduction, share-based awards, and R&D tax credits.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 664,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        75
+      ],
+      [
+        "NYSE_ACN_2020",
+        90
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        72
+      ],
+      [
+        "NYSE_ACN_2020",
+        75
+      ]
+    ],
+    "answer": "Answer: The key differences between deferred tax assets and liabilities for the fiscal years 2020 and 2021 include a significant increase in deferred tax assets from $3,973,443 to $5,398,955, while deferred tax liabilities decreased from $1,425,512 to $774,000. The valuation allowance increased from $757,799 to $1,926,000 in 2021, reflecting the uncertainty surrounding the realization of deferred tax assets.\nSource: Page 2 (file: NYSE_ACN_2020)",
+    "input_tokens": 6187,
+    "output_tokens": 144,
+    "seconds": 24.63,
+    "question": "What are the key differences between deferred tax assets and liabilities for the fiscal years 2020 and 2021?",
+    "correct_answer": "Deferred tax assets increased from $3,595M in 2020 to $4,227M in 2021, and deferred tax liabilities increased from $572M in 2020 to $774M in 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 665,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        81
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        67
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        63
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        50
+      ]
+    ],
+    "answer": "Answer: The unamortized discount decreased by $26 million, and the hedge accounting adjustments increased by $7 million.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 5725,
+    "output_tokens": 42,
+    "seconds": 13.12,
+    "question": "What changes occurred in the unamortized discount and hedge accounting adjustments for long-term debt between September 26, 2021, and September 27, 2020?",
+    "correct_answer": "The unamortized discount decreased from $(260) million to $(234) million, while hedge accounting adjustments decreased from $14 million to $7 million.",
+    "checks": {
+      "numbers": 0.25,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 666,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        86
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        20
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        22
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NYSE_ACN_2020",
+        79
+      ]
+    ],
+    "answer": "Answer: The revenues from China (including Hong Kong) increased from $11,610 million in 2019 to $22,512 million in 2021, representing a significant growth of $10,892 million. This growth is higher than the overall revenue increase from $24,273 million in 2019 to $33,566 million in 2021, which is a growth of $9,293 million.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 5119,
+    "output_tokens": 126,
+    "seconds": 18.13,
+    "question": "How did the revenues from China (including Hong Kong) change from 2019 to 2021, and how does it compare to the overall revenue trend?",
+    "correct_answer": "Revenues from China (including Hong Kong) increased from $11,610 million in 2019 to $22,512 million in 2021, outpacing the overall revenue growth.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 667,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        87
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        41
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        47
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        75
+      ]
+    ],
+    "answer": "Answer: The unallocated research and development expenses increased from $1,820 million in 2020 to $7,176 million in 2021, a 2,356 million increase. This represents a 21% increase in 2021 compared to 2020.\nSource: Page 2, 2021, and Page 3, 2021",
+    "input_tokens": 5069,
+    "output_tokens": 94,
+    "seconds": 15.35,
+    "question": "What are the changes in unallocated research and development expenses between 2019, 2020, and 2021, and how do they compare across the years?",
+    "correct_answer": "Unallocated R&D expenses increased from ($989M) in 2019 to ($1,046M) in 2020 and further to ($1,820M) in 2021, showing a consistent rise over the three years.",
+    "checks": {
+      "numbers": 0.3333333333333333,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 709,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        68
+      ],
+      [
+        "NYSE_ACN_2020",
+        80
+      ],
+      [
+        "NYSE_ACN_2020",
+        40
+      ],
+      [
+        "NYSE_ACN_2020",
+        105
+      ],
+      [
+        "NYSE_ACN_2020",
+        57
+      ]
+    ],
+    "answer": "Answer: The net income attributable to Accenture plc increased from $4,112,000 in 2016 to $5,108,000 in 2020.\nSource: Page 3, Item 6, \"Selected Financial Data\" - Net income attributable to Accenture plc for 2016 is $4,112,000 and for 2020 is $5,108,000.",
+    "input_tokens": 4391,
+    "output_tokens": 106,
+    "seconds": 13.84,
+    "question": "How does the net income attributable to Accenture plc change from 2016 to 2020?",
+    "correct_answer": "The net income attributable to Accenture plc increased from $4,112 million in 2016 to $5,108 million in 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 710,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        46
+      ],
+      [
+        "NYSE_ACN_2020",
+        41
+      ],
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        42
+      ],
+      [
+        "NYSE_ACN_2020",
+        73
+      ]
+    ],
+    "answer": "Answer: The revenue from Growth Markets increased by 5% in U.S. Dollars and by 8% in local currency from 2019 to 2020.\nSource: Page 1, NYSE_ACN_2020",
+    "input_tokens": 5235,
+    "output_tokens": 54,
+    "seconds": 12.71,
+    "question": "How did the revenue from Growth Markets change from 2019 to 2020 in terms of both U.S. Dollars and local currency?",
+    "correct_answer": "Revenue from Growth Markets increased by 5% in U.S. Dollars and 8% in local currency from 2019 to 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 711,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        103
+      ],
+      [
+        "NYSE_ACN_2020",
+        46
+      ],
+      [
+        "NYSE_ACN_2020",
+        43
+      ],
+      [
+        "NYSE_ACN_2020",
+        21
+      ]
+    ],
+    "answer": "Answer: Operating income for Europe decreased by $214 million, or 14%, from $2,013 million in 2019 to $1,799 million in 2020. The operating margin for Europe decreased by 214 basis points, from 14% in 2019 to 12% in 2020.\nSource: Page 2, NYSE_ACN_2020",
+    "input_tokens": 5469,
+    "output_tokens": 101,
+    "seconds": 17.38,
+    "question": "How did the operating income and margin change for Europe from 2019 to 2020?",
+    "correct_answer": "Europe's operating income decreased by $214 million, with the margin dropping from 14% to 12%.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 712,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        49
+      ],
+      [
+        "NYSE_UNH_2020",
+        57
+      ],
+      [
+        "NYSE_ACN_2020",
+        72
+      ],
+      [
+        "NYSE_UNH_2020",
+        42
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        63
+      ]
+    ],
+    "answer": "Answer: The primary reason for the increase in net cash from operating activities in 2020 compared to 2019 was higher net income and changes in operating assets and liabilities, including higher collections on net client balances (receivables from clients, contract assets and deferred revenues). Source: Page 1, NYSE_ACN_2020\nAnswer: The primary reason for the increase in net cash from operating activities in 2020 compared to 2019 was higher net income and changes in operating assets and liabilities, including higher collections on net client balances (receivables from clients, contract assets and deferred revenues). Source: Page 1, NYSE_ACN_2020",
+    "input_tokens": 6499,
+    "output_tokens": 150,
+    "seconds": 26.73,
+    "question": "What is the primary reason for the increase in net cash from operating activities in 2020 compared to 2019?",
+    "correct_answer": "Higher net income and changes in operating assets and liabilities.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 713,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        50
+      ],
+      [
+        "NYSE_UNH_2020",
+        43
+      ],
+      [
+        "NYSE_UNH_2020",
+        66
+      ],
+      [
+        "NYSE_UNH_2020",
+        62
+      ],
+      [
+        "NYSE_UNH_2020",
+        98
+      ]
+    ],
+    "answer": "Answer: The largest category of contractual cash obligations due in the next 3-5 years is Long-term debt and related interest, with a value of $8 million.\nSource: Page 1 (file: NYSE_ACN_2020)",
+    "input_tokens": 4835,
+    "output_tokens": 53,
+    "seconds": 11.03,
+    "question": "What is the largest category of contractual cash obligations due in the next 3-5 years?",
+    "correct_answer": "Operating leases, totaling $828 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 714,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        55
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        79
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        39
+      ],
+      [
+        "NYSE_UNH_2020",
+        78
+      ],
+      [
+        "NYSE_ACN_2020",
+        101
+      ]
+    ],
+    "answer": "Answer: 18,293,838\nSource: Page 1 (file: NYSE_ACN_2020)",
+    "input_tokens": 5076,
+    "output_tokens": 33,
+    "seconds": 10.02,
+    "question": "What is the total number of shares remaining available for future issuance under equity compensation plans?",
+    "correct_answer": "50,260,632 shares.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 715,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        66
+      ],
+      [
+        "NYSE_ACN_2020",
+        87
+      ],
+      [
+        "NYSE_ACN_2020",
+        90
+      ],
+      [
+        "NYSE_ACN_2020",
+        78
+      ],
+      [
+        "NYSE_ACN_2020",
+        93
+      ]
+    ],
+    "answer": "Answer: $5,009,568\nSource: Page 1 (file: NYSE_ACN_2020)",
+    "input_tokens": 5362,
+    "output_tokens": 32,
+    "seconds": 11.07,
+    "question": "What is the change in 'Total Non-current Assets' from August 31, 2019, to August 31, 2020?",
+    "correct_answer": "The 'Total Non-current Assets' increased by $4,989,558 from 2019 to 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 716,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        68
+      ],
+      [
+        "NYSE_ACN_2020",
+        80
+      ],
+      [
+        "NYSE_ACN_2020",
+        57
+      ],
+      [
+        "NYSE_ACN_2020",
+        62
+      ],
+      [
+        "NYSE_ACN_2020",
+        40
+      ]
+    ],
+    "answer": "Answer: Comprehensive income attributable to Accenture PLC increased from $3,730,974 thousand in 2018 to $5,386,579 thousand in 2020.\nSource: Page 1 (file: NYSE_ACN_2020)",
+    "input_tokens": 3482,
+    "output_tokens": 66,
+    "seconds": 8.07,
+    "question": "How did the comprehensive income attributable to Accenture PLC change from 2018 to 2020?",
+    "correct_answer": "The comprehensive income attributable to Accenture PLC increased from $3,578,520 in 2018 to $5,386,579 in 2020.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 717,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        71
+      ],
+      [
+        "NYSE_ACN_2020",
+        40
+      ],
+      [
+        "NYSE_ACN_2020",
+        69
+      ],
+      [
+        "NYSE_ACN_2020",
+        70
+      ],
+      [
+        "NYSE_ACN_2020",
+        9
+      ]
+    ],
+    "answer": "Answer: Accenture's net income increased total shareholders' equity from $1,095,026 thousand to $4,870,764 thousand from August 31, 2017, to August 31, 2018.\nSource: Page 3, ACCENTURE 2020 FORM 10-K, F-8, and Page 4, ACCENTURE 2020 FORM 10-K, F-9",
+    "input_tokens": 4074,
+    "output_tokens": 107,
+    "seconds": 12.93,
+    "question": "How did Accenture's net income affect total shareholders' equity from August 31, 2017, to August 31, 2018?",
+    "correct_answer": "Accenture's net income increased total shareholders' equity by $4,059,907.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 718,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        70
+      ],
+      [
+        "NYSE_ACN_2020",
+        71
+      ],
+      [
+        "NYSE_ACN_2020",
+        69
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        71
+      ],
+      [
+        "NYSE_UNH_2020",
+        64
+      ]
+    ],
+    "answer": "Answer: The share-based compensation expense for the year ended August 31, 2020, was $1,093,253 thousand, which is included in the \"Share-based compensation expense\" line item in the consolidated shareholders' equity statements. This expense is subtracted from the total shareholders' equity, reducing it by $1,093,253 thousand.\nSource: Page 2 (file: NYSE_ACN_2020)",
+    "input_tokens": 4371,
+    "output_tokens": 102,
+    "seconds": 13.52,
+    "question": "What is the impact of share-based compensation expense on total shareholders' equity?",
+    "correct_answer": "Share-based compensation increased total shareholders' equity by $1,093,253.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 719,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        49
+      ],
+      [
+        "NYSE_ACN_2020",
+        98
+      ],
+      [
+        "NYSE_ACN_2020",
+        70
+      ],
+      [
+        "NYSE_ACN_2020",
+        71
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        71
+      ]
+    ],
+    "answer": "Answer: Share-based compensation expense is recorded as a reduction in Additional Paid-in Capital and is included in the Shareholders' Equity section of the table. For example, in the 2020 table, the Shareholders' Equity section shows a reduction in Additional Paid-in Capital of $1,023,794 and $1,118,284 for the years ended August 31, 2020, and 2019, respectively.\nSource: Page 3, ACCENTURE 2020 FORM 10-K F-9",
+    "input_tokens": 5022,
+    "output_tokens": 125,
+    "seconds": 17.79,
+    "question": "How does share-based compensation affect the shareholders' equity in the table?",
+    "correct_answer": "Share-based compensation increases Restricted Share Units and Additional Paid-in Capital, totaling $1,197,806.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 720,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        72
+      ],
+      [
+        "NYSE_ACN_2020",
+        49
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        63
+      ],
+      [
+        "NYSE_UNH_2020",
+        42
+      ]
+    ],
+    "answer": "Answer: The net cash provided by operating activities increased from $6,026,691 in 2018 to $8,215,152 in 2020.\nSource: Page 1 (file: NYSE_ACN_2020)",
+    "input_tokens": 5701,
+    "output_tokens": 64,
+    "seconds": 15.13,
+    "question": "What was the trend in net cash provided by (used in) operating activities from 2018 to 2020?",
+    "correct_answer": "The net cash provided by operating activities increased from 2018 to 2020.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 721,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        76
+      ],
+      [
+        "NYSE_ACN_2020",
+        51
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        74
+      ],
+      [
+        "NYSE_ACN_2020",
+        86
+      ],
+      [
+        "NYSE_ACN_2020",
+        95
+      ]
+    ],
+    "answer": "Answer: The value of equity method investments increased from $161 million to $214 million, while the value of investments without readily determinable fair values increased from $49 million to $93 million.\nSource: Page 3, NYSE_ACN_2020",
+    "input_tokens": 4751,
+    "output_tokens": 61,
+    "seconds": 11.48,
+    "question": "How did the value of equity method investments and investments without readily determinable fair values change from August 31, 2019, to August 31, 2020?",
+    "correct_answer": "Equity method investments increased, while investments without readily determinable fair values decreased.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 722,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        81
+      ],
+      [
+        "NYSE_ACN_2020",
+        86
+      ],
+      [
+        "NYSE_ACN_2020",
+        87
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        66
+      ],
+      [
+        "NYSE_ACN_2020",
+        68
+      ]
+    ],
+    "answer": "Answer: The ending balance of cash flow hedges decreased from $63,714 thousand in fiscal 2020 to $38,993 thousand in fiscal 2019, and further decreased to $84,010 thousand in fiscal 2018.\nSource: Page 2 (file: NYSE_ACN_2020)",
+    "input_tokens": 4616,
+    "output_tokens": 83,
+    "seconds": 12.82,
+    "question": "How did the ending balance of cash flow hedges change over the fiscal years 2018 to 2020?",
+    "correct_answer": "The ending balance of cash flow hedges increased from (84,010) in 2018 to 63,714 in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 723,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        82
+      ],
+      [
+        "NYSE_UNH_2020",
+        81
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ],
+      [
+        "NYSE_UNH_2020",
+        70
+      ],
+      [
+        "NYSE_UNH_2020",
+        80
+      ]
+    ],
+    "answer": "Answer: The total consideration for business acquisitions increased from $596,148 thousand in 2018 to $1,513,910 thousand in 2020.\nSource: Page 2 (file: NYSE_UNH_2020)",
+    "input_tokens": 5445,
+    "output_tokens": 63,
+    "seconds": 13.85,
+    "question": "How did the total consideration for business acquisitions change from 2018 to 2020?",
+    "correct_answer": "The total consideration for business acquisitions increased from $596,148 in 2018 to $1,513,910 in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1122,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        40
+      ],
+      [
+        "NYSE_UNH_2020",
+        39
+      ],
+      [
+        "NYSE_UNH_2020",
+        37
+      ],
+      [
+        "NYSE_UNH_2020",
+        84
+      ],
+      [
+        "NYSE_UNH_2020",
+        83
+      ]
+    ],
+    "answer": "Answer: OptumHealth experienced the highest revenue growth from 2019 to 2020, with a 9% increase in revenues.\nSource: Page 2, Line 11",
+    "input_tokens": 7400,
+    "output_tokens": 43,
+    "seconds": 19.21,
+    "question": "Which Optum segment experienced the highest revenue growth from 2019 to 2020?",
+    "correct_answer": "OptumHealth experienced the highest revenue growth of 31%.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1123,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        40
+      ],
+      [
+        "NYSE_UNH_2020",
+        8
+      ],
+      [
+        "NYSE_UNH_2020",
+        37
+      ],
+      [
+        "NYSE_UNH_2020",
+        38
+      ],
+      [
+        "NYSE_UNH_2020",
+        36
+      ]
+    ],
+    "answer": "Answer: The number of individuals served through Medicaid increased by 720,000 from 2019 to 2020, while the number of individuals served through Medicare Advantage increased by 440,000.\nSource: Page 1, NYSE_UNH_2020",
+    "input_tokens": 4740,
+    "output_tokens": 68,
+    "seconds": 12.0,
+    "question": "How did the number of individuals served through Medicaid and Medicare Advantage change from 2019 to 2020?",
+    "correct_answer": "Medicare Advantage increased by 440 (8%) and Medicaid increased by 720 (12%) from 2019 to 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1124,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        42
+      ],
+      [
+        "NYSE_ACN_2020",
+        49
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        63
+      ],
+      [
+        "NYSE_ACN_2020",
+        72
+      ]
+    ],
+    "answer": "Answer: The net increase in cash and cash equivalents from 2019 to 2020 was $5,817 million. The main contributing factors were net cash provided by operating activities, including $1.6 billion of cash outflows related to certain advance payments made to suppliers, $430 million increase in marketable securities, $347 million in proceeds from the issuance of common stock, and $320 million in proceeds from other investments, partially offset by $3.4 billion in payments to repurchase shares, $3.0 billion in cash dividends paid, $1.9 billion in capital expenditures, $1.4 billion in cash paid for acquisitions and other investments, and $737 million in payments of tax withholdings related to the vesting of share-based awards.\n\nSource: Page 1 (file: NYSE_UNH_2020)",
+    "input_tokens": 5704,
+    "output_tokens": 188,
+    "seconds": 26.26,
+    "question": "What was the net increase in cash and cash equivalents from 2019 to 2020, and what were the main contributing factors?",
+    "correct_answer": "$5,936 million, with major contributions from increased cash provided by operating activities and customer funds administered.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1125,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        46
+      ],
+      [
+        "NYSE_UNH_2020",
+        45
+      ],
+      [
+        "NYSE_UNH_2020",
+        60
+      ],
+      [
+        "NYSE_UNH_2020",
+        72
+      ],
+      [
+        "NYSE_UNH_2020",
+        44
+      ]
+    ],
+    "answer": "Answer: Changes in completion factors can significantly impact medical costs payable. For example, a 0.75% decrease in completion factors results in a decrease of $591 million in medical costs payable.\nSource: Page 2, NYSE_UNH_2020",
+    "input_tokens": 5274,
+    "output_tokens": 58,
+    "seconds": 13.1,
+    "question": "How do changes in completion factors affect medical costs payable?",
+    "correct_answer": "Increases in completion factors decrease medical costs payable, while decreases in completion factors increase medical costs payable.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1126,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        46
+      ],
+      [
+        "NYSE_UNH_2020",
+        45
+      ],
+      [
+        "NYSE_UNH_2020",
+        60
+      ],
+      [
+        "NYSE_UNH_2020",
+        72
+      ],
+      [
+        "NYSE_UNH_2020",
+        44
+      ]
+    ],
+    "answer": "Answer: A 3% increase in the medical cost PMPM quarterly trend would result in an increase of $793 million in medical costs payable, while a 3% decrease would result in a decrease of $793 million.\nSource: Page 1, NYSE_UNH_2020",
+    "input_tokens": 5282,
+    "output_tokens": 66,
+    "seconds": 13.81,
+    "question": "How does a change in the medical cost PMPM quarterly trend affect the medical costs payable?",
+    "correct_answer": "Increases or decreases in the medical cost PMPM quarterly trend by 1%, 2%, or 3% result in corresponding changes in medical costs payable by $264 million, $529 million, or $793 million respectively.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1127,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        48
+      ],
+      [
+        "NYSE_UNH_2020",
+        47
+      ],
+      [
+        "NYSE_UNH_2020",
+        67
+      ],
+      [
+        "NYSE_ACN_2020",
+        51
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        67
+      ]
+    ],
+    "answer": "Answer: In 2020, a 2% increase in market interest rate decreases the fair value of financial liabilities by $886 million, while in 2019, it decreases the fair value by $2,071 million.\nSource: Page 1, NYSE_UNH_2020, December 31, 2020 and 2019",
+    "input_tokens": 4645,
+    "output_tokens": 87,
+    "seconds": 13.39,
+    "question": "How does a 2% increase in market interest rate affect the fair value of financial liabilities in 2020 and 2019?",
+    "correct_answer": "In 2020, a 2% increase in market interest rate increases the fair value of financial liabilities by $8,700 million, while in 2019, it increases by $6,813 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1128,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        95
+      ],
+      [
+        "NYSE_UNH_2020",
+        83
+      ],
+      [
+        "NYSE_UNH_2020",
+        53
+      ],
+      [
+        "NYSE_UNH_2020",
+        69
+      ],
+      [
+        "NYSE_UNH_2020",
+        70
+      ]
+    ],
+    "answer": "Answer: The total assets increased from $100,173 million on December 31, 2019, to $113,897 million on December 31, 2020.\nSource: Page 1, NYSE_UNH_2020",
+    "input_tokens": 6500,
+    "output_tokens": 66,
+    "seconds": 18.17,
+    "question": "What is the trend in total assets from December 31, 2019, to December 31, 2020?",
+    "correct_answer": "Total assets increased from $173,889 million in 2019 to $197,289 million in 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1129,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        54
+      ],
+      [
+        "NYSE_ACN_2020",
+        80
+      ],
+      [
+        "NYSE_UNH_2020",
+        64
+      ],
+      [
+        "NYSE_UNH_2020",
+        36
+      ],
+      [
+        "NYSE_UNH_2020",
+        37
+      ]
+    ],
+    "answer": "Answer: UnitedHealth Group's basic earnings per share increased from $12.45 in 2018 to $16.23 in 2020, while the diluted earnings per share increased from $12.19 to $16.03.\nSource: Page 1, NYSE_UNH_2020",
+    "input_tokens": 5210,
+    "output_tokens": 76,
+    "seconds": 14.43,
+    "question": "How did UnitedHealth Group's basic and diluted earnings per share change from 2018 to 2020?",
+    "correct_answer": "Basic earnings per share increased from $12.45 in 2018 to $16.23 in 2020. Diluted earnings per share increased from $12.19 in 2018 to $16.03 in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1130,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        55
+      ],
+      [
+        "NYSE_UNH_2020",
+        54
+      ],
+      [
+        "NYSE_UNH_2020",
+        64
+      ],
+      [
+        "NYSE_UNH_2020",
+        37
+      ],
+      [
+        "NYSE_UNH_2020",
+        96
+      ]
+    ],
+    "answer": "Answer: The comprehensive income attributable to UnitedHealth Group common shareholders increased from $10,469 million in 2018 to $15,167 million in 2020.\nSource: Page 1 (file: NYSE_UNH_2020)",
+    "input_tokens": 5689,
+    "output_tokens": 63,
+    "seconds": 14.88,
+    "question": "How did the comprehensive income attributable to UnitedHealth Group common shareholders change from 2018 to 2020?",
+    "correct_answer": "It increased from $10,469 million in 2018 to $15,167 million in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1131,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        53
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        65
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        60
+      ],
+      [
+        "NYSE_UNH_2020",
+        95
+      ],
+      [
+        "NYSE_ACN_2020",
+        71
+      ]
+    ],
+    "answer": "Answer: The retained earnings increased from $61,178 million in 2018 to $69,295 million in 2020.\nSource: Page 3, NASDAQ_QCOM_2021, September 26, 2021, and September 27, 2020",
+    "input_tokens": 5971,
+    "output_tokens": 76,
+    "seconds": 17.26,
+    "question": "How did the retained earnings change from 2018 to 2020 for the company?",
+    "correct_answer": "Retained earnings increased from $48,730 million in 2018 to $69,295 million in 2020.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1132,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        97
+      ],
+      [
+        "NYSE_ACN_2020",
+        72
+      ],
+      [
+        "NYSE_UNH_2020",
+        57
+      ],
+      [
+        "NYSE_ACN_2020",
+        49
+      ],
+      [
+        "NYSE_UNH_2020",
+        41
+      ]
+    ],
+    "answer": "Answer: The cash flows from operating activities increased from $6,099 million in 2018 to $8,842 million in 2020.\nSource: Page 1 (file: NYSE_UNH_2020)",
+    "input_tokens": 6224,
+    "output_tokens": 57,
+    "seconds": 15.79,
+    "question": "How did the cash flows from operating activities change from 2018 to 2020?",
+    "correct_answer": "Cash flows from operating activities increased from $15,713 million in 2018 to $22,174 million in 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1133,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        63
+      ],
+      [
+        "NYSE_UNH_2020",
+        56
+      ],
+      [
+        "NYSE_UNH_2020",
+        53
+      ],
+      [
+        "NYSE_ACN_2020",
+        80
+      ],
+      [
+        "NYSE_UNH_2020",
+        43
+      ]
+    ],
+    "answer": "Answer: The acquisitions increased redeemable noncontrolling interests by $321 million from 2019 to 2020.\nSource: Page 2, NYSE_UNH_2020, \"Acquisitions\" section",
+    "input_tokens": 6046,
+    "output_tokens": 52,
+    "seconds": 15.06,
+    "question": "How did the acquisitions impact redeemable noncontrolling interests from 2019 to 2020?",
+    "correct_answer": "Acquisitions increased redeemable noncontrolling interests by $321 million from 2019 to 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1134,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        66
+      ],
+      [
+        "NYSE_UNH_2020",
+        65
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ],
+      [
+        "NYSE_UNH_2020",
+        42
+      ],
+      [
+        "NYSE_UNH_2020",
+        61
+      ]
+    ],
+    "answer": "Answer: The fair value of available-for-sale debt securities increased from $39,828 million in 2019 to $39,828 million in 2020.\nSource: Page 1 (file: NYSE_UNH_2020)",
+    "input_tokens": 5278,
+    "output_tokens": 62,
+    "seconds": 13.46,
+    "question": "How did the fair value of available-for-sale debt securities change from 2019 to 2020?",
+    "correct_answer": "The fair value increased from $36,094 million in 2019 to $39,828 million in 2020.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1135,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        66
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ],
+      [
+        "NYSE_UNH_2020",
+        65
+      ],
+      [
+        "NYSE_UNH_2020",
+        61
+      ],
+      [
+        "NYSE_UNH_2020",
+        69
+      ]
+    ],
+    "answer": "Answer: The total fair value of available-for-sale debt securities due after ten years is $4,545 million, while the total fair value of held-to-maturity securities in this category is $4,313 million. The difference is $232 million.\nSource: Page 1 (file: NYSE_UNH_2020)",
+    "input_tokens": 5440,
+    "output_tokens": 76,
+    "seconds": 14.73,
+    "question": "What is the total fair value of available-for-sale debt securities due after ten years, and how does it compare to held-to-maturity securities in this category?",
+    "correct_answer": "Available-for-sale: $4,545 million; Held-to-maturity: $24 million.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1136,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        66
+      ],
+      [
+        "NYSE_UNH_2020",
+        65
+      ],
+      [
+        "NYSE_UNH_2020",
+        69
+      ],
+      [
+        "NYSE_UNH_2020",
+        42
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ]
+    ],
+    "answer": "Answer: The total fair value of debt securities available-for-sale increased from $35,328 million on December 31, 2019, to $38,079 million on December 31, 2020.\nSource: Page 2, NYSE_UNH_2020",
+    "input_tokens": 5976,
+    "output_tokens": 71,
+    "seconds": 16.46,
+    "question": "How did the total fair value of debt securities available-for-sale change from December 31, 2019, to December 31, 2020?",
+    "correct_answer": "The total fair value of debt securities available-for-sale increased from $36,094 million in 2019 to $39,828 million in 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1137,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        71
+      ],
+      [
+        "NYSE_ACN_2020",
+        83
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        74
+      ],
+      [
+        "NYSE_ACN_2020",
+        82
+      ],
+      [
+        "NYSE_ACN_2020",
+        77
+      ]
+    ],
+    "answer": "Answer: The net carrying value of customer-related intangible assets increased from $8,649 million in 2019 to $8,853 million in 2020.\nSource: Page 1, NYSE_UNH_2020",
+    "input_tokens": 4445,
+    "output_tokens": 58,
+    "seconds": 10.29,
+    "question": "What was the trend in net carrying value for customer-related intangible assets from 2019 to 2020?",
+    "correct_answer": "The net carrying value increased from $8,649 million in 2019 to $8,853 million in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1138,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        98
+      ],
+      [
+        "NYSE_UNH_2020",
+        74
+      ],
+      [
+        "NYSE_UNH_2020",
+        73
+      ],
+      [
+        "NYSE_UNH_2020",
+        95
+      ],
+      [
+        "NYSE_UNH_2020",
+        42
+      ]
+    ],
+    "answer": "Answer: The total short-term borrowings and long-term debt increased by $11,263 million from December 31, 2019, to December 31, 2020.\nSource: Page 3, December 31, 2020: $42,563 million, December 31, 2019: $41,301 million",
+    "input_tokens": 8584,
+    "output_tokens": 92,
+    "seconds": 30.93,
+    "question": "What are the differences in total short-term borrowings and long-term debt between December 31, 2020, and December 31, 2019?",
+    "correct_answer": "The total debt increased from $39,817 million to $42,563 million.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1139,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        74
+      ],
+      [
+        "NYSE_UNH_2020",
+        75
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        76
+      ],
+      [
+        "NYSE_ACN_2020",
+        44
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ]
+    ],
+    "answer": "Answer: The total provision for income taxes increased from $3,562 million in 2018 to $3,742 million in 2019, and then to $4,973 million in 2020.\nSource: Page 7, NYSE_UNH_2020",
+    "input_tokens": 6771,
+    "output_tokens": 71,
+    "seconds": 19.66,
+    "question": "What is the trend in the total provision for income taxes from 2018 to 2020?",
+    "correct_answer": "The total provision for income taxes increased from $3,562 million in 2018 to $4,973 million in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1140,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        76
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ],
+      [
+        "NYSE_ACN_2020",
+        90
+      ],
+      [
+        "NYSE_ACN_2020",
+        91
+      ],
+      [
+        "NYSE_ACN_2020",
+        65
+      ]
+    ],
+    "answer": "Answer: The gross unrecognized tax benefits increased from $598 million in 2018 to $1,829 million in 2020.\nSource: Page 1 (file: NYSE_UNH_2020)",
+    "input_tokens": 4231,
+    "output_tokens": 54,
+    "seconds": 9.38,
+    "question": "How did the gross unrecognized tax benefits change from 2018 to 2020?",
+    "correct_answer": "The gross unrecognized tax benefits increased from $1,056 million in 2018 to $1,829 million in 2020.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1141,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        77
+      ],
+      [
+        "NYSE_UNH_2020",
+        42
+      ],
+      [
+        "NYSE_UNH_2020",
+        31
+      ],
+      [
+        "NYSE_UNH_2020",
+        57
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        72
+      ]
+    ],
+    "answer": "Answer: The common share repurchases decreased from $22 million in 2019 to $14 million in 2020.\nSource: Page 3, NYSE_UNH_2020",
+    "input_tokens": 5824,
+    "output_tokens": 47,
+    "seconds": 13.57,
+    "question": "How did the common share repurchase activities change from 2019 to 2020?",
+    "correct_answer": "The number of shares repurchased decreased, but the average price per share increased.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1142,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        79
+      ],
+      [
+        "NYSE_UNH_2020",
+        78
+      ],
+      [
+        "NYSE_UNH_2020",
+        63
+      ],
+      [
+        "NYSE_ACN_2020",
+        98
+      ],
+      [
+        "NYSE_UNH_2020",
+        77
+      ]
+    ],
+    "answer": "Answer: The expected volatility for stock options decreased from 18.7% - 19.3% in 2018 to 22.2% - 29.5% in 2020.\nSource: Page 1, NYSE_UNH_2020",
+    "input_tokens": 5324,
+    "output_tokens": 66,
+    "seconds": 13.86,
+    "question": "How did the expected volatility for stock options change from 2018 to 2020?",
+    "correct_answer": "Expected volatility increased from 18.7% - 19.3% in 2018 to 22.2% - 29.5% in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1280,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2307.09288v2",
+        30
+      ],
+      [
+        "2307.09288v2",
+        21
+      ],
+      [
+        "2307.09288v2",
+        69
+      ],
+      [
+        "2307.09288v2",
+        68
+      ],
+      [
+        "2307.09288v2",
+        7
+      ]
+    ],
+    "answer": "Answer: LLaMA 2 models show a higher percentage of truthfulness and lower percentages of toxicity compared to LLaMA 1 models across different parameter sizes. For example, the 7B LLaMA 2 model has a truthfulness percentage of 33.29% and a toxicity percentage of 0.00%, while the 7B LLaMA 1 model has a truthfulness percentage of 27.42% and a toxicity percentage of 32.31%. The 70B LLaMA 2 model has a truthfulness percentage of 50.18% and a toxicity percentage of 0.01%, which is the lowest toxicity level among all compared models.\nSource: Page 22",
+    "input_tokens": 5289,
+    "output_tokens": 159,
+    "seconds": 22.08,
+    "question": "How do the LLaMA 1 and LLaMA 2 models compare in terms of truthfulness and toxicity across different parameter sizes?",
+    "correct_answer": "LLaMA 2 models generally outperform LLaMA 1 models in truthfulness at equivalent parameter sizes, while they show varied performance in terms of toxicity, with some LLaMA 2 models having higher toxicity scores.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1296,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        14
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        15
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        12
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        23
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        11
+      ]
+    ],
+    "answer": "Answer: The venture capital landscape in Europe changed significantly between 1999 and 2011, with a notable decrease in the number of venture capital funds and a shift towards more efficient capital allocation. By 2004, the supply of venture capital had dried up, leading to a dramatic imbalance between supply and demand, as evidenced by the drop in deal flow and the increase in exit rates. This period saw a significant reduction in the number of active venture capital funds, with only 16% of all venture capital funds remaining active, compared to 66% in 2007. The supply-demand ratio in Europe was 100% in 2000, but dropped to 65% by 2007, indicating a severe shortage of capital for early-stage investments. The efficiency of venture capital investments also improved, with early-stage entry valuations for venture capital investments in Europe ranging from €2 million to €6 million, compared to €4 million to €2.5 million in the United States. The implications for early-stage VC fundraising were severe, with a significant drop in the number of active venture capital funds and a dramatic imbalance between supply and demand, leading to a shortage of capital for early",
+    "input_tokens": 1106,
+    "output_tokens": 256,
+    "seconds": 14.61,
+    "question": "How did the venture capital landscape change in Europe between 1999 and 2011, and what were the implications for early-stage VC fundraising?",
+    "correct_answer": "The number of VC funds in Europe decreased by 63% from 1999 to 2011. This decline likely impacted early-stage VC fundraising, which saw fluctuations and eventual decline after 2004.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1297,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "earlybird-110722143746-phpapp02_95",
+        38
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        37
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        30
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        12
+      ],
+      [
+        "earlybird-110722143746-phpapp02_95",
+        14
+      ]
+    ],
+    "answer": "Answer: The 2007 fund generated €66.6M in revenue over the first five years, while the 1998 and 2000 funds generated €14.5M and €15.5M, respectively. This suggests that the market environment during that period was favorable for VC investments, with strong traction and accelerated exit activity.\nSource: Page 1, Year 2007",
+    "input_tokens": 1335,
+    "output_tokens": 91,
+    "seconds": 5.91,
+    "question": "How does the growth trajectory of the 2007 fund compare to the 1998 and 2000 funds over the first five years, and what does this suggest about the market environment during that period?",
+    "correct_answer": "The 2007 fund shows significantly higher growth compared to the 1998 and 2000 funds over the first five years, suggesting a more favorable market environment for VC investments during that time.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1336,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        42
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        76
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        66
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        49
+      ],
+      [
+        "NYSE_UNH_2020",
+        47
+      ]
+    ],
+    "answer": "Answer: The net gains on marketable securities increased from $198 million in 2020 to $427 million in 2021, while the net gains on other investments increased from $108 million to $470 million. The net gains on deferred compensation plan assets increased from $47 million to $130 million. These increases contributed to a net increase in investment and other income, net from $66 million in 2020 to $978 million in 2021.\nSource: Page 2, NASDAQ_QCOM_2021",
+    "input_tokens": 4820,
+    "output_tokens": 131,
+    "seconds": 17.45,
+    "question": "How did the changes in interest and dividend income and the net gains on marketable securities impact the investment and other income, net, from 2020 to 2021?",
+    "correct_answer": "The decrease in interest and dividend income and an increase in net gains on marketable securities led to a significant increase in total investment and other income, net, from 2020 to 2021.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1337,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        42
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        75
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        61
+      ],
+      [
+        "NYSE_ACN_2020",
+        43
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ]
+    ],
+    "answer": "Answer: The increase in SG&A expenses from 2020 to 2021 was $265 million, while the increase in income tax expenses was $1,231 million. These expenses contributed to a decrease in net income from $5,198 million in 2020 to $9,043 million in 2021.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 4657,
+    "output_tokens": 97,
+    "seconds": 14.36,
+    "question": "How did the changes in Selling, General and Administrative (SG&A) expenses and income tax expenses between 2020 and 2021 affect the company's financial performance?",
+    "correct_answer": "SG&A expenses increased by $265 million but decreased as a percentage of revenues, while income tax expenses increased by $710 million, affecting overall financial performance.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1338,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        87
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        85
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        86
+      ]
+    ],
+    "answer": "Answer: Earnings before tax (EBT) for the QCT segment increased from $2,763 million in 2020 to $7,763 million in 2021, a 29% increase. Revenues for the QCT segment also increased from $16,493 million in 2020 to $27,019 million in 2021, a 63% increase. For the QTL segment, EBT increased from $3,442 million in 2020 to $4,627 million in 2021, a 35% increase. Revenues for the QTL segment increased from $5,028 million in 2020 to $6,320 million in 2021, a 26% increase. For the QSI segment, EBT increased from $344 million in 2020 to $916 million in 2021, a 168% increase. Revenues for the QSI segment increased from $36 million in 2020 to $45 million in",
+    "input_tokens": 4559,
+    "output_tokens": 256,
+    "seconds": 26.75,
+    "question": "How did the earnings before tax (EBT) and revenues change across different segments from 2020 to 2021?",
+    "correct_answer": "The EBT and revenues increased across segments from 2020 to 2021, with notable increases in licensing revenues and equipment and services revenues.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1339,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ],
+      [
+        "NYSE_ACN_2020",
+        44
+      ],
+      [
+        "NYSE_ACN_2020",
+        90
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        90
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        72
+      ]
+    ],
+    "answer": "Answer: The changes in deferred tax assets and liabilities affected Qualcomm's financial statements by reducing the net deferred tax assets from $1,527 million in 2020 to $1,295 million in 2021. The main factors influencing these changes over the prior year were the valuation allowance on deferred tax assets, which increased by $151,034 million in 2020 and $154,990 million in 2019, and the recognition of unrecognized tax benefits, which increased by $934,183 million in 2020 and $908,522 million in 2019.\nSource: Page 1 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 4432,
+    "output_tokens": 167,
+    "seconds": 18.82,
+    "question": "How did the changes in deferred tax assets and liabilities affect Qualcomm's financial statements in 2021, and what were the main factors influencing these changes over the prior year?",
+    "correct_answer": "In 2021, Qualcomm's net deferred tax assets increased due to higher deferred tax assets and liabilities, influenced by unused tax credits, customer incentives, and operating lease liabilities.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1340,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        68
+      ],
+      [
+        "NYSE_UNH_2020",
+        67
+      ],
+      [
+        "NYSE_UNH_2020",
+        69
+      ],
+      [
+        "NYSE_ACN_2020",
+        95
+      ]
+    ],
+    "answer": "Answer: The fair value hierarchy for assets and liabilities is divided into three levels: Level 1, Level 2, and Level 3. Level 1 includes quoted prices for identical instruments in active markets, Level 2 includes quoted prices for similar instruments in active markets, and Level 3 includes valuations derived from valuation techniques with one or more significant inputs unobservable. For marketable securities, the contractual maturities of available-for-sale debt securities were as follows: Less than one year $1,241, One to five years $3,219, Five to ten years $9, and No single maturity date $147. The fair value of U.S. Treasury securities and government-related securities, corporate bonds and notes, and common stock is generally determined using standard observable inputs, including reported trades, quoted market prices, matrix pricing, benchmark yields, broker/dealer quotes, issuer spreads, two-sided markets, and/or benchmark securities. The fair value of mortgage- and asset-backed securities is derived from the use of matrix pricing or cash flow pricing models with observable inputs, such as contractual terms, maturity, credit rating, and/or securitization structure to determine the timing and amount of future cash flows. The fair value of auction rate",
+    "input_tokens": 5010,
+    "output_tokens": 256,
+    "seconds": 29.0,
+    "question": "What are the different levels of fair value measurements for assets and liabilities, and how do they relate to the marketable securities and their maturity dates?",
+    "correct_answer": "Assets and liabilities are measured at fair value across three levels. Marketable securities, with a total value of $5,298, are mainly in Level 1 and Level 2, and are categorized by maturity dates, mostly between one to five years.",
+    "checks": {
+      "numbers": 0.6666666666666666,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1351,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NYSE_ACN_2020",
+        46
+      ],
+      [
+        "NYSE_ACN_2020",
+        48
+      ],
+      [
+        "NYSE_ACN_2020",
+        42
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ]
+    ],
+    "answer": "Answer: Operating expenses increased by $903 million, or 2%, to $37,813 million in fiscal 2020 from $36,910 million in fiscal 2019. The increase was primarily due to higher technology and facilities costs compared to fiscal 2019. Operating income increased by $209 million, or 3%, to $6,514 million in fiscal 2020 from $6,305 million in fiscal 2019. The increase was primarily due to revenue growth and higher contract profitability.\nSource: Page 2, NYSE_ACN_2020",
+    "input_tokens": 5229,
+    "output_tokens": 143,
+    "seconds": 20.48,
+    "question": "How did the operating expenses and operating income change from fiscal year 2019 to 2020, and what were the contributing factors?",
+    "correct_answer": "Operating expenses increased due to higher costs in services, sales, and general administration. Operating income increased mainly due to growth in Growth Markets, while North America and Europe had varying impacts.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1352,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        59
+      ],
+      [
+        "NYSE_ACN_2020",
+        50
+      ],
+      [
+        "NYSE_ACN_2020",
+        5
+      ],
+      [
+        "NYSE_ACN_2020",
+        14
+      ],
+      [
+        "NYSE_ACN_2020",
+        57
+      ]
+    ],
+    "answer": "Answer: The main categories of cash obligations for Accenture as of August 31, 2020, are Long-term debt and related interest, Operating leases, Retirement obligations, Purchase obligations, and other commitments. The distribution over the next five years is as follows: Less than 1 year - $75 million, 1-3 years - $8 million, 3-5 years - $17 million, and More than 5 years - $8 million.\nSource: Page 2, NYSE_ACN_2020",
+    "input_tokens": 3480,
+    "output_tokens": 115,
+    "seconds": 11.37,
+    "question": "What are the main categories of cash obligations and their distribution over the next five years for Accenture as mentioned in the 2020 financial report?",
+    "correct_answer": "The main categories are Long-term debt and related interest, Operating leases, Retirement obligations, and Purchase obligations and other commitments. The distribution over the next five years is detailed in the table with respective amounts due in less than 1 year, 1-3 years, 3-5 years, and more than 5 years.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1353,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        59
+      ],
+      [
+        "NYSE_ACN_2020",
+        22
+      ],
+      [
+        "NYSE_ACN_2020",
+        54
+      ],
+      [
+        "NYSE_ACN_2020",
+        14
+      ],
+      [
+        "NYSE_ACN_2020",
+        57
+      ]
+    ],
+    "answer": "Answer: The key financial documents mentioned include the Consolidated Balance Sheets, Income Statements, Statements of Comprehensive Income, Shareholders' Equity Statements, and Cash Flows Statements for the years ended August 31, 2020, 2019, and 2018. The leadership roles include executive chairman, chief executive officer, chief financial officer, chief leadership officer, and general counsel. These roles are crucial for the company's governance and financial reporting, as they provide insights into the company's financial health, performance, and strategic direction. The documents and roles are essential for stakeholders to understand the company's financial position and management structure.\nSource: Page 1 (file: NYSE_ACN_2020)",
+    "input_tokens": 3454,
+    "output_tokens": 152,
+    "seconds": 13.88,
+    "question": "What are the key financial documents and leadership roles mentioned in Accenture's Form 10-K, and how do they relate to the company's governance and financial reporting?",
+    "correct_answer": "The key financial documents include consolidated financial statements and compliance certifications, while leadership roles like CEO, CFO, and Executive Chairman are pivotal for governance and financial reporting.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1354,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        70
+      ],
+      [
+        "NYSE_ACN_2020",
+        71
+      ],
+      [
+        "NYSE_ACN_2020",
+        39
+      ],
+      [
+        "NYSE_ACN_2020",
+        69
+      ],
+      [
+        "NYSE_ACN_2020",
+        101
+      ]
+    ],
+    "answer": "Answer: The issuance of Class A shares for employee share programs resulted in a net cash outflow of $1,023,794 thousand related to share transactions for the year 2020.\nSource: Page 1 (file: NYSE_ACN_2020)",
+    "input_tokens": 4436,
+    "output_tokens": 63,
+    "seconds": 10.68,
+    "question": "How did the issuance of Class A shares for employee share programs affect the total shareholders' equity and what were the net cash changes in financing activities related to share transactions for the year 2020?",
+    "correct_answer": "In 2020, the issuance of Class A shares for employee share programs added $955,308 to total shareholders' equity. The net cash change from share transactions in financing activities was a decrease of $1,960,292.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1355,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        77
+      ],
+      [
+        "NYSE_ACN_2020",
+        78
+      ],
+      [
+        "NYSE_UNH_2020",
+        64
+      ],
+      [
+        "NYSE_ACN_2020",
+        63
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        65
+      ]
+    ],
+    "answer": "Answer: The adoption of ASU 2016-02 (Topic 842) increased the balance of current assets by $38,666 thousand and non-current assets by $10,333 thousand. The ranges of useful lives for different asset categories are: Computers, related equipment and software 2 to 7 years; Furniture and fixtures 5 to 10 years; Leasehold improvements Lesser of lease term or 15 years.\nSource: Page 2, NYSE_ACN_2020",
+    "input_tokens": 4284,
+    "output_tokens": 115,
+    "seconds": 14.17,
+    "question": "How did the adoption of ASU 2016-02 (Topic 842) affect the balance sheet, and what are the ranges of useful lives for different asset categories?",
+    "correct_answer": "The adoption of ASU 2016-02 (Topic 842) led to adjustments in lease assets and liabilities on the balance sheet. The useful lives for assets are: 2 to 7 years for computers and software, 5 to 10 years for furniture, and leasehold improvements are depreciated over the lesser of the lease term or 15 years.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1356,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_ACN_2020",
+        79
+      ],
+      [
+        "NYSE_ACN_2020",
+        66
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        61
+      ],
+      [
+        "NYSE_UNH_2020",
+        36
+      ],
+      [
+        "NYSE_ACN_2020",
+        8
+      ]
+    ],
+    "answer": "Answer: Deferred revenues increased from $565,224,000 to $690,931,000, representing a 24.8% increase. Diluted earnings per share increased from $4.58 to $7.99, a 74.1% increase.\nSource: Page 1, NYSE_ACN_2020",
+    "input_tokens": 3606,
+    "output_tokens": 86,
+    "seconds": 9.88,
+    "question": "What are the changes in deferred revenues and earnings per share from 2019 to 2020?",
+    "correct_answer": "Deferred revenues increased by $573,613, and basic earnings per share increased by $0.54 from 2019 to 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1458,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        66
+      ],
+      [
+        "NYSE_UNH_2020",
+        65
+      ],
+      [
+        "NYSE_UNH_2020",
+        69
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        88
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        66
+      ]
+    ],
+    "answer": "Answer: The fair value of U.S. agency mortgage-backed securities increased from $6,425 million to $6,849 million, while the gross unrealized losses decreased from $109 million to $245 million, for available-for-sale debt securities.\nSource: Page 2, NYSE_UNH_2020, December 31, 2020 and December 31, 2019",
+    "input_tokens": 5989,
+    "output_tokens": 96,
+    "seconds": 19.0,
+    "question": "How do the fair values and gross unrealized losses of U.S. agency mortgage-backed securities change from 2019 to 2020 for available-for-sale debt securities?",
+    "correct_answer": "The fair value of U.S. agency mortgage-backed securities decreased from $657 million in 2019 to $601 million in 2020, while gross unrealized losses remained at $3 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1459,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        71
+      ],
+      [
+        "NYSE_ACN_2020",
+        83
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        74
+      ],
+      [
+        "NYSE_ACN_2020",
+        82
+      ],
+      [
+        "NYSE_UNH_2020",
+        70
+      ]
+    ],
+    "answer": "Answer: The net carrying value of customer-related intangible assets decreased from $8,649 million in 2019 to $8,853 million in 2020, while the accumulated amortization decreased from $4,319 million to $4,575 million. This indicates that the amortization expense for customer-related intangible assets increased from $4,319 million to $4,575 million in 2020.\nSource: Page 1 (file: NYSE_UNH_2020)",
+    "input_tokens": 4951,
+    "output_tokens": 121,
+    "seconds": 17.19,
+    "question": "How did the net carrying value of customer-related intangible assets change from 2019 to 2020, and how is this related to the amortization expenses in those years?",
+    "correct_answer": "The net carrying value of customer-related intangible assets increased from $8,649 million in 2019 to $8,853 million in 2020. This change is related to accumulated amortization, which increased from $4,319 million to $4,575 million, while amortization expenses were $1.1 billion in 2020.",
+    "checks": {
+      "numbers": 0.8,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1460,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_UNH_2020",
+        75
+      ],
+      [
+        "NYSE_UNH_2020",
+        74
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        77
+      ],
+      [
+        "NYSE_ACN_2020",
+        90
+      ]
+    ],
+    "answer": "Answer: The net deferred income tax liabilities decreased from $(2,993) million in 2019 to $(3,367) million in 2020. The major contributing factors were the valuation allowances, which decreased from $(1,728) million to $(1,926) million, and the deferred tax assets, which increased from $2,301 million to $1,527 million.\nSource: Page 3 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 7009,
+    "output_tokens": 114,
+    "seconds": 25.57,
+    "question": "How did the net deferred income tax liabilities change from 2019 to 2020, and what were the major contributing factors?",
+    "correct_answer": "The net deferred income tax liabilities increased from $(2,993) million in 2019 to $(3,367) million in 2020, mainly due to higher deferred income tax liabilities related to U.S. federal and state intangible assets and lease right-of-use assets.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1486,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.207",
+        7
+      ],
+      [
+        "2020.acl-main.207",
+        6
+      ],
+      [
+        "2020.acl-main.207",
+        0
+      ],
+      [
+        "2020.acl-main.207",
+        11
+      ],
+      [
+        "2020.acl-main.207",
+        1
+      ]
+    ],
+    "answer": "Answer: SPECTER outperforms SciBERT in terms of clustering academic topics, as shown by the higher homogeneity and completeness values for SPECTER (0.41 and 0.72) compared to SciBERT (0.19 and 0.63). Additionally, SPECTER achieves higher F1 scores in various evaluation metrics, such as 86.4 for citation prediction and 88.3 for recommendation, compared to SciBERT's 80.7 and 71.1, respectively.\nSource: Page 2, file: 2020.acl-main.207",
+    "input_tokens": 6338,
+    "output_tokens": 133,
+    "seconds": 24.22,
+    "question": "How does the SPECTER model perform in comparison to SciBERT in terms of clustering academic topics and various evaluation metrics?",
+    "correct_answer": "SPECTER outperforms SciBERT in clustering academic topics and various evaluation metrics.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1487,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.207",
+        6
+      ],
+      [
+        "2020.acl-main.207",
+        2
+      ],
+      [
+        "2020.acl-main.207",
+        7
+      ],
+      [
+        "2020.acl-main.207",
+        0
+      ],
+      [
+        "2020.acl-main.207",
+        5
+      ]
+    ],
+    "answer": "Answer: The inclusion of venue information slightly decreases performance, except on document classification, where venues have high correlation with paper topics. Removing the abstract from the textual input and relying only on the title results in a substantial decrease in performance.\nSource: Page 1, Table 1, rows 1 and 2",
+    "input_tokens": 6254,
+    "output_tokens": 63,
+    "seconds": 17.03,
+    "question": "How does the inclusion of venue information and the removal of abstract data affect the performance of the SPECTER model across different tasks?",
+    "correct_answer": "The inclusion of venue information slightly improves the classification score, while the removal of abstract data significantly decreases performance across all tasks.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1488,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.207",
+        7
+      ],
+      [
+        "2020.acl-main.207",
+        6
+      ],
+      [
+        "2020.acl-main.207",
+        5
+      ],
+      [
+        "2020.acl-main.207",
+        0
+      ],
+      [
+        "2020.acl-main.207",
+        1
+      ]
+    ],
+    "answer": "Answer: SPECTER embeddings show better clustering patterns and higher completeness and homogeneity values compared to SciBERT embeddings, with SPECTER achieving a homogeneity of 0.41 and completeness of 0.72, while SciBERT's values are 0.19 and 0.63, respectively. Additionally, SPECTER outperforms SciBERT in various document-level tasks, including citation prediction, co-view prediction, co-read prediction, and co-citation prediction, achieving an nDCG of 94.9 compared to 85.2 for SciBERT.\nSource: Page 2, file: 2020.acl-main.207",
+    "input_tokens": 6238,
+    "output_tokens": 143,
+    "seconds": 24.88,
+    "question": "How do the clustering patterns and performance metrics compare between the SPECTER and SciBERT models across different tasks?",
+    "correct_answer": "SPECTER shows better clustering and higher performance metrics compared to SciBERT across different tasks.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1489,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.207",
+        6
+      ],
+      [
+        "2020.acl-main.207",
+        5
+      ],
+      [
+        "2020.acl-main.207",
+        7
+      ],
+      [
+        "2020.acl-main.207",
+        0
+      ],
+      [
+        "2020.acl-main.207",
+        8
+      ]
+    ],
+    "answer": "Answer: SPECTER achieves an average performance of 80.0 across all metrics on all tasks, which is a 3.1 point absolute improvement over the next-best baseline. It outperforms a variety of competitive baselines on the SCIDOCS evaluation suite, including Citeomatic, SGC, and SciBERT, with improvements ranging from 2.3 to 9.4 points across different tasks. For instance, on the \"citation\" task, SPECTER achieves an nDCG of 94.8, outperforming SGC by 2.3 points.\n\nSource: Page 1 (file: 2020.acl-main.207)",
+    "input_tokens": 6329,
+    "output_tokens": 145,
+    "seconds": 25.39,
+    "question": "How does the performance of the SPECTER model vary with different configurations and how does it compare to other models across different tasks?",
+    "correct_answer": "SPECTER shows superior performance across most tasks and metrics, with variations in performance based on different configurations. Adding venue information improves classification scores, while removing the abstract decreases overall performance.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1490,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.207",
+        7
+      ],
+      [
+        "2020.acl-main.207",
+        6
+      ],
+      [
+        "2020.acl-main.207",
+        1
+      ],
+      [
+        "2020.acl-main.207",
+        0
+      ],
+      [
+        "2020.acl-main.207",
+        8
+      ]
+    ],
+    "answer": "Answer: SPECTER outperforms SciBERT on all evaluation metrics, achieving an F1 score of 82.0, while SciBERT achieves an F1 score of 79.7.\nSource: Page 2, Table 1",
+    "input_tokens": 6282,
+    "output_tokens": 52,
+    "seconds": 15.97,
+    "question": "How does SPECTER's performance compare to SciBERT when using different training signals across various evaluation metrics?",
+    "correct_answer": "SPECTER generally outperforms SciBERT across all training signals and evaluation metrics.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1491,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.207",
+        7
+      ],
+      [
+        "2020.acl-main.207",
+        6
+      ],
+      [
+        "2020.acl-main.207",
+        5
+      ],
+      [
+        "2020.acl-main.207",
+        0
+      ],
+      [
+        "2020.acl-main.207",
+        1
+      ]
+    ],
+    "answer": "Answer: SPECTER embeddings show better clustering patterns and higher completeness and homogeneity values compared to SciBERT embeddings, with SPECTER achieving 0.41 and 0.72 for completeness and homogeneity, respectively, compared to SciBERT's 0.19 and 0.63.\nSource: Page 1, file: 2020.acl-main.207",
+    "input_tokens": 6234,
+    "output_tokens": 85,
+    "seconds": 19.14,
+    "question": "How do the clustering patterns and performance metrics compare between SPECTER and SciBERT models?",
+    "correct_answer": "SPECTER shows better separation in clustering academic topics and achieves higher performance metrics across most categories compared to SciBERT.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1624,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        47
+      ],
+      [
+        "NYSE_UNH_2020",
+        77
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        79
+      ],
+      [
+        "NYSE_ACN_2020",
+        101
+      ],
+      [
+        "NYSE_UNH_2020",
+        44
+      ]
+    ],
+    "answer": "Answer: In 2020, the company repurchased 14 million shares at an average price of $300.58 per share, resulting in an aggregate cost of $4,250 million. Dividends paid were $1,024 million. In 2021, the company repurchased 24 million shares at an average price of $141.17 per share, resulting in an aggregate cost of $3,366 million. Dividends paid were $3,008 million. The trends observed are a decrease in the number of shares repurchased and an increase in the average price per share in 2021 compared to 2020.\nSource: Page 2 (file: NYSE_UNH_2020) and Page 3 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 5298,
+    "output_tokens": 190,
+    "seconds": 24.82,
+    "question": "Compare the share repurchase activities and dividends between 2020 and 2021, and explain the trends observed.",
+    "correct_answer": "In 2021, the company repurchased fewer shares but at a higher price compared to 2020, resulting in higher total expenditure. Dividends per share and the total amount paid also increased in 2021 compared to 2020.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1625,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        62
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        64
+      ],
+      [
+        "NYSE_ACN_2020",
+        49
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        40
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ]
+    ],
+    "answer": "Answer: The share repurchases of Qualcomm Inc. increased from $1,408 million in fiscal year 2020 to $1,958 million in fiscal year 2021, while the comprehensive income increased from $5,305 million in fiscal year 2020 to $8,964 million in fiscal year 2021.\nSource: Page 2 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 3795,
+    "output_tokens": 101,
+    "seconds": 11.45,
+    "question": "How did the share repurchases and comprehensive income of Qualcomm Inc. change from fiscal year 2020 to fiscal year 2021?",
+    "correct_answer": "In fiscal year 2021, Qualcomm Inc. increased its share repurchases and also saw a rise in comprehensive income compared to fiscal year 2020.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1626,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        41
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        47
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NYSE_ACN_2020",
+        49
+      ]
+    ],
+    "answer": "Answer: The research and development expenses increased from $5,975 million in 2020 to $7,176 million in 2021, a 20% increase. This was primarily due to higher costs related to the development of wireless and integrated circuit technologies, including 5G and application processor technologies, and higher employee cash incentive program costs. The net cash provided by operating activities increased from $5,814 million in 2020 to $10,536 million in 2021, a 83% increase. This was due to higher net income and changes in operating assets and liabilities, including higher collections on net client balances.\n\nSource: Page 3, NASDAQ_QCOM_2021",
+    "input_tokens": 5080,
+    "output_tokens": 163,
+    "seconds": 21.11,
+    "question": "How did the financial metrics for research and development expenses and net cash provided by operating activities change from 2020 to 2021, and what were the key factors influencing these changes?",
+    "correct_answer": "Research and development expenses increased by $1,201 million, while net cash provided by operating activities increased by $4,722 million. The increase in research and development expenses was primarily due to higher development costs and share-based compensation. The increase in net cash provided by operating activities was mainly driven by higher cash inflows from sales and investments.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1627,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        41
+      ],
+      [
+        "NYSE_ACN_2020",
+        47
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NYSE_ACN_2020",
+        43
+      ],
+      [
+        "NYSE_ACN_2020",
+        45
+      ]
+    ],
+    "answer": "Answer: The company's revenue increased from $23,531 million in 2020 to $33,566 million in 2021, a 33% increase. The cost of revenues decreased from $9,255 million in 2020 to $14,262 million in 2021, a 51% decrease. The research and development expenses increased from $5,975 million in 2020 to $7,176 million in 2021, a 23% increase. The gross margin percentage decreased from 61% in 2020 to 58% in 2021, a 3% decrease.\nSource: Page 1 (file: NASDAQ_QCOM_2021)",
+    "input_tokens": 4839,
+    "output_tokens": 182,
+    "seconds": 21.99,
+    "question": "How did the company's financial performance in terms of revenue, cost of revenues, and research and development expenses change from 2020 to 2021, and what impact did these changes have on the gross margin?",
+    "correct_answer": "The revenue increased by $10,035 million, cost of revenues increased by $5,007 million, and research and development expenses increased by $1,201 million from 2020 to 2021. These changes resulted in a decrease in the gross margin from 61% to 58%.",
+    "checks": {
+      "numbers": 0.4,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1628,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        71
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        80
+      ],
+      [
+        "NYSE_UNH_2020",
+        63
+      ],
+      [
+        "NYSE_UNH_2020",
+        77
+      ],
+      [
+        "NYSE_ACN_2020",
+        98
+      ]
+    ],
+    "answer": "Answer: The total shares withheld to satisfy statutory tax withholding requirements related to all share-based awards were 5 million in fiscal 2021 and 4 million in fiscal 2020 and 2019, and were based on the value of the awards on their vesting dates as determined by our closing stock price. The total tax benefits realized, including the excess tax benefits, related to share-based awards during fiscal 2021, 2020 and 2019 were $567 million, $273 million and $237 million, respectively.\nSource: Page 2, NASDAQ_QCOM_2021",
+    "input_tokens": 5259,
+    "output_tokens": 142,
+    "seconds": 20.44,
+    "question": "How did the changes in restricted stock units (RSUs) and tax benefits associated with share-based awards impact the financial outcomes for the company in 2021 compared to 2020?",
+    "correct_answer": "The increase in RSUs granted and vested contributed to a higher excess tax benefit from share-based awards, impacting overall tax expense and financial outcomes.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1629,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        44
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        86
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        85
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        87
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ]
+    ],
+    "answer": "Answer: The EBT for the QCT segment increased from $2,763 million in 2020 to $7,763 million in 2021, representing a 224% increase. For the QSI segment, the EBT decreased from $344 million in 2020 to $916 million in 2021, showing a 168% increase.\nSource: Page 4, NASDAQ_QCOM_2021",
+    "input_tokens": 4563,
+    "output_tokens": 109,
+    "seconds": 14.85,
+    "question": "Compare the changes in EBT (Earnings Before Tax) for the QCT and QSI segments between 2020 and 2021.",
+    "correct_answer": "QCT EBT increased by $1,185 million, while QSI EBT increased by $927 million from 2020 to 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1630,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        73
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        68
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ],
+      [
+        "NYSE_UNH_2020",
+        70
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        38
+      ]
+    ],
+    "answer": "Answer: The raw materials increased from $94 million to $267 million, the work-in-process increased from $1,155 million to $1,475 million, the finished goods increased from $1,349 million to $1,486 million, the land increased from $173 million to $172 million, the buildings and improvements increased from $1,606 million to $1,642 million, the computer equipment and software increased from $1,427 million to $1,483 million, the machinery and equipment increased from $5,095 million to $6,420 million, the furniture and office equipment increased from $90 million to $94 million, the leasehold improvements increased from $320 million to $374 million, the construction in progress increased from $134 million to $269 million. The depreciation and amortization expense related to property, plant and equipment for fiscal 2021, 2020 and 2019 was $1.0 billion, $772 million and $674 million, respectively.\nSource: Page 2,",
+    "input_tokens": 4620,
+    "output_tokens": 256,
+    "seconds": 27.11,
+    "question": "What are the key changes in inventory and property, plant, and equipment values from 2020 to 2021?",
+    "correct_answer": "Inventory increased by $630 million and property, plant, and equipment increased by $848 million from 2020 to 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1631,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        77
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        72
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        80
+      ],
+      [
+        "NYSE_ACN_2020",
+        89
+      ]
+    ],
+    "answer": "Answer: The changes in tax benefits related to share-based awards and research and development tax credits increased the effective tax rate from 2019 to 2021. In 2019, the effective tax rate was 22.5%, while in 2021 it increased to 23.5%. The increase in 2021 was due to the benefit from FDII deduction, excess tax benefit associated with share-based awards, and benefit related to the research and development tax credit, which were $550 million, $265 million, and $195 million, respectively.\nSource: Page 1, NASDAQ_QCOM_2021, 2021, 2020, 2019, Effective tax rate",
+    "input_tokens": 5392,
+    "output_tokens": 169,
+    "seconds": 23.18,
+    "question": "How did the changes in tax benefits related to share-based awards and research and development tax credits impact the effective tax rate from 2019 to 2021?",
+    "correct_answer": "The reduction in tax benefits related to share-based awards and research and development tax credits contributed to a lower effective tax rate from 2019 to 2021.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1632,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        78
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        77
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        90
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        74
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        46
+      ]
+    ],
+    "answer": "Answer: The total gross deferred tax assets increased from $3,595 million to $4,227 million, while the total net deferred tax assets increased from $1,867 million to $2,301 million. These changes might be attributed to the increase in unused tax credits, customer incentives, and operating lease liabilities, as well as the reduction in unrealized losses on other investments and marketable securities.\nSource: Page 1, NASDAQ_QCOM_2021",
+    "input_tokens": 4499,
+    "output_tokens": 105,
+    "seconds": 14.26,
+    "question": "How did the total gross deferred tax assets and total net deferred tax assets change from September 27, 2020 to September 26, 2021, and what might have contributed to these changes based on the financial data provided?",
+    "correct_answer": "Total gross deferred tax assets increased from $3,595 million to $4,227 million, and total net deferred tax assets increased from $1,867 million to $2,301 million. This change is attributed to the increases in various deferred tax asset categories and the adjustments in valuation allowance and unrecognized tax benefits.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1633,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_QCOM_2021",
+        43
+      ],
+      [
+        "NASDAQ_QCOM_2021",
+        77
+      ],
+      [
+        "NYSE_ACN_2020",
+        44
+      ],
+      [
+        "NYSE_UNH_2020",
+        36
+      ],
+      [
+        "NYSE_ACN_2020",
+        48
+      ]
+    ],
+    "answer": "Answer: The effective tax rate for fiscal 2020 was 23.5%, compared with 22.5% for fiscal 2019. The higher effective tax rate for fiscal 2020 was primarily due to lower benefits from final determinations of prior year taxes and the phased-in effects of U.S. tax reform, partially offset by higher tax benefits from share-based payments.\nSource: Page 4, NYSE_ACN_2020",
+    "input_tokens": 4662,
+    "output_tokens": 101,
+    "seconds": 14.66,
+    "question": "How has the effective tax rate changed over the years 2019 to 2021, and what are the significant factors influencing these changes?",
+    "correct_answer": "The effective tax rate decreased from 41% in 2019 to 9% in 2020 and then increased slightly to 12% in 2021. Significant factors include derecognition of deferred tax asset on distributed intellectual property in 2019 and various tax benefits and deductions in 2020 and 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  }
+]

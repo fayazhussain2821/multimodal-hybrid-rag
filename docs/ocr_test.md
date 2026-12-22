@@ -26,3 +26,62 @@ because most real systems use OCR: a tool that reads the text from a picture. He
 3. On scanned PDFs, OCR text gives at least half of the numbers score of page pictures.
 4. Page pictures still have a higher numbers score on scanned PDFs than OCR text, because
    OCR loses which label belongs to which bar.
+
+---
+
+# Results
+
+*Everything above was written before the test. Everything below was added after it.*
+
+**3 of 4 expectations were confirmed.**
+
+| # | Expectation | Result | Confirmed? |
+|---|---|---|---|
+| 1 | BM25 with OCR finds more than half of the 27 scanned questions | 25 of 27 | yes |
+| 2 | The final search finds at least as many of all 288 questions | 274, BM25 with OCR 260 | yes |
+| 3 | On scanned PDFs, OCR text gives at least half the score of page pictures | 25.0% and 61.6% | **no** |
+| 4 | Page pictures are still better on scanned PDFs | +36.6 points (95% range: 18.5 to 55.8) | yes |
+
+## Search: a correct page is in the top 5
+
+| | First 10 PDFs | New 10 PDFs | Scanned questions |
+|---|---|---|---|
+| BM25 | 83.2% | 78.7% | 0 of 27 |
+| BM25 with OCR | 88.8% | 92.1% | 25 of 27 |
+| BM25 + ColQwen2 (final) | **93.2%** | **97.6%** | **27 of 27** |
+| BM25 with OCR + ColQwen2 | 92.5% | 97.6% | 26 of 27 |
+
+- **OCR closes most of the gap.** Without it, our text baseline was too weak.
+- **The final search is still better:** +4.9 points on all 288 questions (95% range: 2.4 to 7.6).
+  Most of this comes from PDFs with normal text (+4.6 points, 2.3 to 7.3), not from scanned pages.
+- **Adding OCR to the final search does not help.** ColQwen2 already finds these pages.
+
+## Answers: numbers score
+
+| | First 10 PDFs | New 10 PDFs | Scanned PDFs (23 questions) |
+|---|---|---|---|
+| Page text | 41.8% | 38.8% | 1.1% |
+| Page text with OCR | 45.8% | 41.0% | 25.0% |
+| Page pictures | **49.3%** | **53.2%** | **61.6%** |
+
+- On the new PDFs, pictures are clearly better than OCR text (+12.2 points, 3.7 to 21.1). On the
+  first PDFs, the difference could be luck (+3.5 points, -3.6 to 10.8).
+- On scanned PDFs, OCR text reached 37.0% in the first set, but only 17.3% in the new one.
+- Every method got the same 5 pages, found by the final search. A system with only text would also
+  have to find them itself.
+- As a control, we repeated the 35 old answers without OCR. 34 were exactly the same.
+
+## Why OCR text is not enough
+
+OCR often reads the numbers, but loses where they stand in the chart:
+
+- **Question 89:** *What percentage of the pie chart was iOS 9?* The OCR text has "8% ... 51% 41%",
+  but not which number belongs to iOS 9. With OCR text the model says 8%, with the picture 51% (correct).
+- **Question 527:** *How did the adoption of iOS 8 change from Q2 to Q3?* The OCR text lists all bar
+  values together. With OCR text the model says "from 20% to 13%", with the picture "from 29% to 52%" (correct).
+
+But this is not the only reason. In question 29, OCR read "Java 19.8%" and "WP 2.3%" correctly, and
+the model still calculated 17.2 instead of 17.5.
+
+**Limits:** one small, free OCR tool and only 23 scanned questions with numbers. A stronger OCR tool
+or a model that understands page layout could do better.

@@ -6,15 +6,18 @@ then shows the best pages to a vision-language model.
 
 ![A question about a chart on a scanned slide, the five pages found and the correct answer 17.5%](docs/images/demo_chart.png)
 
-*The best page is a scanned slide. It has no text, so a text search can't find it. The system finds
-the page, reads two numbers from the chart and calculates the difference.*
+*The best page is a scanned slide, so the PDF has no text for this page. The system finds it by its
+look, reads two numbers from the chart and calculates the difference.*
 
 ## Results on 10 new PDFs
 
-| | Text only | This system |
-|---|---|---|
-| A correct page is in the top 5 | 78.7% (BM25) | **97.6%** |
-| Correct numbers in the answer | 38.8% (page text) | **53.2%** (page pictures) |
+| | Text only | Text + OCR | This system |
+|---|---|---|---|
+| A correct page is in the top 5 | 78.7% | 92.1% | **97.6%** |
+| Correct numbers in the answer | 38.8% | 41.0% | **53.2%** |
+
+Text search is BM25. All three answer scores use the same five pages, shown to the model as text, as
+text with OCR for scanned pages, or as pictures.
 
 - Everything was built and tested with free tools: a free Qdrant cluster and free GPUs.
 - 20 PDFs, 1,015 pages and 288 questions from [MMDocRAG](https://huggingface.co/datasets/MMDocIR/MMDocRAG).
@@ -75,6 +78,23 @@ find the page. On the new PDFs, this raised the top-5 score from 86.6% to 97.6%.
 - **Finding the page is not enough.** Search is right 97.6% of the time, but only 53.2% of the correct
   numbers are in the answers. The model is now the weakest part, not the search.
 
+## Is OCR enough?
+
+OCR reads the text from a picture, so it is the usual way to handle scanned pages. I tested it on the
+163 pages without text:
+
+| Questions about scanned PDFs | Text only | Text + OCR | This system |
+|---|---|---|---|
+| A correct page is in the top 5 (27 questions) | 0 | 25 | **27** |
+| Correct numbers in the answer (23 questions) | 1.1% | 25.0% | **61.6%** |
+
+- **For finding pages, OCR is almost enough.** If you can't use a GPU, BM25 with OCR is a good choice.
+- **For answers, it is not.** OCR reads the numbers in a chart, but often loses which number belongs
+  to which bar. The model needs the picture.
+
+I used one small, free OCR tool. A stronger one could do better.
+Details: [docs/ocr_test.md](docs/ocr_test.md).
+
 ## Where it fails
 
 ![A question about cash flow where the system gives a wrong answer](docs/images/demo_failure.png)
@@ -126,8 +146,9 @@ so new questions run in [notebooks/demo.ipynb](notebooks/demo.ipynb).
   after seeing both sets, so its score on the new PDFs may be a little too good. The answers are a
   fair test.
 - **Expectations first.** I wrote down what I expected before each test on the new PDFs. In the search
-  test, 3 of 4 were confirmed. In the answer test, 4 of 4.
-  See [docs/new_pdfs_test.md](docs/new_pdfs_test.md) and [docs/final_test.md](docs/final_test.md).
+  test, 3 of 4 were confirmed. In the answer test, 4 of 4. In the OCR test on both sets, 3 of 4.
+  See [docs/new_pdfs_test.md](docs/new_pdfs_test.md), [docs/final_test.md](docs/final_test.md) and
+  [docs/ocr_test.md](docs/ocr_test.md).
 - **Luck check.** Every important difference has a 95% range (paired bootstrap).
 
 **Limits:** 20 PDFs are a small test. The answer score is rough, because it only checks if the correct
@@ -166,6 +187,7 @@ Put `PDF_SET=new` in front of a command to use the 10 new PDFs.
 | `bm25.py`, `dense.py`, `clip_pages.py`, `colqwen2_pages.py` | One search method each |
 | `hybrid.py`, `rerank.py`, `multimodal.py`, `pdf_filter.py` | Combine and improve the searches |
 | `answers.py`, `judge.py`, `label_answers.py` | Check the answers |
+| `ocr.py` | Test OCR for scanned pages |
 | `leaderboard.py`, `compare.py`, `qdrant_speed.py`, `charts.py` | Compare and show the results |
 | `app.py` | The app |
 | `utils/` | Shared code: PDF sets, Qdrant, scores |

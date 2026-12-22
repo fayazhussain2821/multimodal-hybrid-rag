@@ -1,0 +1,5959 @@
+[
+  {
+    "q_id": 0,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        37
+      ],
+      [
+        "NASDAQ_COST_2022",
+        41
+      ],
+      [
+        "NASDAQ_COST_2022",
+        43
+      ],
+      [
+        "NYSE_MCD_2020",
+        44
+      ],
+      [
+        "COSTCO_2021_10K",
+        39
+      ]
+    ],
+    "answer": "Answer: 0.82\nSource: Page 3 (file: NASDAQ_COST_2022)",
+    "input_tokens": 6322,
+    "output_tokens": 26,
+    "seconds": 3.52,
+    "question": "what is Long-term Debt to Total Liabilities for COSTCO in FY2021? Round your answer to two decimal places.",
+    "correct_answer": "0.16",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        21
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        14
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        4
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        16
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        6
+      ]
+    ],
+    "answer": "Answer: 7 percentage points\nSource: Page 5, Q51a-h",
+    "input_tokens": 2621,
+    "output_tokens": 19,
+    "seconds": 1.89,
+    "question": "According to the survry,  what's the absolute percent change of dem/lean dem respondents viewing China's growing military power a very serious threat from 2020 to 2021?",
+    "correct_answer": "1%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 30,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        7
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        11
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        12
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        8
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        10
+      ]
+    ],
+    "answer": "Answer: 53% of voters say they feel \"uneasy\" and 14% say they feel \"excited\" about Trump's victory.\nSource: Page 2, Q45",
+    "input_tokens": 2008,
+    "output_tokens": 42,
+    "seconds": 2.96,
+    "question": "How many % of voters reactions are \"uneasy\" and \"excited\" about Trump's victory?",
+    "correct_answer": "[53, 1.4]",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 31,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        0
+      ],
+      [
+        "COSTCO_2021_10K",
+        37
+      ],
+      [
+        "COSTCO_2021_10K",
+        40
+      ],
+      [
+        "NASDAQ_COST_2022",
+        41
+      ],
+      [
+        "NASDAQ_COST_2022",
+        50
+      ]
+    ],
+    "answer": "Answer: $41,190 million\nSource: Page 3, Table of Contents, COSTCO WHOLESALE CORPORATION NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (amounts in millions, except share, per share, and warehouse count data)",
+    "input_tokens": 4032,
+    "output_tokens": 56,
+    "seconds": 8.0,
+    "question": "What is total liabilities for costco in FY 2021?",
+    "correct_answer": "41190",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 32,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        37
+      ],
+      [
+        "NASDAQ_COST_2022",
+        41
+      ],
+      [
+        "NASDAQ_COST_2022",
+        2
+      ],
+      [
+        "NASDAQ_COST_2022",
+        62
+      ],
+      [
+        "NASDAQ_COST_2022",
+        44
+      ]
+    ],
+    "answer": "Answer: 0.641\nSource: Page 2 (file: NASDAQ_COST_2022)",
+    "input_tokens": 5047,
+    "output_tokens": 27,
+    "seconds": 3.07,
+    "question": "what is current liabilities to total liabilities for COSTCO in FY2021? Round your answer to three decimal places.",
+    "correct_answer": "0.715",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 33,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        22
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        4
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        10
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        19
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        7
+      ]
+    ],
+    "answer": "Answer: 43%\nSource: Page 1",
+    "input_tokens": 2745,
+    "output_tokens": 12,
+    "seconds": 1.33,
+    "question": "Assume that in a survey conducted after July 2020, the percentage of Americans who believe China has done a \"good\" job dealing with the coronavirus outbreak increased by 10 percentage points, then what percentage of Americans would believe China has done a \"bad\" job (assuming the percentage of all the other options stays the same)?",
+    "correct_answer": "54%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 34,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        16
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        14
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        4
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        15
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        17
+      ]
+    ],
+    "answer": "Answer: China, Russia, North Korea, Iran\nSource: Page 2, Q41a-t",
+    "input_tokens": 2214,
+    "output_tokens": 23,
+    "seconds": 1.63,
+    "question": "Please list all countries whose power and influence respondents would like to see diminished in the results of this report on Questions Q41a-t.",
+    "correct_answer": "['China', 'North Korea', 'Russia', 'Iran']",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 44,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        9
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        16
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        14
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        14
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        13
+      ]
+    ],
+    "answer": "Answer: 55% - 34% = 21%\nSource: Page 5, 2021.03.04_US-Views-on-China_FINAL",
+    "input_tokens": 2758,
+    "output_tokens": 40,
+    "seconds": 2.61,
+    "question": "Assume that after July 2020, the percentage of Republicans who believe \"China is an enemy of the U.S.\" increased by 10 percentage points, while the percentage of Democrats remained the same.  What would be the difference in the percentage between Republicans and Democrats at that time?",
+    "correct_answer": "29%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 45,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        33
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        6
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        42
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        22
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        35
+      ]
+    ],
+    "answer": "Answer: 96%\nSource: Page 1",
+    "input_tokens": 2690,
+    "output_tokens": 12,
+    "seconds": 1.33,
+    "question": "What is the highest point of % of voters who say there was more mudslinging than in past elections?",
+    "correct_answer": "92",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 58,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        8
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        9
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        3
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        7
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        10
+      ]
+    ],
+    "answer": "Answer: The age group that experienced the greatest change in the percentage holding an \"unfavorable\" opinion of China between 2005 and 2010 is those 50 and older, with an increase of 10 percentage points.\nSource: Page 1, Survey of U.S. adults conducted June 16-July 14, 2020.",
+    "input_tokens": 2195,
+    "output_tokens": 83,
+    "seconds": 4.44,
+    "question": "which age group experienced the greatest change in the percentage holding an \"unfavorable\" opinion of China between 2005 and 2010?",
+    "correct_answer": "50 and older",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 76,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        42
+      ],
+      [
+        "COSTCO_2021_10K",
+        38
+      ],
+      [
+        "COSTCO_2021_10K",
+        37
+      ],
+      [
+        "NASDAQ_COST_2022",
+        7
+      ],
+      [
+        "COSTCO_2021_10K",
+        1
+      ]
+    ],
+    "answer": "Answer: $17,564 million\nSource: Page 3, Table of Contents, COSTCO WHOLESALE CORPORATION ANNUAL REPORT ON FORM 10-K FOR THE FISCAL YEAR ENDED AUGUST 29, 2021",
+    "input_tokens": 4661,
+    "output_tokens": 58,
+    "seconds": 4.12,
+    "question": "What is common equity  for COSTCO in FY2021? ",
+    "correct_answer": "18078",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 90,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        18
+      ],
+      [
+        "COSTCO_2021_10K",
+        40
+      ],
+      [
+        "COSTCO_2021_10K",
+        2
+      ],
+      [
+        "NASDAQ_COST_2022",
+        44
+      ],
+      [
+        "NASDAQ_COST_2022",
+        8
+      ]
+    ],
+    "answer": "Answer: 815\nSource: Page 1, file: COSTCO_2021_10K",
+    "input_tokens": 3728,
+    "output_tokens": 27,
+    "seconds": 2.37,
+    "question": "How many membership warehouses did COSTCO operate at 2021?",
+    "correct_answer": "815",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 91,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        26
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        14
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        4
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        21
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        24
+      ]
+    ],
+    "answer": "Answer: 390\nSource: Page 1",
+    "input_tokens": 2533,
+    "output_tokens": 13,
+    "seconds": 1.29,
+    "question": "Among all valid respondents,  how many rep/lean rep independents (the exact number, not the ratio) favor building a strong relationship with China on trade? Please give your answer to the nearest hundred, such as 100, 200 or 300....",
+    "correct_answer": "300",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 104,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        22
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        10
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        6
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        11
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        12
+      ]
+    ],
+    "answer": "Answer: 43%\nSource: Page 1, line 43",
+    "input_tokens": 2143,
+    "output_tokens": 17,
+    "seconds": 1.4,
+    "question": "What percentage does Republicans in the United States rate China's response good to the COVID-19 pandemic?",
+    "correct_answer": "15",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 105,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "COSTCO_2021_10K",
+        37
+      ],
+      [
+        "NASDAQ_COST_2022",
+        41
+      ],
+      [
+        "COSTCO_2021_10K",
+        28
+      ],
+      [
+        "NASDAQ_COST_2022",
+        44
+      ]
+    ],
+    "answer": "NOT FOUND\nSource: page number",
+    "input_tokens": 5330,
+    "output_tokens": 8,
+    "seconds": 2.15,
+    "question": "what is Operating cash flow to Current Liabilitiesfor COSTCO in FY2021? Round your answer to three decimal places.",
+    "correct_answer": "0.304",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": true,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 106,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        28
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        30
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        27
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        29
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        6
+      ]
+    ],
+    "answer": "Answer: Trump has a higher median campaign grade than Clinton.\nSource: Page 4",
+    "input_tokens": 3524,
+    "output_tokens": 18,
+    "seconds": 1.85,
+    "question": "Who has a higher median campaign grade? Trump or Clinton?",
+    "correct_answer": "Clinton",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 127,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        17
+      ],
+      [
+        "NYSE_MCD_2020",
+        18
+      ],
+      [
+        "NYSE_MCD_2020",
+        54
+      ],
+      [
+        "NYSE_MCD_2020",
+        24
+      ],
+      [
+        "NYSE_MCD_2020",
+        19
+      ]
+    ],
+    "answer": "Answer: $28,853 million\nSource: Page 2, 2019, Franchised sales table",
+    "input_tokens": 4413,
+    "output_tokens": 29,
+    "seconds": 2.73,
+    "question": "How much did the International Operated Markets contribute to the total franchised revenues in 2019?",
+    "correct_answer": "The International Operated Markets contributed $5,064 million to the total franchised revenues in 2019.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 128,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        11
+      ],
+      [
+        "COSTCO_2021_10K",
+        5
+      ],
+      [
+        "NASDAQ_COST_2022",
+        51
+      ],
+      [
+        "NASDAQ_COST_2022",
+        2
+      ],
+      [
+        "NASDAQ_COST_2022",
+        46
+      ]
+    ],
+    "answer": "Answer: 50,000\nSource: Page 2 (file: COSTCO_2021_10K)",
+    "input_tokens": 4213,
+    "output_tokens": 31,
+    "seconds": 2.75,
+    "question": "How many employees did the company have in Canada in 2022?",
+    "correct_answer": "The company had 50,000 employees in Canada in 2022.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 137,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        65
+      ],
+      [
+        "COSTCO_2021_10K",
+        63
+      ],
+      [
+        "NASDAQ_COST_2022",
+        61
+      ],
+      [
+        "NASDAQ_COST_2022",
+        46
+      ],
+      [
+        "NASDAQ_COST_2022",
+        11
+      ]
+    ],
+    "answer": "Answer: $165,294\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 5040,
+    "output_tokens": 29,
+    "seconds": 2.91,
+    "question": "What was the total revenue for the Company in the United States in 2022?",
+    "correct_answer": "The total revenue for the Company in the United States in 2022 was $165,294.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 151,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        25
+      ],
+      [
+        "NASDAQ_COST_2022",
+        30
+      ],
+      [
+        "NASDAQ_COST_2022",
+        26
+      ],
+      [
+        "NASDAQ_COST_2022",
+        27
+      ],
+      [
+        "COSTCO_2021_10K",
+        21
+      ]
+    ],
+    "answer": "Answer: 11.20%\nSource: Page 2 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4301,
+    "output_tokens": 27,
+    "seconds": 2.6,
+    "question": "What was the gross margin percentage for the year 2020?",
+    "correct_answer": "The gross margin percentage for the year 2020 was 11.20%.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 175,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        7
+      ],
+      [
+        "NASDAQ_COST_2022",
+        13
+      ],
+      [
+        "NASDAQ_COST_2022",
+        2
+      ],
+      [
+        "COSTCO_2021_10K",
+        69
+      ],
+      [
+        "COSTCO_2021_10K",
+        75
+      ]
+    ],
+    "answer": "Answer: W. Craig Jelinek has the longest tenure as an executive officer at Costco, with over 25 years of service.\nSource: Page 1 (file: COSTCO_2021_10K)",
+    "input_tokens": 3463,
+    "output_tokens": 49,
+    "seconds": 3.25,
+    "question": "Who has the longest tenure as an executive officer at Costco?",
+    "correct_answer": "Richard A. Galanti has the longest tenure as an executive officer at Costco, since 1993.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 210,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        25
+      ],
+      [
+        "COSTCO_2021_10K",
+        20
+      ],
+      [
+        "COSTCO_2021_10K",
+        22
+      ],
+      [
+        "NASDAQ_COST_2022",
+        29
+      ],
+      [
+        "NASDAQ_COST_2022",
+        2
+      ]
+    ],
+    "answer": "Answer: $160 million\nSource: Page 2, Table of Contents, 2013 fiscal year",
+    "input_tokens": 4269,
+    "output_tokens": 26,
+    "seconds": 2.51,
+    "question": "What was the total average sales per warehouse for the company in the fiscal year 2013?",
+    "correct_answer": "$160 million.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 214,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        18
+      ],
+      [
+        "W19-5302",
+        9
+      ],
+      [
+        "W19-5302",
+        14
+      ]
+    ],
+    "answer": "Answer: The Pearson correlation for ESIM is 0.991 for the de-cs language pair.\nSource: Page 4, file: W19-5302",
+    "input_tokens": 5856,
+    "output_tokens": 40,
+    "seconds": 3.88,
+    "question": "Is the Pearson correlation for ESIM higher than 0.95 for the de-cs language pair?",
+    "correct_answer": "Yes.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 224,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        53
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "NASDAQ_COST_2022",
+        56
+      ],
+      [
+        "NYSE_MCD_2020",
+        28
+      ],
+      [
+        "COSTCO_2021_10K",
+        44
+      ]
+    ],
+    "answer": "Answer: $ 159\nSource: Page 1 (file: COSTCO_2021_10K)",
+    "input_tokens": 4599,
+    "output_tokens": 29,
+    "seconds": 2.72,
+    "question": "What is the future minimum payment for finance leases in 2025?",
+    "correct_answer": "$280.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 225,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        17
+      ],
+      [
+        "COSTCO_2021_10K",
+        63
+      ],
+      [
+        "NASDAQ_COST_2022",
+        65
+      ],
+      [
+        "COSTCO_2021_10K",
+        46
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ]
+    ],
+    "answer": "Answer: $166,761 million\nSource: Page 4, file: COSTCO_2021_10K",
+    "input_tokens": 5294,
+    "output_tokens": 32,
+    "seconds": 3.24,
+    "question": "What was the total revenue for the company in 2019?",
+    "correct_answer": "The total revenue for the company in 2019 was $21.365 billion.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 234,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        24
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NYSE_MCD_2020",
+        50
+      ],
+      [
+        "NYSE_MCD_2020",
+        7
+      ],
+      [
+        "NYSE_MCD_2020",
+        47
+      ]
+    ],
+    "answer": "Answer: 2,770\nSource: Page 3, Line 1",
+    "input_tokens": 5081,
+    "output_tokens": 19,
+    "seconds": 2.45,
+    "question": "How many company-operated restaurants were there in the U.S. at the end of 2018?",
+    "correct_answer": "There were 685 company-operated restaurants in the U.S. at the end of 2018.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 253,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        9
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        3
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        14
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        10
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        18
+      ]
+    ],
+    "answer": "Answer: 79%\nSource: Page 2",
+    "input_tokens": 2733,
+    "output_tokens": 12,
+    "seconds": 1.35,
+    "question": "What percentage of Clinton voters believe a female president will be elected in their lifetime?",
+    "correct_answer": "81%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 254,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        14
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        3
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        24
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        31
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        15
+      ]
+    ],
+    "answer": "Answer: 51% of Clinton supporters are willing to give Trump a chance, compared to 78% who cannot.\nSource: Page 3, line 51",
+    "input_tokens": 2274,
+    "output_tokens": 37,
+    "seconds": 2.42,
+    "question": "What percentage of Clinton supporters are willing to give Trump a chance compared to those who cannot?",
+    "correct_answer": "58% are willing to give Trump a chance, while 39% cannot.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 255,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        16
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        23
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        17
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        22
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        24
+      ]
+    ],
+    "answer": "Answer: Trump voters are more optimistic about Trump's potential impact on Washington, with 89% expecting positive change, compared to 48% of Clinton voters expecting negative change. Trump voters are also more likely to support working with Democrats (73%) compared to Clinton voters (48%), and more likely to support standing up to Democrats on issues important to Republicans (37% vs. 9%).\nSource: Page 1, Q43",
+    "input_tokens": 2125,
+    "output_tokens": 94,
+    "seconds": 4.94,
+    "question": "How do perceptions of Trump's potential impact on Washington differ between Trump and Clinton voters?",
+    "correct_answer": "Trump voters are optimistic, while Clinton voters are pessimistic about Trump's impact.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 256,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        22
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        21
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        36
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        23
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        39
+      ]
+    ],
+    "answer": "Answer: Trump voters are much more optimistic about improved partisan relations than Clinton voters. Trump voters expect that 47% of relations will improve, compared to only 9% who say they will get worse. In contrast, Clinton voters expect that 43% of relations will worsen, while just 10% say they will get better.\nSource: Page 1, 2016\nAnswer: Trump voters are more optimistic about improved partisan relations than Obama voters were eight years ago. Trump voters expect that 47% of relations will improve, compared to 37% of Obama voters who expected little change in 2008.\nSource: Page 1, 2016\nAnswer: Trump voters are skeptical that his election will lead to better race relations, while Clinton voters are more optimistic. Trump voters expect that 25% of race relations will get better, while 46% say they will get worse. Clinton voters expect that 84% of race relations will get worse.\nSource: Page 2, 2016\nAnswer: Trump voters are more likely to say the press was too tough on him and too easy on Clinton. Trump voters say that 74% of the press",
+    "input_tokens": 2626,
+    "output_tokens": 256,
+    "seconds": 12.92,
+    "question": "How do voter perceptions of partisan relations differ between those who voted for Trump and Clinton in 2016?",
+    "correct_answer": "Trump voters were more optimistic, with 47% expecting improvements, while only 10% of Clinton voters felt the same.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 257,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        32
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        2
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        28
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        10
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        34
+      ]
+    ],
+    "answer": "Answer: Voter satisfaction with presidential candidates has decreased significantly from 1988 to 2016. In 1988, 83% of voters were satisfied with their choices, while in 2016, only 44% expressed satisfaction. Additionally, the percentage of voters who were very or fairly satisfied with their choices dropped from 83% in 1988 to 25% in 2016.\nSource: Page 1, 2016-Updated-Post-Election-Release",
+    "input_tokens": 3016,
+    "output_tokens": 117,
+    "seconds": 6.22,
+    "question": "How did voter satisfaction with presidential candidates change from 1988 to 2016?",
+    "correct_answer": "Voter satisfaction declined from 62% in 1988 to 55% in 2016, with fluctuations in between.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 258,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        30
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        36
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        27
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        9
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        35
+      ]
+    ],
+    "answer": "Answer: Trump voters are more likely to say the press was too tough on him (74%) and too easy on her (78%), while Clinton voters are more likely to say the press treated her fairly (50%). Trump voters are also more likely to say the press was too easy on Clinton (78%) and too tough on him (74%).\nSource: Page 2, file: 11-21-16-Updated-Post-Election-Release",
+    "input_tokens": 2924,
+    "output_tokens": 101,
+    "seconds": 5.73,
+    "question": "How do Trump and Clinton voters differ in their views on the press's treatment of the candidates?",
+    "correct_answer": "Trump voters mostly say the press was too tough on Trump and too easy on Clinton, while Clinton voters say the press was fair or too easy on Trump and divided on Clinton.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 259,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        6
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        33
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        2
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        37
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        10
+      ]
+    ],
+    "answer": "Answer: In the 2016 election, 92% of voters said there was more mudslinging or negative campaigning than in past elections, which is 20 percentage points higher than the previous high (72% after the 2004 election). This is the highest share of voters saying there was more mudslinging than usual compared to any election since 1996.\nSource: Page 2, file: 11-21-16-Updated-Post-Election-Release",
+    "input_tokens": 2822,
+    "output_tokens": 112,
+    "seconds": 6.56,
+    "question": "What were the public perceptions of mudslinging in the 2016 election compared to previous years?",
+    "correct_answer": "In 2016, 92% of voters perceived more mudslinging compared to previous elections, the highest since 1992.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 260,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        7
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        8
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        9
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        12
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        3
+      ]
+    ],
+    "answer": "Answer: The predominant emotions among voters regarding Trump's victory were \"uneasy\" (53%), \"hopeful\" (51%), \"sad\" (41%), \"scared\" (41%), and \"angry\" (31%). Among Trump supporters, \"hopeful\" (96%) and \"proud\" (74%) were the most common reactions, while among Clinton supporters, \"uneasy\" (90%), \"sad\" (77%), and \"scared\" (76%) were the most common reactions.\nSource: Page 1, 2, and 4",
+    "input_tokens": 2258,
+    "output_tokens": 127,
+    "seconds": 6.43,
+    "question": "What were the predominant emotions among voters regarding Trump's victory?",
+    "correct_answer": "Uneasy and hopeful were the predominant emotions.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 376,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        18
+      ],
+      [
+        "NASDAQ_COST_2022",
+        23
+      ],
+      [
+        "COSTCO_2021_10K",
+        40
+      ],
+      [
+        "COSTCO_2021_10K",
+        26
+      ],
+      [
+        "NASDAQ_COST_2022",
+        44
+      ]
+    ],
+    "answer": "Answer: In the United States, there are 564 warehouses operated, with 454 owned and 110 leased. In Canada, there are 89 warehouses operated, with 89 owned and 16 leased. In Other International, there are 101 warehouses operated, with 101 owned and 45 leased.\nSource: Page 1 (file: COSTCO_2021_10K)",
+    "input_tokens": 3292,
+    "output_tokens": 97,
+    "seconds": 6.03,
+    "question": "How many total warehouses are operated in each region, and what is the distribution between owned and leased properties?",
+    "correct_answer": "The total warehouses are 564 in the United States and Puerto Rico (454 owned, 110 leased), 105 in Canada (89 owned, 16 leased), and 146 in Other International regions (101 owned, 45 leased).",
+    "checks": {
+      "numbers": 0.7777777777777778,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 377,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        31
+      ],
+      [
+        "COSTCO_2021_10K",
+        26
+      ],
+      [
+        "NASDAQ_COST_2022",
+        28
+      ],
+      [
+        "NASDAQ_COST_2022",
+        27
+      ],
+      [
+        "COSTCO_2021_10K",
+        23
+      ]
+    ],
+    "answer": "Answer: SG&A expenses as a percentage of net sales decreased 40 basis points from 2019 to 2021.\nSource: Page 2, NASDAQ_COST_2022",
+    "input_tokens": 3654,
+    "output_tokens": 45,
+    "seconds": 3.09,
+    "question": "How did SG&A expenses as a percentage of net sales change from 2019 to 2021?",
+    "correct_answer": "SG&A expenses as a percentage of net sales decreased from 10.04% in 2019 to 9.61% in 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 378,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        40
+      ],
+      [
+        "COSTCO_2021_10K",
+        36
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ],
+      [
+        "COSTCO_2021_10K",
+        40
+      ],
+      [
+        "COSTCO_2021_10K",
+        35
+      ]
+    ],
+    "answer": "Answer: Costco's net income attributable to noncontrolling interests decreased from $72 million in 2021 to $57 million in 2020, and then to $45 million in 2019.\nSource: Page 2 (file: COSTCO_2021_10K) and Page 3 (file: NASDAQ_COST_2022)",
+    "input_tokens": 2892,
+    "output_tokens": 87,
+    "seconds": 5.1,
+    "question": "How did Costco's net income attributable to noncontrolling interests change over the three years?",
+    "correct_answer": "Costco's net income attributable to noncontrolling interests decreased from $(45) in 2019 to $(72) in 2021.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 379,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        40
+      ],
+      [
+        "NASDAQ_COST_2022",
+        36
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ],
+      [
+        "COSTCO_2021_10K",
+        40
+      ],
+      [
+        "COSTCO_2021_10K",
+        32
+      ]
+    ],
+    "answer": "NOT FOUND\nSource: page number",
+    "input_tokens": 3677,
+    "output_tokens": 8,
+    "seconds": 1.44,
+    "question": "How did the total liabilities of Costco change from August 30, 2020, to August 29, 2021?",
+    "correct_answer": "Total liabilities increased from $36,851 million in 2020 to $41,190 million in 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": true,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 380,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        33
+      ],
+      [
+        "COSTCO_2021_10K",
+        28
+      ],
+      [
+        "NASDAQ_COST_2022",
+        43
+      ],
+      [
+        "COSTCO_2021_10K",
+        39
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ]
+    ],
+    "answer": "Answer: The cash flows from operating activities decreased from $8,958 million in 2021 to $7,392 million in 2022.\nSource: Page 2 (file: NASDAQ_COST_2022) and Page 4 (file: COSTCO_2021_10K)",
+    "input_tokens": 5951,
+    "output_tokens": 75,
+    "seconds": 5.78,
+    "question": "How did the cash flows from operating activities change over the three fiscal years?",
+    "correct_answer": "Cash flows from operating activities increased from $6,356M in 2019 to $8,861M in 2020, and slightly increased to $8,958M in 2021.",
+    "checks": {
+      "numbers": 0.3333333333333333,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 381,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        4
+      ],
+      [
+        "NASDAQ_COST_2022",
+        10
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NASDAQ_COST_2022",
+        11
+      ],
+      [
+        "COSTCO_2021_10K",
+        25
+      ]
+    ],
+    "answer": "Answer: The total cardholders increased from 98,500 in 2019 to 111,600 in 2021, an increase of approximately 13,100 cardholders. This increase is attributed to the addition of approximately 2.0 million total cardholders for 2020, of which 1.3 million were paid members, as standardized membership count methodology was applied globally in 2020.\nSource: Page 2 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4841,
+    "output_tokens": 119,
+    "seconds": 7.61,
+    "question": "How have the total cardholders changed from 2019 to 2021, and what categories contribute to this change?",
+    "correct_answer": "Total cardholders increased from 98,500 in 2019 to 111,600 in 2021, driven by growth in Gold Star and Business members.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 382,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        49
+      ],
+      [
+        "NASDAQ_COST_2022",
+        53
+      ],
+      [
+        "NASDAQ_COST_2022",
+        45
+      ],
+      [
+        "COSTCO_2021_10K",
+        41
+      ],
+      [
+        "COSTCO_2021_10K",
+        50
+      ]
+    ],
+    "answer": "Answer: The recorded basis of total short-term investments increased from $1,016 to $911.\nSource: Page 2 (file: NASDAQ_COST_2022)",
+    "input_tokens": 3648,
+    "output_tokens": 42,
+    "seconds": 2.99,
+    "question": "What changes occurred in the recorded basis of total short-term investments from 2020 to 2021?",
+    "correct_answer": "The recorded basis of total short-term investments decreased from $1,028 in 2020 to $917 in 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 383,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        53
+      ],
+      [
+        "COSTCO_2021_10K",
+        52
+      ],
+      [
+        "NASDAQ_COST_2022",
+        56
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "NYSE_MCD_2020",
+        56
+      ]
+    ],
+    "answer": "Answer: The present value of lease liabilities for operating leases as of 2021 is $2,864, and for finance leases is $1,052. These values are calculated using the present value of lease liabilities formula, which takes into account the weighted average discount rate and the future minimum payments over the lease term.\nSource: Page 2, Table 6-1, Note 6—Leases",
+    "input_tokens": 4082,
+    "output_tokens": 89,
+    "seconds": 5.6,
+    "question": "What are the present values of lease liabilities for operating and finance leases as of 2021, and how are they calculated?",
+    "correct_answer": "The present value of lease liabilities is $2,864 for operating leases and $1,052 for finance leases. They are calculated by subtracting the interest portion from the total lease payments.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 384,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        55
+      ],
+      [
+        "NASDAQ_COST_2022",
+        58
+      ],
+      [
+        "COSTCO_2021_10K",
+        54
+      ],
+      [
+        "COSTCO_2021_10K",
+        27
+      ],
+      [
+        "COSTCO_2021_10K",
+        29
+      ]
+    ],
+    "answer": "Answer: The number of units outstanding increased from 4,349,000 at the end of 2020 to 4,349,000 at the end of 2021.\nSource: Page 1 (file: COSTCO_2021_10K)",
+    "input_tokens": 4307,
+    "output_tokens": 70,
+    "seconds": 4.49,
+    "question": "How did the number of units outstanding change from the end of 2020 to the end of 2021?",
+    "correct_answer": "The number of units decreased from 5,174 to 4,349 by the end of 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 385,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        75
+      ],
+      [
+        "COSTCO_2021_10K",
+        54
+      ],
+      [
+        "NASDAQ_COST_2022",
+        51
+      ],
+      [
+        "NASDAQ_COST_2022",
+        42
+      ],
+      [
+        "NASDAQ_COST_2022",
+        58
+      ]
+    ],
+    "answer": "Answer: The number of Restricted Stock Units (RSUs) increased from 10,000,000 in 2019 to 17,500,000 in 2021.\nSource: Page 3, file: NASDAQ_COST_2022",
+    "input_tokens": 4606,
+    "output_tokens": 67,
+    "seconds": 4.92,
+    "question": "How did the number of Restricted Stock Units (RSUs) change from 2019 to 2021?",
+    "correct_answer": "The number of RSUs decreased from 3,168 thousand in 2019 to 1,257 thousand in 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 386,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        63
+      ],
+      [
+        "COSTCO_2021_10K",
+        44
+      ],
+      [
+        "COSTCO_2021_10K",
+        33
+      ],
+      [
+        "NASDAQ_COST_2022",
+        65
+      ],
+      [
+        "COSTCO_2021_10K",
+        26
+      ]
+    ],
+    "answer": "Answer: The total revenue for United States operations increased from $111,751 million in 2019 to $141,398 million in 2021.\nSource: Page 2, Table of Contents, and Page 3, Table of Contents",
+    "input_tokens": 4225,
+    "output_tokens": 62,
+    "seconds": 4.06,
+    "question": "How did the total revenue for United States operations change from 2019 to 2021?",
+    "correct_answer": "The total revenue for United States operations increased from $111,751 million in 2019 to $141,398 million in 2021.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 387,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        68
+      ],
+      [
+        "COSTCO_2021_10K",
+        66
+      ],
+      [
+        "COSTCO_2021_10K",
+        67
+      ],
+      [
+        "NASDAQ_COST_2022",
+        69
+      ],
+      [
+        "NASDAQ_COST_2022",
+        70
+      ]
+    ],
+    "answer": "Answer: The filing date for the 'Description of Common Stock' exhibit related to Costco is 8/30/2020.\nSource: Page 3 (file: COSTCO_2021_10K)",
+    "input_tokens": 3661,
+    "output_tokens": 50,
+    "seconds": 3.34,
+    "question": "What is the filing date for the 'Description of Common Stock' exhibit related to Costco?",
+    "correct_answer": "October 7, 2020",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 388,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        70
+      ],
+      [
+        "NASDAQ_COST_2022",
+        44
+      ],
+      [
+        "COSTCO_2021_10K",
+        40
+      ],
+      [
+        "NASDAQ_COST_2022",
+        8
+      ],
+      [
+        "COSTCO_2021_10K",
+        2
+      ]
+    ],
+    "answer": "Answer: Costco subsidiaries are incorporated in California, Canada, Mexico, Japan, United Kingdom, Korea, Taiwan, and Spain.\nSource: Page 1 (file: COSTCO_2021_10K)",
+    "input_tokens": 3651,
+    "output_tokens": 46,
+    "seconds": 3.13,
+    "question": "Which jurisdictions are Costco subsidiaries incorporated in?",
+    "correct_answer": "California, Canadian Federal, Arizona, Washington, Nevada, Korea, Japan, Mexico, United Kingdom, Taiwan.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 429,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        16
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        10
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        22
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        11
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        2
+      ]
+    ],
+    "answer": "Answer: Americans of all age groups are equally likely to see China as a competitor. Older Americans are nearly three times as likely as their younger counterparts to see China as an enemy (36% vs. 13%).\nSource: Page 1, 2020",
+    "input_tokens": 1932,
+    "output_tokens": 58,
+    "seconds": 3.46,
+    "question": "How do different age groups perceive China's handling of the coronavirus outbreak?",
+    "correct_answer": "Older age groups are more critical, with 73% of those aged 50+ perceiving China's handling as bad, compared to 59% for ages 30-49 and 54% for ages 18-29.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 430,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        12
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        4
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        5
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        15
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        11
+      ]
+    ],
+    "answer": "Answer: 51%\nSource: Page 1",
+    "input_tokens": 2129,
+    "output_tokens": 12,
+    "seconds": 1.19,
+    "question": "What percentage of Americans believe the U.S. should hold China responsible for the coronavirus outbreak, even if it worsens relations?",
+    "correct_answer": "51% of Americans.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 431,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        17
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        18
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        5
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        4
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        6
+      ]
+    ],
+    "answer": "Answer: Since 2008, the share of Americans who see the U.S. as the world's leading economic power has decreased from 59% to 52%, while the share who see China as the world's top economy has remained steady at about a third (32%). Source: Page 1, file: PG_20.07.30_U.S.-Views-China_final",
+    "input_tokens": 2225,
+    "output_tokens": 87,
+    "seconds": 4.53,
+    "question": "How have American perceptions of the U.S. and China as leading economic powers changed from 2008 to 2020?",
+    "correct_answer": "Support for the U.S. increased from 46% in 2008 to 52% in 2020, while support for China peaked at 41% in 2011 and decreased to 32% in 2020.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 432,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        11
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        4
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        12
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        19
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        16
+      ]
+    ],
+    "answer": "Answer: 78%\nSource: Page 2, Q20",
+    "input_tokens": 2634,
+    "output_tokens": 16,
+    "seconds": 1.5,
+    "question": "What percentage of Americans believe China is to blame for the global spread of the coronavirus?",
+    "correct_answer": "78% of Americans believe China is to blame for the global spread of the coronavirus.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 433,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        8
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        7
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        3
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        9
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        10
+      ]
+    ],
+    "answer": "Answer: Americans ages 50 and older have the highest percentage of unfavorable views towards China, with 81% having an unfavorable opinion.\nSource: Page 1, Survey of U.S. adults conducted June 16-July 14, 2020.",
+    "input_tokens": 2175,
+    "output_tokens": 59,
+    "seconds": 3.34,
+    "question": "Which age group has the highest percentage of unfavorable views towards China?",
+    "correct_answer": "Ages 50+ have the highest percentage of unfavorable views towards China at 81%.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 437,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        3
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        10
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        7
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        11
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        9
+      ]
+    ],
+    "answer": "Answer: Americans' negative views of China have grown more negative in recent years, with 73% having an unfavorable view today, the most negative reading in the 15 years Pew Research Center has been measuring these views. This is consistent across education levels and both genders. The feeling thermometer question shows that those who say they are \"cold\" (0-49) toward China has increased from 46% in 2018 to 67% in 2021, or 21 percentage points. The four-point favorability question indicates that a majority of Americans (76%) have an unfavorable view of China, consistent with the majority who say they are \"cool\" toward China on the feeling thermometer rating.\nSource: Page 3, 2020\nAnswer: Americans' negative views of China have grown more negative in recent years, with 73% having an unfavorable view today, the most negative reading in the 15 years Pew Research Center has been measuring these views. This is consistent across education levels and both genders. The feeling thermometer question shows that those who say they are \"cold\" (0-49) toward China has increased from 46% in 2018 to",
+    "input_tokens": 2359,
+    "output_tokens": 256,
+    "seconds": 13.56,
+    "question": "How have Americans' negative views of China changed over time according to different survey methods?",
+    "correct_answer": "Negative views have increased significantly, with the Phone: four-point scale showing a rise from 35% in 2005 to 67% in 2021, and the ATP: four-point scale showing an increase from 46% in 2018 to 76% in 2021.",
+    "checks": {
+      "numbers": 0.75,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 438,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        6
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        16
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        7
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        28
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        14
+      ]
+    ],
+    "answer": "Answer: Republicans see China more negatively than Democrats, even as criticism rises in both parties.\nSource: Page 1 (file: PG_20.07.30_U.S.-Views-China_final)",
+    "input_tokens": 2373,
+    "output_tokens": 44,
+    "seconds": 2.65,
+    "question": "Which country is considered the greatest threat by Republicans compared to Democrats?",
+    "correct_answer": "China is considered the greatest threat by Republicans compared to Democrats.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 439,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        19
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        6
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        21
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        16
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        20
+      ]
+    ],
+    "answer": "Answer: Republicans and Republican-leaning independents tend to be more concerned about China's growing military power as a problem for the U.S. than Democrats and Democratic leaners. For example, 45% of Republicans and 39% of Republican-leaning independents say this is a very serious problem, compared to 55% of Democrats and 41% of Democratic leaners. The difference between Republicans and Democrats is 14 percentage points.\nSource: Page 3, 2021",
+    "input_tokens": 2598,
+    "output_tokens": 102,
+    "seconds": 5.44,
+    "question": "How did perceptions of China's growing military power as a problem for the U.S. change from 2020 to 2021 among different political affiliations?",
+    "correct_answer": "Perceptions among Republicans increased from 52% to 63%, while Democrats' perception increased slightly from 43% to 44%.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 440,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        22
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        4
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        7
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        11
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        12
+      ]
+    ],
+    "answer": "Answer: More than half of Americans say China has done a bad job dealing with the coronavirus outbreak (54%), while 58% describe the U.S.'s handling of the pandemic as bad. Republicans are more likely than Democrats to see China as having done a bad job, with 71% versus 39%. Those with less than a college degree are more likely to say China has done a bad job compared to those with at least a bachelor’s degree. White Americans give China worse ratings than do Black or Hispanic Americans. Around three-quarters of Americans say the Chinese government’s initial handling of the coronavirus outbreak in Wuhan contributed either a great deal (51%) or a fair amount (27%) to the global spread of the virus. Half of Americans think the U.S. should hold China responsible for the role it played in the outbreak of the coronavirus, even if it means worsening economic relations, while 38% think the U.S. should prioritize strong U.S.-China relations, even if it means overlooking any role China played in the outbreak.\nSource: Page 1 (file: PG_2021.03.04_US-Views-on-China_FINAL)\nAnswer: More than half of Americans say China has done a",
+    "input_tokens": 2531,
+    "output_tokens": 256,
+    "seconds": 12.81,
+    "question": "How do Americans perceive China's and the U.S.'s handling of the coronavirus pandemic?",
+    "correct_answer": "More Americans view both China and the U.S. as doing a bad job, with 54% for China and 58% for the U.S.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 441,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        25
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        13
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        23
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        5
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        6
+      ]
+    ],
+    "answer": "Answer: 33%\nSource: Page 1, Q49",
+    "input_tokens": 2142,
+    "output_tokens": 16,
+    "seconds": 1.32,
+    "question": "What percentage of Americans view U.S.-China economic relations as 'somewhat good' or better?",
+    "correct_answer": "34% of Americans view U.S.-China economic relations as 'somewhat good' or better.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 442,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        26
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        27
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        25
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        5
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        14
+      ]
+    ],
+    "answer": "Answer: White adults are more likely to want the U.S. to get tougher with China (72%) compared to Black adults (39%), and Hispanic adults (37%). White and Black adults include those who report being only one race and are not Hispanic. Hispanics are of any race.\nSource: Page 1, file: PG_2021.03.04_US-Views-on-China_FINAL",
+    "input_tokens": 2033,
+    "output_tokens": 87,
+    "seconds": 4.44,
+    "question": "How do opinions on U.S. economic policies towards China differ by race?",
+    "correct_answer": "Whites prefer 'Get tougher' (61%), Blacks favor 'Build a strong relationship' (70%), and Hispanics lean towards 'Build a strong relationship' (56%).",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 443,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        29
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        17
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        30
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        16
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        31
+      ]
+    ],
+    "answer": "Answer: Younger people (ages 18-29) are more likely to see international students as an asset, with 80% of this age group supporting this view, compared to 74% of those aged 65 and older. Source: Page 1, 2021.\nAnswer: College graduates are more likely to see international students as an asset, with 89% of those with a college degree supporting this view, compared to 75% of those without a college degree. Source: Page 1, 2021.\nAnswer: Republicans are more likely to support limiting Chinese students studying in the U.S., with 67% of Republicans and Republican leaners supporting this view, compared to 55% of Democrats and Democrat-leaning independents. Source: Page 3, 2021.\nAnswer: White and Black adults are more likely to see international students as an asset, with 86% of White adults and 83% of Black adults supporting this view, compared to 76% of Hispanic adults. Source: Page 1, 2021.\nAnswer: Republicans are more likely to support limiting Chinese students studying in the U.S., with 5",
+    "input_tokens": 3038,
+    "output_tokens": 256,
+    "seconds": 12.87,
+    "question": "How do perceptions of international students as an asset differ across age groups?",
+    "correct_answer": "Younger age groups perceive international students more positively, with 92% of ages 18-29 viewing them as an asset, compared to 72% of those aged 65+.",
+    "checks": {
+      "numbers": 0.6,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 444,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        15
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        24
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        3
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        23
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        4
+      ]
+    ],
+    "answer": "Answer: 70%\nSource: Page 2",
+    "input_tokens": 2643,
+    "output_tokens": 12,
+    "seconds": 1.47,
+    "question": "What percentage of Americans prioritize promoting human rights over economic relations with China?",
+    "correct_answer": "70% of Americans prioritize promoting human rights over economic relations with China.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 445,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        30
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        29
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        3
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        7
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        6
+      ]
+    ],
+    "answer": "Answer: Republicans are significantly more likely to support limiting the ability of Chinese students to study in the U.S. than Democrats. Specifically, 67% of Republicans support this idea, compared to 39% of Democrats. Source: Page 4, file: PG_2021.03.04_US-Views-on-China_FINAL",
+    "input_tokens": 2672,
+    "output_tokens": 74,
+    "seconds": 4.06,
+    "question": "How do Democrats and Republicans differ in their views on limiting Chinese students studying in the U.S.?",
+    "correct_answer": "42% of Democrats and 69% of Republicans support limiting Chinese students, with a 27% difference leaning Republican.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 511,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        9
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        10
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        8
+      ],
+      [
+        "PG_2021.03.04_US-Views-on-China_FINAL",
+        37
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        2
+      ]
+    ],
+    "answer": "Answer: The religious composition of the population changed from 81.3% Hinduism to 84.9% Hinduism, and from 4.3% Islam to 4.4% Islam.\nSource: Page 1, Table 3, Sep-14 column",
+    "input_tokens": 3432,
+    "output_tokens": 60,
+    "seconds": 6.95,
+    "question": "How does the religious composition of the population change from the initial measurement to September 2014?",
+    "correct_answer": "Hinduism increased, Buddhism, Islam, Christianity, and Kirat decreased, Atheism increased slightly, and 'Others' decreased to 0%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 512,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        15
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        17
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        35
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        16
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        20
+      ]
+    ],
+    "answer": "Answer: Males listen to the radio more frequently than females. Males listen to the radio every day 46.7% of the time, while females listen every day 46.3% of the time. Females listen to the radio fewer times a week 37.1% of the time, while males listen fewer times a week 34.3% of the time.\nSource: Page 1, finalmediafindingspdf-141228031149-conversion-gate02_95",
+    "input_tokens": 919,
+    "output_tokens": 117,
+    "seconds": 6.82,
+    "question": "How do radio listening habits differ between males and females?",
+    "correct_answer": "Females are more likely to never listen to the radio than males, who listen more frequently.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 513,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        19
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        18
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        20
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        22
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        34
+      ]
+    ],
+    "answer": "Answer: 38%\nSource: Page 1",
+    "input_tokens": 909,
+    "output_tokens": 12,
+    "seconds": 1.03,
+    "question": "What percentage of respondents listened to News and Folk Music on the radio in the past week?",
+    "correct_answer": "82% listened to News, and 25% listened to Folk Music.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 514,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        20
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        19
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        32
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        15
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        17
+      ]
+    ],
+    "answer": "Answer: 6PM - 9PM\nSource: Page 1 (file: finalmediafindingspdf-141228031149-conversion-gate02_95)",
+    "input_tokens": 990,
+    "output_tokens": 47,
+    "seconds": 2.97,
+    "question": "What is the most popular time to listen to the radio for news in the Terai region?",
+    "correct_answer": "6 PM to 9 PM",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 515,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        35
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        39
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        15
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        16
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        41
+      ]
+    ],
+    "answer": "Answer: 46%\nSource: Page 3",
+    "input_tokens": 642,
+    "output_tokens": 12,
+    "seconds": 0.93,
+    "question": "What percentage of people access the radio every day?",
+    "correct_answer": "46% of people access the radio every day.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 516,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        36
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        24
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        32
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        42
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        40
+      ]
+    ],
+    "answer": "Answer: 70%\nSource: Page 1",
+    "input_tokens": 633,
+    "output_tokens": 12,
+    "seconds": 0.87,
+    "question": "What percentage of respondents never read the newspaper, according to the infographic?",
+    "correct_answer": "70%",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 517,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        37
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        21
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        23
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        22
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        42
+      ]
+    ],
+    "answer": "Answer: 38%\nSource: Page 1",
+    "input_tokens": 932,
+    "output_tokens": 12,
+    "seconds": 1.1,
+    "question": "What percentage of people never watch television according to the infographic?",
+    "correct_answer": "23% of people never watch television.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 518,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        36
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        40
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        42
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        41
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        39
+      ]
+    ],
+    "answer": "Answer: 10%\nSource: Page 1",
+    "input_tokens": 419,
+    "output_tokens": 12,
+    "seconds": 0.76,
+    "question": "What percentage of people access media through newspapers daily?",
+    "correct_answer": "9%",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 572,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        8
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        2
+      ],
+      [
+        "N19-1308",
+        5
+      ]
+    ],
+    "answer": "Answer: The performance of DyGIE and DyGIE-RelProp systems degrades on sentences containing more entities. Adding relation propagation alleviates this problem, as shown in Figure 4, where relation F1 scores improve significantly in sentences with more entities.\n\nSource: Page 2, Table 6, and Figure 4",
+    "input_tokens": 6046,
+    "output_tokens": 67,
+    "seconds": 5.19,
+    "question": "How does the number of entities in a sentence affect the performance of DyGIE and DyGIE-RelProp systems?",
+    "correct_answer": "Performance decreases with more entities; DyGIE generally outperforms DyGIE-RelProp.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 627,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        10
+      ],
+      [
+        "COSTCO_2021_10K",
+        4
+      ],
+      [
+        "NASDAQ_COST_2022",
+        30
+      ],
+      [
+        "NASDAQ_COST_2022",
+        27
+      ],
+      [
+        "NASDAQ_COST_2022",
+        11
+      ]
+    ],
+    "answer": "Answer: The total paid members trended upward from 2020 to 2022, increasing from 58,100 to 65,800.\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4637,
+    "output_tokens": 58,
+    "seconds": 4.07,
+    "question": "What is the trend in total paid members from 2020 to 2022?",
+    "correct_answer": "The total paid members increased from 58,100 in 2020 to 65,800 in 2022.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 628,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        11
+      ],
+      [
+        "COSTCO_2021_10K",
+        5
+      ],
+      [
+        "COSTCO_2021_10K",
+        23
+      ],
+      [
+        "NASDAQ_COST_2022",
+        51
+      ],
+      [
+        "NASDAQ_COST_2022",
+        23
+      ]
+    ],
+    "answer": "Answer: The number of employees in the United States increased from 181,000 in 2020 to 202,000 in 2022.\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 3924,
+    "output_tokens": 60,
+    "seconds": 4.3,
+    "question": "How has the number of employees in the United States changed from 2020 to 2022?",
+    "correct_answer": "The number of employees in the United States increased from 181,000 in 2020 to 202,000 in 2022.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 629,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        7
+      ],
+      [
+        "NASDAQ_COST_2022",
+        13
+      ],
+      [
+        "NYSE_MCD_2020",
+        40
+      ],
+      [
+        "COSTCO_2021_10K",
+        65
+      ],
+      [
+        "NASDAQ_COST_2022",
+        72
+      ]
+    ],
+    "answer": "Answer: W. Craig Jelinek has served the longest in his current position, having been President and Chief Executive Officer since January 2012.\nSource: Page 1 (file: COSTCO_2021_10K)",
+    "input_tokens": 4612,
+    "output_tokens": 53,
+    "seconds": 3.82,
+    "question": "Who among the executive officers has served the longest in their current position?",
+    "correct_answer": "Richard A. Galanti",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 630,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        40
+      ],
+      [
+        "COSTCO_2021_10K",
+        2
+      ],
+      [
+        "NASDAQ_COST_2022",
+        44
+      ],
+      [
+        "NASDAQ_COST_2022",
+        11
+      ],
+      [
+        "NASDAQ_COST_2022",
+        8
+      ]
+    ],
+    "answer": "NOT FOUND\nSource: 41",
+    "input_tokens": 4292,
+    "output_tokens": 9,
+    "seconds": 1.78,
+    "question": "How many membership warehouses are owned versus leased by Costco?",
+    "correct_answer": "Costco owns 661 and leases 177 membership warehouses.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": true,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 631,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        25
+      ],
+      [
+        "NYSE_MCD_2020",
+        31
+      ],
+      [
+        "COSTCO_2021_10K",
+        20
+      ],
+      [
+        "COSTCO_2021_10K",
+        71
+      ],
+      [
+        "NASDAQ_COST_2022",
+        0
+      ]
+    ],
+    "answer": "Answer: The 5-year cumulative total return for Costco Wholesale is $207, the S&P 500 is $203, and the S&P 500 Retail Index is $198.\nSource: Page 2, file: NASDAQ_COST_2022",
+    "input_tokens": 2509,
+    "output_tokens": 64,
+    "seconds": 5.53,
+    "question": "How does the 5-year cumulative total return for Costco Wholesale compare to the S&P 500 and S&P 500 Retail Index?",
+    "correct_answer": "Costco Wholesale's return outperforms both the S&P 500 and S&P 500 Retail Index over 5 years.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 632,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        29
+      ],
+      [
+        "NASDAQ_COST_2022",
+        28
+      ],
+      [
+        "NASDAQ_COST_2022",
+        9
+      ],
+      [
+        "NASDAQ_COST_2022",
+        26
+      ],
+      [
+        "NASDAQ_COST_2022",
+        8
+      ]
+    ],
+    "answer": "Answer: The net sales for the company in 2022 were $222,730 million, which increased by 16% compared to 2021 and 9% compared to 2020.\nSource: Page 1, NASDAQ_COST_2022",
+    "input_tokens": 4591,
+    "output_tokens": 66,
+    "seconds": 4.67,
+    "question": "What were the net sales for the company in 2022, and how did they compare to previous years?",
+    "correct_answer": "The net sales in 2022 were $222,730, which is higher than $192,052 in 2021 and $163,220 in 2020.",
+    "checks": {
+      "numbers": 0.3333333333333333,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 633,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        31
+      ],
+      [
+        "COSTCO_2021_10K",
+        26
+      ],
+      [
+        "NASDAQ_COST_2022",
+        28
+      ],
+      [
+        "NASDAQ_COST_2022",
+        27
+      ],
+      [
+        "COSTCO_2021_10K",
+        21
+      ]
+    ],
+    "answer": "Answer: SG&A expenses as a percentage of net sales decreased 77 basis points from 2020 to 2022.\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 3984,
+    "output_tokens": 48,
+    "seconds": 3.41,
+    "question": "How did the SG&A expenses as a percentage of net sales change from 2020 to 2022?",
+    "correct_answer": "SG&A expenses as a percentage of net sales decreased from 10.04% in 2020 to 8.88% in 2022.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 634,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        41
+      ],
+      [
+        "NASDAQ_COST_2022",
+        36
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ],
+      [
+        "NASDAQ_COST_2022",
+        40
+      ],
+      [
+        "NASDAQ_COST_2022",
+        38
+      ]
+    ],
+    "answer": "Answer: The total assets of Costco Wholesale Corporation increased from $59,268 million on August 29, 2021, to $64,166 million on August 28, 2022. The total liabilities increased from $41,190 million on August 29, 2021, to $43,519 million on August 28, 2022.\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4713,
+    "output_tokens": 116,
+    "seconds": 7.33,
+    "question": "How do the total assets and total liabilities of Costco Wholesale Corporation compare between August 28, 2022, and August 29, 2021?",
+    "correct_answer": "Total assets and liabilities increased from August 29, 2021, to August 28, 2022.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 635,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        36
+      ],
+      [
+        "NASDAQ_COST_2022",
+        42
+      ],
+      [
+        "NASDAQ_COST_2022",
+        38
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ],
+      [
+        "NASDAQ_COST_2022",
+        44
+      ]
+    ],
+    "answer": "Answer: The Total Costco Stockholders' Equity increased from $18,705 million at August 30, 2020, to $20,647 million at August 28, 2022.\nSource: Page 2, file: NASDAQ_COST_2022",
+    "input_tokens": 4556,
+    "output_tokens": 69,
+    "seconds": 4.47,
+    "question": "How did the Total Costco Stockholders’ Equity change between August 30, 2020, and August 28, 2022?",
+    "correct_answer": "The Total Costco Stockholders’ Equity increased from $18,284 million to $20,642 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 636,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        39
+      ],
+      [
+        "NASDAQ_COST_2022",
+        33
+      ],
+      [
+        "COSTCO_2021_10K",
+        27
+      ],
+      [
+        "NASDAQ_COST_2022",
+        32
+      ],
+      [
+        "NASDAQ_COST_2022",
+        43
+      ]
+    ],
+    "answer": "Answer: The net cash provided by operating activities decreased from $8,958 million in 2021 to $7,392 million in 2022.\nSource: Page 1 (file: COSTCO_2021_10K) and Page 4 (file: NASDAQ_COST_2022)",
+    "input_tokens": 5607,
+    "output_tokens": 76,
+    "seconds": 5.26,
+    "question": "How did the net cash provided by operating activities change over the three fiscal years?",
+    "correct_answer": "Net cash provided by operating activities decreased from $8,861 in 2020 to $8,958 in 2021, and then to $7,392 in 2022.",
+    "checks": {
+      "numbers": 0.6666666666666666,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 637,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        46
+      ],
+      [
+        "COSTCO_2021_10K",
+        42
+      ],
+      [
+        "NASDAQ_COST_2022",
+        41
+      ],
+      [
+        "NASDAQ_COST_2022",
+        60
+      ],
+      [
+        "NASDAQ_COST_2022",
+        19
+      ]
+    ],
+    "answer": "Answer: The merchandise inventories increased from $14,215 million in 2021 to $17,907 million in 2022. The increase was primarily driven by the U.S. region, which saw a rise from $10,248 million to $13,160 million, while Canada's inventories increased from $1,456 million to $1,966 million, and other international inventories from $2,511 million to $2,781 million.\nSource: Page 3, NASDAQ_COST_2022",
+    "input_tokens": 5290,
+    "output_tokens": 133,
+    "seconds": 8.35,
+    "question": "How did the merchandise inventories change from 2021 to 2022 across different regions?",
+    "correct_answer": "Merchandise inventories increased in all regions from 2021 to 2022.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 638,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        14
+      ],
+      [
+        "COSTCO_2021_10K",
+        24
+      ],
+      [
+        "NASDAQ_COST_2022",
+        65
+      ],
+      [
+        "NASDAQ_COST_2022",
+        20
+      ],
+      [
+        "NASDAQ_COST_2022",
+        29
+      ]
+    ],
+    "answer": "Answer: The financial totals for Canada and Other International were adjusted by excluding the impact of changes in foreign currency and gasoline prices. This adjustment reduced the net sales for Canada by $1,762,920 and for Other International by $2,759,000, respectively. These adjustments affect the final totals by reducing the reported net sales and operating income for these segments.\nSource: Page 2, file: COSTCO_2021_10K",
+    "input_tokens": 4886,
+    "output_tokens": 101,
+    "seconds": 6.68,
+    "question": "What adjustments were made to the financial totals for Canada and Other International, and how do these affect the final totals?",
+    "correct_answer": "Adjustments were (1) for Canada and (2) for Other International, affecting their final totals to $27 and $13 respectively.",
+    "checks": {
+      "numbers": 0.25,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 639,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        50
+      ],
+      [
+        "NASDAQ_COST_2022",
+        54
+      ],
+      [
+        "NASDAQ_COST_2022",
+        55
+      ],
+      [
+        "COSTCO_2021_10K",
+        51
+      ],
+      [
+        "NYSE_MCD_2020",
+        61
+      ]
+    ],
+    "answer": "Answer: The total adjustments made to the long-term debt in 2022 were $35.8 million, compared to $12.1 million in 2021.\nSource: Page 4 (file: COSTCO_2021_10K)",
+    "input_tokens": 4818,
+    "output_tokens": 61,
+    "seconds": 4.21,
+    "question": "What were the total adjustments made to the long-term debt in 2022 compared to 2021?",
+    "correct_answer": "Adjustments totaled 106 in 2022 and 839 in 2021.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 640,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        56
+      ],
+      [
+        "COSTCO_2021_10K",
+        52
+      ],
+      [
+        "COSTCO_2021_10K",
+        53
+      ],
+      [
+        "NASDAQ_COST_2022",
+        60
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ]
+    ],
+    "answer": "Answer: The total lease liabilities increased from $3,916 in 2021 to $4,349 in 2022.\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4149,
+    "output_tokens": 52,
+    "seconds": 3.9,
+    "question": "How did the total lease liabilities change from 2021 to 2022?",
+    "correct_answer": "The total lease liabilities increased from $3,916 in 2021 to $4,349 in 2022.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 641,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        53
+      ],
+      [
+        "COSTCO_2021_10K",
+        52
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "NASDAQ_COST_2022",
+        56
+      ],
+      [
+        "NYSE_MCD_2020",
+        56
+      ]
+    ],
+    "answer": "Answer: The present value of lease liabilities for operating leases is $2,864 and for finance leases is $1,052.\nSource: Page 2, file: COSTCO_2021_10K",
+    "input_tokens": 4069,
+    "output_tokens": 50,
+    "seconds": 3.57,
+    "question": "What is the present value of lease liabilities for operating and finance leases?",
+    "correct_answer": "Operating leases: $2,721; Finance leases: $1,628.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 642,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        58
+      ],
+      [
+        "NYSE_MCD_2020",
+        63
+      ],
+      [
+        "COSTCO_2021_10K",
+        55
+      ],
+      [
+        "NYSE_MCD_2020",
+        53
+      ],
+      [
+        "NYSE_MCD_2020",
+        75
+      ]
+    ],
+    "answer": "Answer: $476.06\nSource: Page 1, NASDAQ_COST_2022",
+    "input_tokens": 4236,
+    "output_tokens": 25,
+    "seconds": 2.43,
+    "question": "What is the weighted-average grant date fair value of RSUs granted in 2022?",
+    "correct_answer": "$476.06",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 643,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        59
+      ],
+      [
+        "NASDAQ_COST_2022",
+        51
+      ],
+      [
+        "COSTCO_2021_10K",
+        55
+      ],
+      [
+        "NASDAQ_COST_2022",
+        31
+      ],
+      [
+        "COSTCO_2021_10K",
+        47
+      ]
+    ],
+    "answer": "Answer: The stock-based compensation expense decreased from $665 million in 2021 to $525 million in 2022.\nSource: Page 5, NASDAQ_COST_2022",
+    "input_tokens": 4360,
+    "output_tokens": 48,
+    "seconds": 3.54,
+    "question": "What is the trend in stock-based compensation expenses from 2020 to 2022?",
+    "correct_answer": "Stock-based compensation expenses increased from 2020 to 2022.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 644,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        65
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ],
+      [
+        "NYSE_MCD_2020",
+        17
+      ],
+      [
+        "COSTCO_2021_10K",
+        63
+      ],
+      [
+        "NASDAQ_COST_2022",
+        59
+      ]
+    ],
+    "answer": "Answer: The total revenue increased from $166,761 million in 2020 to $195,929 million in 2022, an increase of 14%.\nSource: Page 2, NASDAQ_COST_2022",
+    "input_tokens": 5748,
+    "output_tokens": 62,
+    "seconds": 5.08,
+    "question": "How did the total revenue change across the three regions from 2020 to 2022?",
+    "correct_answer": "Total revenue increased across all regions from 2020 to 2022.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 645,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        66
+      ],
+      [
+        "NASDAQ_COST_2022",
+        68
+      ],
+      [
+        "COSTCO_2021_10K",
+        67
+      ],
+      [
+        "NASDAQ_COST_2022",
+        69
+      ],
+      [
+        "COSTCO_2021_10K",
+        74
+      ]
+    ],
+    "answer": "Answer: 3/25/2002\nSource: Page 2 (file: NASDAQ_COST_2022)",
+    "input_tokens": 3475,
+    "output_tokens": 31,
+    "seconds": 2.38,
+    "question": "What is the filing date for the 'First Supplemental Indenture' exhibit of Costco Wholesale Corporation?",
+    "correct_answer": "March 25, 2002",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 933,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        17
+      ],
+      [
+        "NASDAQ_COST_2022",
+        65
+      ],
+      [
+        "NYSE_MCD_2020",
+        21
+      ],
+      [
+        "COSTCO_2021_10K",
+        63
+      ],
+      [
+        "COSTCO_2021_10K",
+        5
+      ]
+    ],
+    "answer": "Answer: The revenue distribution by segment changed significantly from 2019 to 2020. In 2019, the U.S. segment accounted for 41% of total revenue, while the International Operated Markets segment accounted for 54%. In 2020, the U.S. segment's share decreased to 45%, and the International Operated Markets segment's share increased to 50%. The International Developmental Licensed Markets & Corporate segment's share remained relatively stable at 11%.\nSource: Page 3, NYSE_MCD_2020",
+    "input_tokens": 5011,
+    "output_tokens": 128,
+    "seconds": 7.2,
+    "question": "How did the revenue distribution by segment change from 2019 to 2020?",
+    "correct_answer": "The U.S. segment decreased from 54% to 50%, while the International Operated Markets segment increased from 37% to 41%.",
+    "checks": {
+      "numbers": 0.75,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 934,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        20
+      ],
+      [
+        "NYSE_MCD_2020",
+        15
+      ],
+      [
+        "NYSE_MCD_2020",
+        42
+      ],
+      [
+        "COSTCO_2021_10K",
+        47
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ]
+    ],
+    "answer": "Answer: Selling, General & Administrative Expenses increased by 14% in 2020, while Other Operating (Income) Expenses decreased by $118 million. \nSource: Page 1 (file: NYSE_MCD_2020)",
+    "input_tokens": 4948,
+    "output_tokens": 56,
+    "seconds": 4.03,
+    "question": "What are the key changes in Selling, General & Administrative Expenses and Other Operating (Income) Expenses between 2019 and 2020?",
+    "correct_answer": "Selling, General & Administrative Expenses increased 14%, mainly due to marketing contributions, while Other Operating (Income) Expenses showed a net loss of $118 million, primarily due to impairment charges and gains on asset dispositions.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 935,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        24
+      ],
+      [
+        "NYSE_MCD_2020",
+        47
+      ],
+      [
+        "NYSE_MCD_2020",
+        7
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NYSE_MCD_2020",
+        15
+      ]
+    ],
+    "answer": "Answer: In the U.S., the number of franchised restaurants decreased from 35,085 in 2018 to 34,108 in 2020, while the number of company-operated restaurants increased from 2,770 in 2018 to 2,677 in 2020.\nSource: Page 3, NYSE_MCD_2020",
+    "input_tokens": 5253,
+    "output_tokens": 95,
+    "seconds": 6.15,
+    "question": "How has the number of franchised and company-operated restaurants changed in the U.S. from 2018 to 2020?",
+    "correct_answer": "Franchised restaurants slightly decreased from 2018 to 2020, while company-operated restaurants also decreased over the same period.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 936,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        28
+      ],
+      [
+        "NYSE_MCD_2020",
+        56
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "NYSE_MCD_2020",
+        23
+      ],
+      [
+        "COSTCO_2021_10K",
+        53
+      ]
+    ],
+    "answer": "Answer: The total contractual cash inflows from 2021 onwards are $37,561 million, while the total contractual cash outflows are $12,680 million.\nSource: Page 1, NYSE_MCD_2020",
+    "input_tokens": 4994,
+    "output_tokens": 58,
+    "seconds": 4.54,
+    "question": "What is the total amount of contractual cash inflows compared to cash outflows from 2021 onwards?",
+    "correct_answer": "Total contractual cash inflows are $34,422 million, while total cash outflows are $50,241 million.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 937,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        31
+      ],
+      [
+        "NYSE_MCD_2020",
+        7
+      ],
+      [
+        "NYSE_MCD_2020",
+        0
+      ],
+      [
+        "NYSE_MCD_2020",
+        47
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ]
+    ],
+    "answer": "Answer: McDonald's total revenues from 2016 to 2020 showed a general increase, with revenues in 2020 reaching $24,773 million, compared to $15,295 million in 2016.\nSource: Page 4, \"Consolidated Statement of Income Data\"",
+    "input_tokens": 4161,
+    "output_tokens": 74,
+    "seconds": 10.62,
+    "question": "What trend is observed in McDonald's total revenues from 2016 to 2020?",
+    "correct_answer": "McDonald's total revenues declined from $24,773 million in 2016 to $19,208 million in 2020.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 938,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        31
+      ],
+      [
+        "NASDAQ_COST_2022",
+        25
+      ],
+      [
+        "NYSE_MCD_2020",
+        38
+      ],
+      [
+        "COSTCO_2021_10K",
+        20
+      ],
+      [
+        "NYSE_MCD_2020",
+        26
+      ]
+    ],
+    "answer": "Answer: Over the five-year period ended December 31, 2020, McDonald's Corporation's cumulative total shareholder return was $207, while the S&P 500 Index returned $203 and the Dow Jones Industrials returned $198.\nSource: Page 1, file: NYSE_MCD_2020",
+    "input_tokens": 4584,
+    "output_tokens": 78,
+    "seconds": 5.49,
+    "question": "How did McDonald's Corporation's total return compare with the S&P 500 Index and Dow Jones Industrials over the five-year period?",
+    "correct_answer": "McDonald's outperformed both the S&P 500 Index and the Dow Jones Industrials over the five-year period.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 939,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        41
+      ],
+      [
+        "NYSE_MCD_2020",
+        65
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NYSE_MCD_2020",
+        67
+      ],
+      [
+        "NYSE_MCD_2020",
+        28
+      ]
+    ],
+    "answer": "Answer: The consolidated statement of cash flows for the three years ending December 31, 2020, can be found on page 41.\nSource: page 41",
+    "input_tokens": 4628,
+    "output_tokens": 40,
+    "seconds": 3.25,
+    "question": "Where can you find the consolidated statement of cash flows for the three years ending December 31, 2020?",
+    "correct_answer": "On page 41.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 940,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        42
+      ],
+      [
+        "NASDAQ_COST_2022",
+        39
+      ],
+      [
+        "NASDAQ_COST_2022",
+        62
+      ],
+      [
+        "NYSE_MCD_2020",
+        62
+      ],
+      [
+        "COSTCO_2021_10K",
+        35
+      ]
+    ],
+    "answer": "Answer: The 'Net Income' trend shows a decrease from $5,924.3 million in 2018 to $5,007 million in 2020, while the 'Earnings per Common Share—Basic' trend shows a decrease from $7.61 to $9.05.\nSource: Page 1 (file: NYSE_MCD_2020) and Page 4 (file: NYSE_MCD_2020)",
+    "input_tokens": 4465,
+    "output_tokens": 106,
+    "seconds": 6.17,
+    "question": "What are the trends in 'Net Income' and 'Earnings per Common Share—Basic' over the years 2018 to 2020?",
+    "correct_answer": "Net income decreased from 2018 to 2020, while earnings per common share—basic also declined over the same period.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 941,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        63
+      ],
+      [
+        "NYSE_MCD_2020",
+        55
+      ],
+      [
+        "NYSE_MCD_2020",
+        44
+      ],
+      [
+        "NYSE_MCD_2020",
+        26
+      ],
+      [
+        "NASDAQ_COST_2022",
+        65
+      ]
+    ],
+    "answer": "Answer: The total value of 'Net Property and Equipment' for 2020 was $24,958.2 million, while for 2019 it was $24,160.0 million. The increase is $808.2 million.\nSource: Page 2 (file: NYSE_MCD_2020)",
+    "input_tokens": 5875,
+    "output_tokens": 80,
+    "seconds": 5.68,
+    "question": "What is the total value of 'Net Property and Equipment' for 2020 and how does it compare to 2019?",
+    "correct_answer": "The total value of 'Net Property and Equipment' for 2020 is $24,958.2, which is $798.2 higher compared to $24,160.0 in 2019.",
+    "checks": {
+      "numbers": 0.6666666666666666,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 942,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        43
+      ],
+      [
+        "NASDAQ_COST_2022",
+        33
+      ],
+      [
+        "COSTCO_2021_10K",
+        39
+      ],
+      [
+        "COSTCO_2021_10K",
+        28
+      ],
+      [
+        "NYSE_MCD_2020",
+        45
+      ]
+    ],
+    "answer": "Answer: The net cash used in financing activities decreased from $6,488 million in 2021 to $4,283 million in 2022, and further decreased to $1,147 million in 2020. This trend may be attributed to the payment of dividends, repurchases of common stock, and the repayment of long-term debt.\nSource: Page 4 (file: COSTCO_2021_10K)",
+    "input_tokens": 5666,
+    "output_tokens": 103,
+    "seconds": 6.61,
+    "question": "What was the trend in the net cash flow from financing activities over the three years, and what might have caused these changes?",
+    "correct_answer": "Net cash flow from financing activities showed a decreasing trend, becoming less negative in 2020 compared to 2019 and 2018, likely due to reduced treasury stock purchases and long-term financing repayments.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 943,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NYSE_MCD_2020",
+        44
+      ],
+      [
+        "NYSE_MCD_2020",
+        46
+      ],
+      [
+        "NYSE_MCD_2020",
+        26
+      ],
+      [
+        "NYSE_MCD_2020",
+        2
+      ]
+    ],
+    "answer": "Answer: The total shareholders' equity (deficit) at the end of 2020 was $7,824.9 million, compared to $8,210.3 million at the end of 2019.\nSource: Page 3, line 11",
+    "input_tokens": 5373,
+    "output_tokens": 63,
+    "seconds": 4.72,
+    "question": "What was the total shareholders' equity (deficit) at the end of 2020, and how did it compare to the previous year?",
+    "correct_answer": "The total shareholders' equity (deficit) at the end of 2020 was $(7,824.9) million, a decrease from $(8,210.3) million in 2019.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 944,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        25
+      ],
+      [
+        "NYSE_MCD_2020",
+        24
+      ],
+      [
+        "NYSE_MCD_2020",
+        47
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NYSE_MCD_2020",
+        39
+      ]
+    ],
+    "answer": "Answer: The total number of McDonald's restaurants decreased from 37,855 in 2018 to 39,198 in 2020.\nSource: Page 2, NYSE_MCD_2020",
+    "input_tokens": 4557,
+    "output_tokens": 55,
+    "seconds": 4.51,
+    "question": "How did the total number of McDonald's restaurants change from 2018 to 2020?",
+    "correct_answer": "The total number of McDonald's restaurants increased from 37,855 in 2018 to 39,198 in 2020.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 945,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        51
+      ],
+      [
+        "NYSE_MCD_2020",
+        52
+      ],
+      [
+        "NYSE_MCD_2020",
+        60
+      ],
+      [
+        "NASDAQ_COST_2022",
+        54
+      ],
+      [
+        "NYSE_MCD_2020",
+        53
+      ]
+    ],
+    "answer": "Answer: The derivative assets measured at fair value increased from $185.6 million to $227.0 million, while the derivative liabilities remained at $97.5 million for both years.\nSource: Page 1, NYSE_MCD_2020",
+    "input_tokens": 4644,
+    "output_tokens": 59,
+    "seconds": 4.11,
+    "question": "How do the derivative assets and liabilities measured at fair value differ between December 31, 2020, and December 31, 2019?",
+    "correct_answer": "Derivative assets increased from $224.7 million in 2019 to $227.0 million in 2020, while derivative liabilities increased from $(11.3) million in 2019 to $(97.5) million in 2020.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 946,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        52
+      ],
+      [
+        "NYSE_MCD_2020",
+        51
+      ],
+      [
+        "NYSE_MCD_2020",
+        60
+      ],
+      [
+        "NYSE_MCD_2020",
+        53
+      ],
+      [
+        "COSTCO_2021_10K",
+        41
+      ]
+    ],
+    "answer": "Answer: The total value of derivative assets and liabilities for 2020, categorized into designated and non-designated hedging instruments, is $227.0 million for designated hedging instruments and $185.6 million for non-designated hedging instruments.\nSource: Page 1, NYSE_MCD_2020",
+    "input_tokens": 4642,
+    "output_tokens": 73,
+    "seconds": 4.93,
+    "question": "What is the total value of derivative assets and liabilities for 2020, as categorized into designated and non-designated hedging instruments?",
+    "correct_answer": "In 2020, derivative assets total $41.4 million for designated hedging instruments and $185.6 million for non-designated instruments, while liabilities are $(79.5) million and $(18.0) million respectively.",
+    "checks": {
+      "numbers": 0.25,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 947,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        54
+      ],
+      [
+        "NYSE_MCD_2020",
+        7
+      ],
+      [
+        "NYSE_MCD_2020",
+        0
+      ],
+      [
+        "NYSE_MCD_2020",
+        21
+      ],
+      [
+        "NYSE_MCD_2020",
+        16
+      ]
+    ],
+    "answer": "Answer: Total assets increased from $32,811.2 million in 2018 to $52,626.8 million in 2020, with the U.S. segment experiencing the most significant increase from $1,480.5 million to $890.4 million.\nSource: Page 5, 2020",
+    "input_tokens": 4242,
+    "output_tokens": 82,
+    "seconds": 13.19,
+    "question": "How did McDonald's total assets change from 2018 to 2020, and which segment experienced the most significant increase?",
+    "correct_answer": "McDonald's total assets increased from $32,811.2 million in 2018 to $52,626.8 million in 2020. The International Operated Markets segment experienced the most significant increase.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1225,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        13
+      ],
+      [
+        "W19-5302",
+        9
+      ],
+      [
+        "W19-5302",
+        15
+      ],
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        8
+      ]
+    ],
+    "answer": "Answer: The metric that shows the highest correlation for the en-fi language pair in newstest2019 is BLEU, with a correlation of 0.982.\nSource: Page 2, file: W19-5302",
+    "input_tokens": 6564,
+    "output_tokens": 55,
+    "seconds": 5.12,
+    "question": "Which metric shows the highest correlation for the en-fi language pair in newstest2019?",
+    "correct_answer": "ESIM shows the highest correlation for the en-fi language pair.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1282,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        19
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        17
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        18
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        4
+      ],
+      [
+        "PG_20.07.30_U.S.-Views-China_final",
+        5
+      ]
+    ],
+    "answer": "Answer: From 2014 to 2020, the share of Americans who say the U.S. is the world's leading economic power decreased from 58% to 40%, while the share who say China is the world's leading economic power increased from 30% to 32%. Confidence in President Xi Jinping to do the right thing regarding world affairs has also decreased, with 77% of Americans having little or no confidence in him in 2020, up from 58% in 2014.\nSource: Page 2, 3, and 4",
+    "input_tokens": 2249,
+    "output_tokens": 131,
+    "seconds": 6.3,
+    "question": "How have American perceptions of the U.S. as a leading global economy and confidence in Chinese President Xi Jinping changed from 2014 to 2020?",
+    "correct_answer": "American perceptions have declined in seeing the U.S. as a leading global economy and confidence in Xi Jinping, with a significant increase in 'no confidence' in Xi from 2014 to 2020.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1299,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        11
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        8
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        10
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        9
+      ],
+      [
+        "11-21-16-Updated-Post-Election-Release",
+        43
+      ]
+    ],
+    "answer": "Answer: The sample distribution by ecological region in Wave-III Survey is 6.7% for Mountain, 43% for Hill, 50.2% for Tarai, 0.2% for DK/CS, and 100% for Total. The regional distribution of districts in the Wave-III Survey map of Nepal is not provided in the given text.\nSource: Page 3, Table 9",
+    "input_tokens": 3470,
+    "output_tokens": 90,
+    "seconds": 10.71,
+    "question": "How does the sample distribution by ecological region compare to the regional distribution of districts in the Wave-III Survey map of Nepal?",
+    "correct_answer": "The sample distribution by ecological region shows Mountain, Hill, and Tarai distributions of 6.7%, 50.1%, and 43.2% respectively, which can be compared to the red, green, and yellow-coded districts on the map representing Mountain, Hill, and Tarai Districts.",
+    "checks": {
+      "numbers": 0.3333333333333333,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1300,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        15
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        17
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        20
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        16
+      ],
+      [
+        "finalmediafindingspdf-141228031149-conversion-gate02_95",
+        35
+      ]
+    ],
+    "answer": "Answer: In the past six months, 46.3% of rural and 46.7% of urban populations listen to the radio every day. \nSource: Page 1, lines 46.3% and 46.7%",
+    "input_tokens": 932,
+    "output_tokens": 55,
+    "seconds": 3.51,
+    "question": "How do radio listening habits vary between urban and rural populations, and what percentage of each population listens to the radio daily?",
+    "correct_answer": "27.4% of the rural population and 28.0% of the urban population listen to the radio daily.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1328,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        31
+      ],
+      [
+        "COSTCO_2021_10K",
+        26
+      ],
+      [
+        "NASDAQ_COST_2022",
+        27
+      ],
+      [
+        "NASDAQ_COST_2022",
+        51
+      ],
+      [
+        "NYSE_MCD_2020",
+        22
+      ]
+    ],
+    "answer": "Answer: The trends in SG&A expenses and interest income from 2020 to 2022 indicate a decrease in SG&A expenses as a percentage of net sales, from 10.04% in 2020 to 8.88% in 2022, and an increase in interest income from $41 million in 2020 to $61 million in 2022. These trends suggest a reduction in administrative costs and an increase in interest earnings, which could positively impact the company's financial performance. However, the increase in interest income is primarily due to higher global interest rates, which may not be sustainable in the long term. The decrease in SG&A expenses as a percentage of net sales could be attributed to various factors, including the impact of gasoline price inflation, increased sales leverage, and the cessation of incremental wages related to COVID-19. The implications of these trends include improved profitability and potentially higher interest income, but also the need for careful management of interest rates and the potential for increased volatility in SG&A expenses.\nSource: Page 1 (file: NASDAQ_COST_2022) and Page 2 (file: COSTCO_2021_",
+    "input_tokens": 3606,
+    "output_tokens": 256,
+    "seconds": 13.23,
+    "question": "How did the trends in SG&A expenses and interest income from 2020 to 2022 impact the company's financial performance, and what are the possible implications of these trends?",
+    "correct_answer": "SG&A expenses decreased as a percentage of net sales, while interest income increased significantly, both contributing positively to the company's financial performance.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1329,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        54
+      ],
+      [
+        "NASDAQ_COST_2022",
+        53
+      ],
+      [
+        "COSTCO_2021_10K",
+        49
+      ],
+      [
+        "COSTCO_2021_10K",
+        50
+      ],
+      [
+        "COSTCO_2021_10K",
+        41
+      ]
+    ],
+    "answer": "Answer: The company's investments in government and agency securities for the years 2021 and 2022 had a cost basis of $375 and $534, respectively, and a fair value of $381 and $529, respectively. The fair value of such investments measured at Level 2 in the same years was $508 and $408, respectively.\nSource: Page 2, NASDAQ_COST_2022",
+    "input_tokens": 3682,
+    "output_tokens": 102,
+    "seconds": 5.57,
+    "question": "Compare the company's investments in government and agency securities for the years 2021 and 2022 in terms of cost basis and fair value. How do these compare to the fair value of such investments measured at Level 2 in the same years?",
+    "correct_answer": "In 2022, the cost basis for government and agency securities was $534 and the fair value was $529, while the Level 2 value was $529. In 2021, the cost basis was $375, fair value was $381, and the Level 2 value was $393.",
+    "checks": {
+      "numbers": 0.8,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1330,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        32
+      ],
+      [
+        "NASDAQ_COST_2022",
+        56
+      ],
+      [
+        "NASDAQ_COST_2022",
+        54
+      ],
+      [
+        "COSTCO_2021_10K",
+        52
+      ],
+      [
+        "COSTCO_2021_10K",
+        50
+      ]
+    ],
+    "answer": "Answer: The differences in financial liabilities related to leases and long-term debt between 2022 and 2021 include: \n- Operating lease liabilities decreased from $239 in 2021 to $222 in 2022.\n- Finance lease liabilities decreased from $245 in 2021 to $72 in 2022.\n- Long-term operating lease liabilities increased from $2,482 in 2021 to $2,642 in 2022.\n- Finance lease liabilities increased from $1,383 in 2021 to $980 in 2022.\nSource: Page 2 (file: NASDAQ_COST_2022) and Page 4 (file: COSTCO_2021_10K)",
+    "input_tokens": 3950,
+    "output_tokens": 185,
+    "seconds": 9.54,
+    "question": "What are the differences in the financial liabilities related to leases and long-term debt between 2022 and 2021?",
+    "correct_answer": "In 2022, the long-term debt excluding current portion decreased to $6,484 from $6,692 in 2021, while total lease liabilities slightly increased from $3,916 in 2021 to $4,349 in 2022.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1331,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        56
+      ],
+      [
+        "COSTCO_2021_10K",
+        53
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "COSTCO_2021_10K",
+        52
+      ],
+      [
+        "NASDAQ_COST_2022",
+        56
+      ]
+    ],
+    "answer": "Answer: The long-term debt maturities from 2023 to 2027 total $2,332 million for operating leases and $1,191 million for finance leases, while the present value of lease liabilities for operating leases is $2,721 million and for finance leases is $1,628 million. \nSource: Page 3, NASDAQ_COST_2022, 2022",
+    "input_tokens": 4090,
+    "output_tokens": 97,
+    "seconds": 5.93,
+    "question": "How do the long-term debt maturities from 2023 to 2027 compare with the present value of lease liabilities for operating and finance leases?",
+    "correct_answer": "The long-term debt maturities total $6,590, while the present value of lease liabilities is $2,721 for operating leases and $1,628 for finance leases.",
+    "checks": {
+      "numbers": 0.6666666666666666,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1332,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "COSTCO_2021_10K",
+        53
+      ],
+      [
+        "NASDAQ_COST_2022",
+        56
+      ],
+      [
+        "NYSE_MCD_2020",
+        56
+      ],
+      [
+        "COSTCO_2021_10K",
+        52
+      ]
+    ],
+    "answer": "Answer: The company's cash flows for operating leases increased from $282 million in 2021 to $277 million in 2022, while financing cash flows for operating leases decreased from $37 million to $176 million. For finance leases, operating cash flows increased from $45 million to $45 million, and financing cash flows decreased from $67 million to $176 million. These changes are reflected in the lease liabilities, which decreased from $1,628 million to $2,721 million for operating leases and from $1,052 million to $2,864 million for finance leases.\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4095,
+    "output_tokens": 161,
+    "seconds": 8.81,
+    "question": "How did the company's use of cash flows for operating and finance leases change between 2021 and 2022, and how does this relate to the changes in lease liabilities?",
+    "correct_answer": "In 2022, operating cash flows for operating leases decreased slightly while finance leases increased. Similarly, the present value of lease liabilities increased for operating leases but decreased for finance leases.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1333,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "COSTCO_2021_10K",
+        55
+      ],
+      [
+        "NASDAQ_COST_2022",
+        58
+      ],
+      [
+        "NYSE_MCD_2020",
+        75
+      ],
+      [
+        "COSTCO_2021_10K",
+        54
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ]
+    ],
+    "answer": "Answer: The total cost of stock repurchases in 2022 was $442,000, while the total cost of RSU transactions was $728,000. The number of shares repurchased in 2022 was 863,000, whereas the number of RSUs granted in 2021 was 4,349,000.\nSource: Page 5 (file: NASDAQ_COST_2022) and Page 4 (file: COSTCO_2021_10K)",
+    "input_tokens": 4603,
+    "output_tokens": 127,
+    "seconds": 7.69,
+    "question": "How does the stock repurchase activity compare with the restricted stock unit (RSU) transactions in terms of total costs and unit numbers over the recent years?",
+    "correct_answer": "In 2022, the stock repurchase activity involved repurchasing 863,000 shares at an average price of $511.46, totaling $442 million. In contrast, the RSU transactions resulted in a net of 993,000 units outstanding at the end of 2022, with a weighted-average grant date fair value of $338.41.",
+    "checks": {
+      "numbers": 0.2,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1334,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        59
+      ],
+      [
+        "COSTCO_2021_10K",
+        55
+      ],
+      [
+        "NASDAQ_COST_2022",
+        32
+      ],
+      [
+        "NASDAQ_COST_2022",
+        31
+      ],
+      [
+        "NASDAQ_COST_2022",
+        60
+      ]
+    ],
+    "answer": "Answer: The stock-based compensation expense decreased from $665 million in 2021 to $570 million in 2022, while the related tax benefits decreased from $140 million to $154 million. The net stock-based compensation expense, after recognizing the tax benefits, decreased from $525 million in 2021 to $491 million in 2022.\nSource: Page 1 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4859,
+    "output_tokens": 109,
+    "seconds": 7.04,
+    "question": "How did the stock-based compensation expense and related tax benefits change from 2020 to 2022?",
+    "correct_answer": "From 2020 to 2022, the stock-based compensation expense increased from $619 to $724, and the recognized tax benefit increased from $128 to $154.",
+    "checks": {
+      "numbers": 0.25,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1335,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NASDAQ_COST_2022",
+        60
+      ],
+      [
+        "COSTCO_2021_10K",
+        57
+      ],
+      [
+        "NYSE_MCD_2020",
+        58
+      ],
+      [
+        "NYSE_MCD_2020",
+        50
+      ],
+      [
+        "NASDAQ_COST_2022",
+        52
+      ]
+    ],
+    "answer": "Answer: The company's deferred tax assets increased from $1,891 million in 2021 to $2,013 million in 2022, while deferred tax liabilities decreased from $1,987 million to $1,979 million. This resulted in a net deferred tax liability of $279 million in 2022, compared to a net deferred tax liability of $310 million in 2021. These changes reflect a reduction in the company's net deferred tax liability.\nSource: Page 2 (file: NASDAQ_COST_2022) and Page 2 (file: COSTCO_2021_10K)",
+    "input_tokens": 4618,
+    "output_tokens": 152,
+    "seconds": 9.02,
+    "question": "What are the changes in the company's deferred tax assets and liabilities from 2021 to 2022, and how do these changes reflect on the net deferred tax position?",
+    "correct_answer": "From 2021 to 2022, the deferred tax assets increased from $1,891 to $2,013, while the liabilities decreased from $(1,987) to $(1,979). This resulted in a slight improvement in the net deferred tax liabilities from $(310) in 2021 to $(279) in 2022.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1407,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        17
+      ],
+      [
+        "NYSE_MCD_2020",
+        54
+      ],
+      [
+        "NYSE_MCD_2020",
+        13
+      ],
+      [
+        "NYSE_MCD_2020",
+        16
+      ],
+      [
+        "NYSE_MCD_2020",
+        24
+      ]
+    ],
+    "answer": "Answer: The revenue from International Operated Markets decreased by 17% from $6,334 million in 2019 to $5,114 million in 2020. This decline had a significant impact on McDonald's overall revenue, which decreased by 14% from $21,365 million in 2019 to $19,208 million in 2020. Additionally, the decrease in International Operated Markets revenue contributed to a 20% decrease in diluted earnings per share from $7.88 in 2019 to $6.31 in 2020.\nSource: Page 1, NYSE_MCD_2020",
+    "input_tokens": 5266,
+    "output_tokens": 158,
+    "seconds": 9.2,
+    "question": "How did the revenue from International Operated Markets change from 2019 to 2020, and what impact did this have on McDonald's overall revenue and earnings per share?",
+    "correct_answer": "The revenue from International Operated Markets decreased by 17% in 2020, contributing to a 10% overall revenue decline and a 20% decrease in GAAP earnings per share.",
+    "checks": {
+      "numbers": 0.6666666666666666,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1408,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        20
+      ],
+      [
+        "NYSE_MCD_2020",
+        16
+      ],
+      [
+        "COSTCO_2021_10K",
+        22
+      ],
+      [
+        "NYSE_MCD_2020",
+        15
+      ],
+      [
+        "NYSE_MCD_2020",
+        50
+      ]
+    ],
+    "answer": "Answer: Selling, general, and administrative expenses increased by 14% in 2020 compared to 2019, while operating income decreased by 23% in 2020 compared to 2019. This indicates a negative correlation between these two metrics, suggesting that higher administrative expenses may have contributed to the decline in operating income.\nSource: Page 1, NYSE_MCD_2020",
+    "input_tokens": 5594,
+    "output_tokens": 93,
+    "seconds": 6.03,
+    "question": "How have McDonald's selling, general, and administrative expenses changed over time, and how do these changes correspond with the shifts in operating income across different segments?",
+    "correct_answer": "Selling, general, and administrative expenses increased, driven by marketing and strategic investments, while operating income decreased across most segments, with varying impacts by geography.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1409,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        31
+      ],
+      [
+        "NYSE_MCD_2020",
+        25
+      ],
+      [
+        "NYSE_MCD_2020",
+        24
+      ],
+      [
+        "NYSE_MCD_2020",
+        9
+      ],
+      [
+        "NYSE_MCD_2020",
+        26
+      ]
+    ],
+    "answer": "Answer: Capital expenditures decreased $753 million or 31% in 2020, primarily due to lower reinvestment in existing restaurants as a result of COVID-19. Shareholder returns were not directly compared, but the cumulative five-year total return for McDonald's was $207, while the S&P 500 Index was $203, and the DJIA companies were $198.\nSource: Page 3, NYSE_MCD_2020",
+    "input_tokens": 4355,
+    "output_tokens": 106,
+    "seconds": 6.06,
+    "question": "How did McDonald's capital expenditures and shareholder returns change from 2018 to 2020?",
+    "correct_answer": "Capital expenditures decreased from $2,742 million in 2018 to $1,641 million in 2020, while total shareholder returns decreased from $8,503 million in 2018 to $4,627 million in 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1410,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        31
+      ],
+      [
+        "NYSE_MCD_2020",
+        38
+      ],
+      [
+        "COSTCO_2021_10K",
+        20
+      ],
+      [
+        "NYSE_MCD_2020",
+        23
+      ],
+      [
+        "NYSE_MCD_2020",
+        32
+      ]
+    ],
+    "answer": "Answer: McDonald's stock repurchase activities in Q4 2020 were $2.2 billion, while the S&P 500 and Dow Jones Industrial Averages had returns of $14.13 billion and $14.13 billion respectively. This indicates that McDonald's stock repurchase activities were significantly lower than the returns of the S&P 500 and Dow Jones Industrial Averages during the same period.\nSource: Page 4, NYSE_MCD_2020, 2020 Annual Report",
+    "input_tokens": 4198,
+    "output_tokens": 115,
+    "seconds": 6.45,
+    "question": "How did McDonald's stock repurchase activities in Q4 2020 correlate with its stock performance compared to the S&P 500 and Dow Jones Industrial averages during the same period?",
+    "correct_answer": "In Q4 2020, McDonald's repurchased 9,802 shares at an average price of $221.61. During this period, McDonald's stock performance showed a positive cumulative return, surpassing both the S&P 500 and Dow Jones Industrial averages.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1411,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        55
+      ],
+      [
+        "NYSE_MCD_2020",
+        42
+      ],
+      [
+        "COSTCO_2021_10K",
+        43
+      ],
+      [
+        "NYSE_MCD_2020",
+        15
+      ],
+      [
+        "NASDAQ_COST_2022",
+        47
+      ]
+    ],
+    "answer": "Answer: The net property and equipment value increased from $24,160.0 million in 2019 to $24,958.2 million in 2020, an increase of $898.2 million. This increase in property and equipment likely contributed to the decline in franchised restaurant revenues from $11,655.7 million in 2019 to $10,726.1 million in 2020, a decrease of $929.6 million.\nSource: Page 1 (file: NYSE_MCD_2020)",
+    "input_tokens": 5038,
+    "output_tokens": 136,
+    "seconds": 7.88,
+    "question": "How did the net property and equipment value change from 2019 to 2020, and what were the implications for franchised restaurant revenues during the same period?",
+    "correct_answer": "Net property and equipment value increased from $24,160.0 million in 2019 to $24,958.2 million in 2020, while franchised restaurant revenues decreased from $11,655.7 million to $10,726.1 million.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1501,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        0
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        1
+      ]
+    ],
+    "answer": "Answer: The Dice Loss approach outperforms the best baseline results by a large margin, achieving an F1 score of +1.86 on CTB5, +1.80 on CTB6, and +2.19 on UD1.4 compared to other methods.\nSource: Page 2, Table 3",
+    "input_tokens": 6949,
+    "output_tokens": 70,
+    "seconds": 5.79,
+    "question": "How does the Dice Loss approach improve F1 scores across different datasets for POS tagging compared to other methods?",
+    "correct_answer": "The Dice Loss approach improves F1 scores by addressing the data imbalance issue, leading to higher F1 scores across various datasets as compared to other methods.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1502,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        0
+      ],
+      [
+        "2020.acl-main.45",
+        6
+      ]
+    ],
+    "answer": "Answer: The performance of BERT-MRC+DSC varies across different datasets and tasks, with the highest F1 score of 97.92 achieved on the UD1.4 dataset. This indicates that DSC is effective in addressing data imbalance issues in NLP tasks, particularly in tasks like part-of-speech tagging and named entity recognition, where the dataset is heavily imbalanced. The significant improvements over baseline models suggest that DSC can help mitigate the negative impact of easy-negative examples on training, leading to better performance in evaluation metrics.\nSource: Page 3, Table 3",
+    "input_tokens": 7213,
+    "output_tokens": 121,
+    "seconds": 8.37,
+    "question": "How does the performance of BERT-MRC+DSC compare across different datasets and tasks, and what are the implications for data imbalance in NLP tasks?",
+    "correct_answer": "BERT-MRC+DSC consistently shows superior performance across various datasets and tasks, suggesting its effectiveness in handling data imbalance in NLP tasks.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1503,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        3
+      ],
+      [
+        "2020.acl-main.45",
+        2
+      ],
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        1
+      ]
+    ],
+    "answer": "Answer: The Dice loss criterion outperforms the best baseline results by a large margin, achieving +1.86 in terms of F1 score on CTB5, +1.80 on CTB6, and +2.19 on UD1.4. It significantly outperforms FL and DL for +negative dataset, and consistently performs the best on all datasets. The Dice loss is a soft version of F1 score, which helps the model distinguish between hard-negative examples and positive ones, alleviating the dominating effect of easy-negative examples.\n\nSource: Page 3, File: 2020.acl-main.45",
+    "input_tokens": 6372,
+    "output_tokens": 134,
+    "seconds": 8.93,
+    "question": "How does the Dice loss criterion impact the performance of different NLP models across various datasets, and how does it compare to other techniques like FL and DL?",
+    "correct_answer": "The Dice loss criterion improves performance across various datasets for both BERT and XLNet models, often outperforming other techniques like FL and DL.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1504,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        11
+      ],
+      [
+        "2020.acl-main.45",
+        0
+      ]
+    ],
+    "answer": "Answer: The proposed dice-based loss function achieved the highest F1 scores across different datasets for both Chinese and English POS tagging and NER tasks. For POS tagging, the highest F1 score was 96.77 for BERT+DSC on the UD1.4 dataset. For NER, the highest F1 score was 96.77 for BERT+DSC on the OntoNotes4.0 dataset.\nSource: Page 2, file: 2020.acl-main.45",
+    "input_tokens": 6526,
+    "output_tokens": 111,
+    "seconds": 7.45,
+    "question": "Which models achieved the highest F1 scores across different datasets for both Chinese and English POS tagging and NER tasks?",
+    "correct_answer": "BERT+DSC and BERT-MRC+DSC models.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1505,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        6
+      ],
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        3
+      ]
+    ],
+    "answer": "Answer: BERT+DSC achieves the highest F1 score across all datasets, with improvements ranging from +0.05 to +4.00 F1 score points compared to other models. For example, on the Chinese OntoNotes4.0 dataset, BERT+DSC outperforms the best baseline by +1.24 F1 score points, and on the QuoRef dataset, it surpasses XLNet by +1.46 F1 score points.\nSource: Page 2, file: 2020.acl-main.45",
+    "input_tokens": 7230,
+    "output_tokens": 121,
+    "seconds": 8.38,
+    "question": "How does the performance of BERT+DSC compare to other models across different datasets, and what specific improvements does it show?",
+    "correct_answer": "BERT+DSC generally outperforms other models across various datasets, showing notable improvements in F1 score and accuracy.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1506,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        6
+      ]
+    ],
+    "answer": "Answer: The proposed DSC loss achieved the highest F1 score on the CTB5 dataset with a score of 96.77, and on the English WSJ dataset with a score of 99.21. On the CTB5 dataset, DSC outperformed BERT-tagger by +1.86 in terms of F1 score. On the English WSJ dataset, DSC outperformed BERT-tagger by +0.02 in terms of F1 score.\nSource: Page 2, file: 2020.acl-main.45",
+    "input_tokens": 7339,
+    "output_tokens": 126,
+    "seconds": 8.95,
+    "question": "Which model achieved the highest F1 score on the CTB5 and English WSJ datasets, and how does its performance compare to other models on these datasets?",
+    "correct_answer": "BERT+DSC achieved the highest F1 score on CTB5 and English WSJ datasets.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1507,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        6
+      ],
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        3
+      ]
+    ],
+    "answer": "Answer: The enhancements FL, DL, and DSC improve the performance of BERT and XLNet models across different datasets. For example, on the SQuAD v1.1 dataset, the proposed method outperforms XLNet by +1.25 in terms of F1 score and +0.84 in terms of EM. On the SQuAD v2.0 dataset, the proposed method achieves 87.65 on EM and 89.51 on F1. On QuoRef, the proposed method surpasses XLNet by +1.46 on EM and +1.41 on F1.\n\nSource: Page 2 (file: 2020.acl-main.45)",
+    "input_tokens": 7229,
+    "output_tokens": 155,
+    "seconds": 10.56,
+    "question": "How do the enhancements FL, DL, and DSC affect the performance of BERT and XLNet models across different datasets?",
+    "correct_answer": "Enhancements improve the performance of both BERT and XLNet, with DSC providing the most significant gains.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1508,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        6
+      ],
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "2020.acl-main.45",
+        11
+      ]
+    ],
+    "answer": "Answer: BERT-MRC+DSC outperforms BERT-MRC by +0.29, +0.96, +0.97, and +2.36 in terms of F1 score on CoNLL2003, OntoNotes5.0, MSRA, and OntoNotes4.0, respectively.\nSource: Page 5, Table 5",
+    "input_tokens": 6829,
+    "output_tokens": 86,
+    "seconds": 6.43,
+    "question": "What are the performance improvements of BERT-MRC+DSC over BERT-MRC on different datasets?",
+    "correct_answer": "The performance improvements of BERT-MRC+DSC over BERT-MRC are: +0.29 on English CoNLL 2003, +0.96 on English OntoNotes 5.0, +0.97 on Chinese MSRA, and +2.36 on Chinese OntoNotes 4.0.",
+    "checks": {
+      "numbers": 0.8333333333333334,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1509,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        6
+      ],
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "N19-1308",
+        6
+      ]
+    ],
+    "answer": "Answer: The BERT-MRC+DSC model outperforms the BERT-MRC model by +0.29, +0.96, +0.97, and +2.36 in terms of F1 score on CoNLL2003, OntoNotes5.0, MSRA, and OntoNotes4.0 datasets, respectively.\nSource: Page 2, file: 2020.acl-main.45",
+    "input_tokens": 7222,
+    "output_tokens": 101,
+    "seconds": 7.42,
+    "question": "Compare the performance improvements of the BERT-MRC+DSC model over the BERT-MRC model across different datasets mentioned in the provided figures.",
+    "correct_answer": "BERT-MRC+DSC shows improvements of +0.29 on English CoNLL 2003, +0.96 on English OntoNotes 5.0, +0.97 on Chinese MSRA, and +2.36 on Chinese OntoNotes 4.0 over BERT-MRC.",
+    "checks": {
+      "numbers": 0.6666666666666666,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1510,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "2020.acl-main.45",
+        7
+      ],
+      [
+        "2020.acl-main.45",
+        6
+      ],
+      [
+        "2020.acl-main.45",
+        5
+      ],
+      [
+        "2020.acl-main.45",
+        4
+      ],
+      [
+        "W19-5302",
+        7
+      ]
+    ],
+    "answer": "Answer: BERT+DSC achieves the highest F1 score across all datasets, with a score of 93.45 for QQP and 93.63 for SQuAD v2.0. XLNet+DSC outperforms XLNet by +1.46 on EM and +1.41 on F1 for QuoRef.\nSource: Page 2, file: 2020.acl-main.45",
+    "input_tokens": 6990,
+    "output_tokens": 98,
+    "seconds": 7.59,
+    "question": "How do different variants of BERT and XLNet perform on different datasets and tasks including question answering, paraphrase identification, and sentiment analysis?",
+    "correct_answer": "BERT and XLNet variants generally show performance improvements with DSC, achieving the highest F1 scores across multiple datasets and tasks.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1582,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        4
+      ],
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        1
+      ],
+      [
+        "N19-1308",
+        8
+      ]
+    ],
+    "answer": "Answer: DyGIE achieves substantial improvements on both entity recognition and relation extraction across four datasets and three domains, with relative improvements of 7.1% and 7.0% on ACE04 and ACE05, respectively, and 25.8% and 13.7% on ACE04 and ACE05, respectively. The datasets include ACE2004, ACE2005, SciERC, and the Wet Lab Protocol Corpus, with statistics such as the number of entity categories, relation categories, and the number of overlapping entities.\n\nSource: Page 1 (file: N19-1308)",
+    "input_tokens": 6070,
+    "output_tokens": 136,
+    "seconds": 8.92,
+    "question": "How does the DyGIE system perform in comparison to other systems on the entity and relation metrics across different datasets, and what are the characteristics of these datasets?",
+    "correct_answer": "DyGIE consistently outperforms other systems in both entity and relation metrics across all datasets (ACE04, ACE05, SciERC, WLPC). The datasets vary in domains, document counts, entity types, relation types, and inclusion of coreference resolution.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1583,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        4
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        8
+      ]
+    ],
+    "answer": "Answer: DyGIE achieves 84.7 F1 on ACE04-O, 82.9 F1 on ACE05-O, and 76.2 F1 on GENIA. Removing coreference propagation decreases entity F1 by 6.6%, while relation propagation improves both entity and relation F1 by 1.5% and 1.3%, respectively.\nSource: Page 4, Table 4",
+    "input_tokens": 6053,
+    "output_tokens": 92,
+    "seconds": 6.26,
+    "question": "How does the DyGIE system's performance in overlapping entity extraction vary across different datasets, and what are the implications of removing coreference and relation propagation layers?",
+    "correct_answer": "DyGIE performs best overall, but removing coreference propagation improves relation extraction F1 score.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1584,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        8
+      ],
+      [
+        "N19-1308",
+        4
+      ]
+    ],
+    "answer": "Answer: The iterations of CorefProp and RelProp significantly affect the F1 scores for entity and relation extraction across different datasets. For example, on the ACE05 dataset, CorefProp has a 6.6% improvement on pronoun performance, and RelProp achieves a 25.8% relative improvement on relation extraction for ACE04. On the SciERC dataset, DYGIE advances the state of the art by 5.9% and 1.9% for relation extraction and NER, respectively.\n\nSource: Page 2, file: N19-1308",
+    "input_tokens": 6046,
+    "output_tokens": 126,
+    "seconds": 7.84,
+    "question": "How do the iterations of CorefProp and RelProp affect the F1 scores for entity and relation extraction across different datasets?",
+    "correct_answer": "Iterations of CorefProp and RelProp improve F1 scores for both entity and relation extraction tasks, with the highest scores observed at two iterations.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1585,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        8
+      ],
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        4
+      ]
+    ],
+    "answer": "Answer: DyGIE improves 11.6% on the state of the art for ACE04-O and 11.3% for ACE05-O. DyGIE also advances the state of the art on GENIA, albeit by a more modest 1.5%. Together these results suggest that DyGIE can be utilized fruitfully for information extraction across different domains with overlapped entities, such as bio-medicine.\n\nSource: Page 4, Table 4",
+    "input_tokens": 6048,
+    "output_tokens": 100,
+    "seconds": 6.95,
+    "question": "How does the performance of DyGIE and DyGIE-RelProp systems compare across different datasets and number of entities in sentences?",
+    "correct_answer": "DyGIE generally outperforms DyGIE-RelProp in relation extraction across different datasets and varying numbers of entities in sentences.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1586,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        4
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        8
+      ]
+    ],
+    "answer": "Answer: DyGIE achieves substantial improvements on both entity recognition and relation extraction across the four data sets and three domains, with relative improvements of 7.1% and 7.0% for NER on ACE04 and ACE05, respectively, and 25.8% and 13.7% for relation extraction on ACE04 and ACE05, respectively. Different components of DyGIE, such as coreference propagation and relation propagation, significantly affect its performance, with coreference propagation mainly helping entities and relation propagation significantly benefiting both entity and relation extraction in both domains.\n\nSource: Page 2, 2018",
+    "input_tokens": 6054,
+    "output_tokens": 135,
+    "seconds": 8.92,
+    "question": "How does the DyGIE system perform in comparison to other systems across different datasets in terms of entity and relation extraction, and how do different components affect its performance?",
+    "correct_answer": "DyGIE outperforms other systems across various datasets in both entity and relation extraction. Removing coreference propagation improves relation extraction, while removing relation propagation slightly affects performance.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1587,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        4
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        8
+      ]
+    ],
+    "answer": "Answer: DyGIE achieves substantial improvements on both entity recognition and relation extraction across four datasets and three domains, with relative improvements of 7.1% and 7.0% for NER on ACE04 and ACE05, respectively, and 25.8% and 13.7% for relation extraction on ACE04 and ACE05, respectively. The number of iterations for coreference propagation has a significant impact on entity extraction, with the best performance obtained on the second iteration (N = 2). For relation extraction, the best performance is achieved on the second iteration (M = 2).\n\nSource: Page 4, Table 2",
+    "input_tokens": 6055,
+    "output_tokens": 139,
+    "seconds": 8.58,
+    "question": "How does the performance of DyGIE compare to other models on different datasets, and what impact does the number of iterations have on its performance for entity and relation extraction?",
+    "correct_answer": "DyGIE outperforms other models on various datasets. The highest F1 scores for entity and relation extraction occur at two iterations of CorefProp and RelProp, respectively.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1588,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        4
+      ],
+      [
+        "N19-1308",
+        8
+      ],
+      [
+        "N19-1308",
+        5
+      ]
+    ],
+    "answer": "Answer: DyGIE achieves substantial improvements across four datasets and three domains, with relative improvements of 7.1% and 7.0% for NER on ACE04 and ACE05, respectively, and 25.8% and 13.7% for relation extraction on ACE04 and ACE05, respectively. For SciERC, DyGIE advances the state of the art by 5.9% and 1.9% for relation extraction and NER, respectively. The performance of DyGIE is also sensitive to the number of entities in a sentence, with relation extraction performance degrading on sentences containing more entities, and adding relation propagation alleviating this problem.\n\nSource: Page 2, File: N19-1308",
+    "input_tokens": 6047,
+    "output_tokens": 162,
+    "seconds": 9.78,
+    "question": "How does the performance of the DyGIE system compare across different datasets and how does it handle sentences with varying numbers of entities?",
+    "correct_answer": "DyGIE outperforms other systems across various datasets for both entity and relation extraction, and its performance decreases as the number of entities in a sentence increases, but it generally performs better than DyGIE-RelProp.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1589,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        4
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        8
+      ]
+    ],
+    "answer": "Answer: DyGIE achieves substantial improvements on both entity recognition and relation extraction across four datasets and three domains, with relative improvements of 7.1% and 7.0% for NER on ACE04 and ACE05, respectively, and 25.8% and 13.7% for relation extraction on ACE04 and ACE05, respectively. The number of iterations for coreference propagation has a significant impact on entity extraction, with the best performance obtained on the second iteration (N = 2) for the entity F1 score. For relation extraction, the best performance is achieved on the second iteration (M = 2) for the relation F1 score.\n\nSource: Page 2, file: N19-1308",
+    "input_tokens": 6054,
+    "output_tokens": 160,
+    "seconds": 10.03,
+    "question": "How does the performance of DyGIE compare across different datasets and configurations for entity and relation extraction, and what impact does the number of iterations have on these tasks?",
+    "correct_answer": "DyGIE performs best on entity extraction across all datasets, while DyGIE without CorefProp performs best on relation extraction. Increasing iterations improves performance up to a point.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1590,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        4
+      ],
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        8
+      ]
+    ],
+    "answer": "Answer: DyGIE achieves substantial improvements on both entity recognition and relation extraction across the four data sets and three domains, with relative improvements of 7.1% and 7.0% for NER on ACE04 and ACE05, respectively, and 25.8% and 13.7% for relation extraction on ACE04 and ACE05, respectively. Relation propagation significantly benefits both entity and relation extraction in both domains, with the best entity extraction performance obtained by switching the order between CorefProp and RelProp on ACE05.\n\nSource: Page 5, Table 2",
+    "input_tokens": 6050,
+    "output_tokens": 127,
+    "seconds": 8.33,
+    "question": "How does the performance of the DyGIE system compare to other systems across different datasets, and what impact does relation propagation have on its performance?",
+    "correct_answer": "The DyGIE system generally outperforms other systems across different datasets. Relation propagation has a mixed impact on performance, improving relation extraction in some cases but not always outperforming the base model.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1591,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "N19-1308",
+        7
+      ],
+      [
+        "N19-1308",
+        5
+      ],
+      [
+        "N19-1308",
+        6
+      ],
+      [
+        "N19-1308",
+        8
+      ],
+      [
+        "N19-1308",
+        4
+      ]
+    ],
+    "answer": "Answer: The performance of entity extraction with CorefProp shows a 6.6% improvement on pronouns, while relation extraction significantly benefits both tasks, with a 25.8% relative improvement on ACE04 and 13.7% on ACE05. Relation propagation achieves significant improvement in sentences with more entities, where CorefProp improves entity extraction performance by 11.6% on ACE04-O and 11.3% on ACE05-O.\nSource: Page 2, Table 7",
+    "input_tokens": 6047,
+    "output_tokens": 111,
+    "seconds": 7.15,
+    "question": "How does the performance of entity and relation extraction vary with the number of iterations and the presence of CorefProp and RelProp?",
+    "correct_answer": "Entity extraction performance is highest at two iterations, while relation extraction also peaks at two iterations. CorefProp and RelProp both enhance the performance, with CorefProp having a more significant effect on entity extraction and RelProp on relation extraction.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1719,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        42
+      ],
+      [
+        "NYSE_MCD_2020",
+        15
+      ],
+      [
+        "NYSE_MCD_2020",
+        37
+      ],
+      [
+        "NYSE_MCD_2020",
+        19
+      ],
+      [
+        "NYSE_MCD_2020",
+        22
+      ]
+    ],
+    "answer": "Answer: The total operating costs and expenses decreased by $3 million in 2020 compared to 2019, and by $1 million in 2019 compared to 2018. Contributing factors to these changes could include the strengthening of the Euro and British Pound in 2020, which offset the weakening of the Brazilian Real, and the impact of the COVID-19 pandemic on the restaurant industry, which led to a decrease in sales and higher other operating expenses.\nSource: Page 2, NYSE_MCD_2020",
+    "input_tokens": 4732,
+    "output_tokens": 122,
+    "seconds": 6.98,
+    "question": "How did the total operating costs and expenses change over the years 2018, 2019, and 2020, and what could be the contributing factors to these changes?",
+    "correct_answer": "Total operating costs and expenses decreased from $12,435 million in 2018 to $12,295 million in 2019, and then to $11,884 million in 2020. Contributing factors include changes in company-operated restaurant expenses, franchised restaurant expenses, other restaurant expenses, and depreciation and amortization.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1720,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        16
+      ],
+      [
+        "NYSE_MCD_2020",
+        28
+      ],
+      [
+        "NYSE_MCD_2020",
+        21
+      ],
+      [
+        "NYSE_MCD_2020",
+        62
+      ],
+      [
+        "NYSE_MCD_2020",
+        52
+      ]
+    ],
+    "answer": "Answer: In 2020, McDonald's GAAP earnings per share decreased from $7.88 to $6.31, a decrease of 20%, while Non-GAAP earnings per share decreased from $7.84 to $6.05, a decrease of 23%. The future contractual cash obligations for the Company are $12,680 million in 2021, $37,561 million in 2022, $34,422 million in 2023, and $20,175 million thereafter.\nSource: Page 2, NYSE_MCD_2020",
+    "input_tokens": 5486,
+    "output_tokens": 146,
+    "seconds": 8.41,
+    "question": "How did McDonald's GAAP and Non-GAAP earnings per share change from 2019 to 2020, and what are the future contractual cash obligations and inflows?",
+    "correct_answer": "GAAP earnings per share decreased by 20%, and Non-GAAP earnings per share decreased by 23%. Future contractual cash obligations total $50,241 million, while inflows total $34,422 million.",
+    "checks": {
+      "numbers": 0.75,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1721,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        7
+      ],
+      [
+        "NYSE_MCD_2020",
+        54
+      ],
+      [
+        "NYSE_MCD_2020",
+        13
+      ],
+      [
+        "NYSE_MCD_2020",
+        21
+      ],
+      [
+        "NYSE_MCD_2020",
+        47
+      ]
+    ],
+    "answer": "Answer: The total revenues for McDonald's decreased from $21,257.9 million in 2018 to $19,207.8 million in 2020, a decrease of 10.8%. The operating income decreased from $8,822.6 million in 2018 to $7,324.0 million in 2020, a decrease of 19%. The main contributing factors to these changes were the decrease in sales performance, increased marketing support, and higher restaurant closing costs in the U.S. segment, as well as sales declines and increased marketing support in the International Operated Markets segment due to COVID-19.\nSource: Page 3, 2020 Annual Report",
+    "input_tokens": 5254,
+    "output_tokens": 164,
+    "seconds": 10.19,
+    "question": "How did the total revenues and operating income for McDonald's change from 2018 to 2020 across different segments, and what were the main contributing factors to these changes?",
+    "correct_answer": "Total revenues decreased from 2018 to 2020, primarily driven by declines in the International Operated Markets segment. Operating income also saw a decrease, influenced by higher depreciation costs and impacts of COVID-19.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1722,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        41
+      ],
+      [
+        "NYSE_MCD_2020",
+        25
+      ],
+      [
+        "NYSE_MCD_2020",
+        65
+      ],
+      [
+        "NYSE_MCD_2020",
+        2
+      ],
+      [
+        "NYSE_MCD_2020",
+        67
+      ]
+    ],
+    "answer": "Answer: In 2020, the number of shares repurchased was 4.3 million, with a total cost of $874.1 million. Shares outstanding at the end of the year were 745 million. In 2019, shares repurchased were 25.0 million, with a total cost of $4,980 million. Shares outstanding at the end of the year were 746 million. In 2018, shares repurchased were 32.2 million, with a total cost of $5,247 million. Shares outstanding at the end of the year were 767 million.\nSource: Page 2, NYSE_MCD_2020",
+    "input_tokens": 3670,
+    "output_tokens": 158,
+    "seconds": 9.08,
+    "question": "How did McDonald's contractual obligations and shareholders' equity change over the years 2020, 2019, and 2018?",
+    "correct_answer": "Contractual obligations increased significantly from 2018 to 2020, especially in debt obligations, while shareholders' equity saw fluctuations with a notable deficit in 2020.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1723,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        7
+      ],
+      [
+        "NYSE_MCD_2020",
+        25
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NYSE_MCD_2020",
+        24
+      ],
+      [
+        "NYSE_MCD_2020",
+        13
+      ]
+    ],
+    "answer": "Answer: The number of McDonald's restaurants at year-end 2020 was 39,198, compared to 37,855 in 2018. The operating margin decreased from 42.5% in 2019 to 38.1% in 2020. The operating income decreased from $9,070 million in 2019 to $7,324 million in 2020. The net income decreased from $6,025 million in 2019 to $4,731 million in 2020.\nSource: Page 3, NYSE_MCD_2020",
+    "input_tokens": 5002,
+    "output_tokens": 154,
+    "seconds": 8.52,
+    "question": "How did the number of McDonald's restaurants and their financial performance compare over the years 2018 to 2020?",
+    "correct_answer": "The number of McDonald's restaurants increased from 2018 to 2020, and their financial performance in terms of total return also improved in this period.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1724,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        32
+      ],
+      [
+        "COSTCO_2021_10K",
+        54
+      ],
+      [
+        "NYSE_MCD_2020",
+        23
+      ],
+      [
+        "NASDAQ_COST_2022",
+        57
+      ],
+      [
+        "NYSE_MCD_2020",
+        51
+      ]
+    ],
+    "answer": "Answer: In 2020, McDonald's Corporation repurchased 9,802 shares at an average price of $221.61 per share, totaling $2,199,999,999. The company also had derivative financial instruments, including interest rate swaps, foreign currency forwards, and cross-currency interest rate swaps, which were used to mitigate the impact of changes in interest rates and foreign currency fluctuations. The fair value of these derivatives was not disclosed in the provided information.\nSource: Page 1 (file: NYSE_MCD_2020) and Page 4 (file: NASDAQ_COST_2022)",
+    "input_tokens": 4648,
+    "output_tokens": 143,
+    "seconds": 8.71,
+    "question": "Compare the company's share repurchase activities and derivative financial instruments for the year 2020.",
+    "correct_answer": "The company's share repurchase activities in 2020 involved buying 9,802 shares with an average price of $221.61 per share. The derivative financial instruments included $227 million in assets and $(97.5) million in liabilities as of December 31, 2020, with changes from the previous year.",
+    "checks": {
+      "numbers": 0.4,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1725,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        49
+      ],
+      [
+        "COSTCO_2021_10K",
+        46
+      ],
+      [
+        "COSTCO_2021_10K",
+        27
+      ],
+      [
+        "NASDAQ_COST_2022",
+        50
+      ],
+      [
+        "NYSE_MCD_2020",
+        23
+      ]
+    ],
+    "answer": "Answer: The adjustments from business acquisitions, net restaurant purchases, and currency translation increased the consolidated financial balance by $14.3 million in 2020 compared to 2019.\nSource: Page 3, NYSE_MCD_2020",
+    "input_tokens": 4890,
+    "output_tokens": 57,
+    "seconds": 4.4,
+    "question": "How did the adjustments from business acquisitions, net restaurant purchases, and currency translation affect the consolidated financial balance in 2020 compared to 2019?",
+    "correct_answer": "The adjustments from business acquisitions, net restaurant purchases, and currency translation increased the consolidated financial balance from $2,677.4 million in 2019 to $2,773.1 million in 2020.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1726,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        25
+      ],
+      [
+        "NYSE_MCD_2020",
+        30
+      ],
+      [
+        "NYSE_MCD_2020",
+        24
+      ],
+      [
+        "NYSE_MCD_2020",
+        8
+      ],
+      [
+        "NYSE_MCD_2020",
+        13
+      ]
+    ],
+    "answer": "Answer: McDonald's shareholders' equity decreased from $6,258 million in 2018 to $7,825 million in 2020, while the number of restaurants increased from 37,855 in 2018 to 39,198 in 2020.\nSource: Page 3, NYSE_MCD_2020",
+    "input_tokens": 5129,
+    "output_tokens": 88,
+    "seconds": 5.71,
+    "question": "How did McDonald's shareholders' equity and the number of restaurants change from 2018 to 2020?",
+    "correct_answer": "Shareholders' equity decreased, while the number of restaurants increased.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1727,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        44
+      ],
+      [
+        "NYSE_MCD_2020",
+        26
+      ],
+      [
+        "NYSE_MCD_2020",
+        54
+      ],
+      [
+        "NYSE_MCD_2020",
+        38
+      ],
+      [
+        "NYSE_MCD_2020",
+        41
+      ]
+    ],
+    "answer": "Answer: Total assets increased by $5.1 billion or 11% in 2020, compared to 2019. Total liabilities and shareholders' equity increased by $5.1 billion or 11% in 2020, compared to 2019. The trading symbol of McDonald's Corporation is NYSE: MCD.\nSource: Page 1, NYSE_MCD_2020",
+    "input_tokens": 5161,
+    "output_tokens": 94,
+    "seconds": 6.16,
+    "question": "What are the differences in total assets and total liabilities & shareholders' equity for McDonald's Corporation between the years 2019 and 2020, and what is the trading symbol of McDonald's Corporation?",
+    "correct_answer": "Total assets increased by $5,116 million and total liabilities & shareholders' equity increased by $5,116 million from 2019 to 2020. The trading symbol is MCD.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1728,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "NYSE_MCD_2020",
+        51
+      ],
+      [
+        "NYSE_MCD_2020",
+        52
+      ],
+      [
+        "NYSE_MCD_2020",
+        53
+      ],
+      [
+        "NYSE_MCD_2020",
+        60
+      ],
+      [
+        "NYSE_MCD_2020",
+        26
+      ]
+    ],
+    "answer": "Answer: In 2020, McDonald's derivative assets increased from $179.1 million to $185.6 million, while derivative liabilities decreased from $11.3 million to $97.5 million. The gains or losses due to these derivatives were as follows: foreign currency nonoperating income/expense decreased from $22.5 million to $-76.6 million, interest rate interest expense decreased from $5.4 million to $-90.8 million, and equity selling, general & administrative expenses increased from $71.8 million to $44.4 million.\nSource: Page 2, NYSE_MCD_2020",
+    "input_tokens": 5222,
+    "output_tokens": 147,
+    "seconds": 8.54,
+    "question": "How did McDonald's derivative assets and liabilities change from 2019 to 2020, and what were the impacts on gains or losses due to these derivatives?",
+    "correct_answer": "McDonald's derivative assets slightly increased from $224.7 million in 2019 to $227.0 million in 2020, while liabilities increased significantly from $(11.3) million to $(97.5) million. The gains/losses from derivatives showed substantial losses in 2020 compared to 2019.",
+    "checks": {
+      "numbers": 0.5,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1863,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        10
+      ],
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        16
+      ],
+      [
+        "W19-5302",
+        18
+      ]
+    ],
+    "answer": "Answer: The metrics that show the highest correlation with human assessment for translations involving English and non-English language pairs are YiSi.1 and ESIM, with correlations of 0.973 and 0.980, respectively. These metrics perform better than those for translations not involving English, which have correlations ranging from 0.869 to 0.982. The metrics that significantly outperform others for translations not involving English are ESIM and YiSi.1, with correlations of 0.980 and 0.973, respectively.\nSource: Page 2, file: W19-5302",
+    "input_tokens": 6447,
+    "output_tokens": 138,
+    "seconds": 8.63,
+    "question": "Which metrics show the highest correlation with human assessment for translations involving English and non-English language pairs, and how do these metrics compare with those for translations not involving English?",
+    "correct_answer": "For translations involving English, the highest correlation metrics include BEER, chrF, EED, and sacreBLEU.BLEU. For translations not involving English, BEER, chrF, EED, and ESIM show high correlations.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1864,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        16
+      ],
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        14
+      ],
+      [
+        "W19-5302",
+        1
+      ],
+      [
+        "W19-5302",
+        18
+      ]
+    ],
+    "answer": "Answer: The correlation values of different evaluation metrics with human judgments vary across different language pairs in the newstest2019 dataset. For example, in the German to Czech language pair, the correlation values range from 0.978 to 0.916, with some metrics showing significant correlations. In the German to French language pair, the correlation values range from 0.940 to 0.851, with some metrics showing significant correlations. The exact correlation values and their significance can be found in Tables 6, 7, and 8 of the document.\n\nSource: Page 2 (file: W19-5302)",
+    "input_tokens": 5533,
+    "output_tokens": 142,
+    "seconds": 8.5,
+    "question": "How do the correlation values of different evaluation metrics with human judgments compare across different language pairs in the newstest2019 dataset?",
+    "correct_answer": "Correlation values of evaluation metrics with human judgments vary significantly across different language pairs, with some metrics showing higher correlation values for specific pairs.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1865,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        13
+      ],
+      [
+        "W19-5302",
+        14
+      ],
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        10
+      ]
+    ],
+    "answer": "Answer: The metric ESIM consistently performs the best across different language pairs in newstest2019, achieving 11 \"wins\" out of 16 language pairs in which it participated.\nSource: Page 76, Table 7",
+    "input_tokens": 7162,
+    "output_tokens": 53,
+    "seconds": 5.2,
+    "question": "Which evaluation metric consistently performs the best across different language pairs in newstest2019?",
+    "correct_answer": "YiSi-1",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1866,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        13
+      ],
+      [
+        "W19-5302",
+        14
+      ],
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        2
+      ],
+      [
+        "W19-5302",
+        3
+      ]
+    ],
+    "answer": "Answer: The language pair with the highest average DA score is en-cs, with an average of 27,178, while the language pair with the lowest average DA score is en-fi, with an average of 59,129. The correlations with various metrics show that en-cs has the highest correlations with most metrics, while en-fi has the lowest correlations with most metrics.\nSource: Page 2, file: W19-5302",
+    "input_tokens": 6078,
+    "output_tokens": 100,
+    "seconds": 6.73,
+    "question": "Which language pairs have the highest and lowest average DA scores, and how do their correlations with various metrics compare?",
+    "correct_answer": "The language pair en-de has the highest average DA score, while fr-de has the lowest. en-de shows strong correlations with several metrics, while fr-de is not included in the correlation table.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1867,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        16
+      ],
+      [
+        "W19-5302",
+        14
+      ],
+      [
+        "W19-5302",
+        10
+      ]
+    ],
+    "answer": "Answer: The correlation values of the BLEU metric with human assessments are 0.978 for de-cs, 0.941 for de-fr, and 0.891 for fr-de. These values indicate that BLEU has a strong positive correlation with human assessments in all three language pairs, with de-cs having the highest correlation.\nSource: Page 1, file: W19-5302",
+    "input_tokens": 7083,
+    "output_tokens": 92,
+    "seconds": 7.37,
+    "question": "How do the correlation values of the BLEU metric with human assessments compare among the language pairs de-cs, de-fr, and fr-de, and what can you infer from these comparisons?",
+    "correct_answer": "The BLEU metric shows high correlation values with human assessments across all three language pairs, with the highest correlation in de-cs (0.941) and the lowest in de-fr (0.891). This suggests that BLEU is a reliable metric for evaluating translation quality but varies slightly in effectiveness across different language pairs.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1868,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        3
+      ],
+      [
+        "W19-5302",
+        2
+      ],
+      [
+        "W19-5302",
+        13
+      ],
+      [
+        "W19-5302",
+        14
+      ],
+      [
+        "W19-5302",
+        15
+      ]
+    ],
+    "answer": "Answer: The dARR values for 'de-en' and 'fi-en' are 0.337 and 0.293, respectively. The evaluation metrics for 'de-en' include CharacTER (0.232), chrF (0.326), chrF+ (0.326), EED (0.345), ESIM (0.331), and hLEPORa_baseline (0.207). For 'fi-en', the metrics are CharacTER (0.251), chrF (0.284), chrF+ (0.284), EED (0.301), ESIM (0.290), and hLEPORa_baseline (0.239). The dARR values and metrics suggest that 'de-en' has a higher dARR value and a more varied set of metrics compared to 'fi-en', indicating potentially better translation quality or different evaluation criteria.\nSource: Page 4, W19-5302",
+    "input_tokens": 6877,
+    "output_tokens": 226,
+    "seconds": 13.72,
+    "question": "Compare the dARR values and evaluation metrics for the language pairs 'de-en' and 'fi-en'. What insights can you draw from these comparisons?",
+    "correct_answer": "The language pair 'de-en' has a higher dARR value and generally higher metric scores compared to 'fi-en'.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1869,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        1
+      ],
+      [
+        "W19-5302",
+        2
+      ],
+      [
+        "W19-5302",
+        16
+      ],
+      [
+        "W19-5302",
+        14
+      ],
+      [
+        "W19-5302",
+        18
+      ]
+    ],
+    "answer": "Answer: The metrics for evaluating translation quality across multiple language pairs translating into English show a wide range of correlations, with some metrics achieving correlations over 0.95, while others fall below 0.5. For example, sacreBLEU-BLEU for English-German system-level evaluation reaches a correlation of 0.969 when considering all systems, but drops to below 0.5 when only the top 10 systems are considered. This indicates that the performance of metrics can vary significantly depending on the underlying set of MT systems.\nSource: Page 5, W19-5302",
+    "input_tokens": 5578,
+    "output_tokens": 128,
+    "seconds": 8.32,
+    "question": "How do the different metrics for evaluating translation quality compare across multiple language pairs translating into English?",
+    "correct_answer": "Metrics such as BERTr, CHRF, and ESIM show high correlation values across multiple language pairs, while others like PREP and some QE metrics show lower correlations.",
+    "checks": {
+      "numbers": null,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1870,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        9
+      ],
+      [
+        "W19-5302",
+        16
+      ],
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        1
+      ]
+    ],
+    "answer": "Answer: The metrics that show the highest correlation for the language pairs en-de and en-ru across both tables are EED and ESIM, with correlations of 0.985 and 0.989, respectively.\nSource: Page 2, Table 4",
+    "input_tokens": 5304,
+    "output_tokens": 58,
+    "seconds": 4.78,
+    "question": "Which metrics show the highest correlation for the language pairs en-de and en-ru across both tables?",
+    "correct_answer": "ESIM for en-de and YISI-0 for en-ru.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": true
+    }
+  },
+  {
+    "q_id": 1871,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        10
+      ],
+      [
+        "W19-5302",
+        16
+      ],
+      [
+        "W19-5302",
+        11
+      ],
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        9
+      ]
+    ],
+    "answer": "Answer: The metric that showed the highest correlation with human judgments across all language pairs in the newstest2019 dataset was sacreBLEU-BLEU, with a correlation of 0.969. This metric was statistically significant compared to other metrics, as it had a non-overlapping 95% confidence interval with other metrics.\nSource: Page 5, file: W19-5302",
+    "input_tokens": 6837,
+    "output_tokens": 90,
+    "seconds": 6.67,
+    "question": "Which metric showed the highest correlation with human judgments across all language pairs in the newstest2019 dataset, and how did it compare to other metrics in terms of statistical significance?",
+    "correct_answer": "YiSi-1 showed the highest correlation across multiple language pairs, and it significantly outperformed many other metrics.",
+    "checks": {
+      "numbers": 0.0,
+      "not_found": false,
+      "good_source": false
+    }
+  },
+  {
+    "q_id": 1872,
+    "setup": "page_text_ocr",
+    "pages": [
+      [
+        "W19-5302",
+        12
+      ],
+      [
+        "W19-5302",
+        17
+      ],
+      [
+        "W19-5302",
+        1
+      ],
+      [
+        "W19-5302",
+        13
+      ],
+      [
+        "W19-5302",
+        10
+      ]
+    ],
+    "answer": "Answer: The metrics that show the highest correlation with human judgment for the de-en and ru-en language pairs in newstest2019 are YiSi-1 and YiSi-1_srl, with correlations of 0.969 and 0.912, respectively. Across the other language pairs, the metrics with the highest correlations are ESIM and YiSi-1, with correlations of 0.980 and 0.969, respectively. These metrics generally show strong correlations across most language pairs, with some exceptions where other metrics like sacreBLEU.chrF and chrF exhibit lower correlations.\nSource: Page 2, File: W19-5302",
+    "input_tokens": 6559,
+    "output_tokens": 150,
+    "seconds": 9.84,
+    "question": "Which metrics show the highest correlation with human judgment for the de-en and ru-en language pairs in newstest2019, and how do these metrics compare across the other language pairs?",
+    "correct_answer": "For de-en, YiSi-1_SRL and chrF show the highest correlation. For ru-en, YiSi-1_SRL and chrF show the highest correlation. These metrics also perform well across other language pairs.",
+    "checks": {
+      "numbers": 1.0,
+      "not_found": false,
+      "good_source": false
+    }
+  }
+]
