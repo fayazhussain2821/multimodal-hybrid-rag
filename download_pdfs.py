@@ -5,28 +5,24 @@ we can open it remotely and fetch only the 10 files we want.
 """
 
 import json
-import zipfile
 from pathlib import Path
 
-from huggingface_hub import HfFileSystem
-
+from utils.pdf_download import open_archive, save_pdf
 from utils.pdf_sets import DOCUMENTS, PDF_DIR, PDF_SET, QUESTIONS
 
-ZIP_FILE = "datasets/MMDocIR/MMDocRAG/doc_pdfs.zip"
 ALL_QUESTIONS = Path("data/mmdocrag/dev_15.jsonl")
 
 
 def download_pdfs():
     PDF_DIR.mkdir(parents=True, exist_ok=True)
-    with HfFileSystem().open(ZIP_FILE) as remote_file, zipfile.ZipFile(remote_file) as archive:
+    with open_archive() as archive:
         for name in DOCUMENTS[PDF_SET]:
             target = PDF_DIR / f"{name}.pdf"
             if target.exists():
                 print(f"  already here  {target.name}")
                 continue
-            content = archive.read(f"doc_pdfs/{name}.pdf")
-            target.write_bytes(content)
-            print(f"  {len(content) / 1e6:>5.1f} MB  {target.name}")
+            save_pdf(archive, name, target)
+            print(f"  {target.stat().st_size / 1e6:>5.1f} MB  {target.name}")
 
 
 def save_our_questions():

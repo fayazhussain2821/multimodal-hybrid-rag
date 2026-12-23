@@ -1,0 +1,882 @@
+[
+  {
+    "after": 116,
+    "q_id": 201,
+    "follow_up": "And how much did its net assets increase from fiscal 2018?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.41,
+      "rewritten": 0.9
+    },
+    "short": "And how much did its net assets increase from fiscal 2018?",
+    "rewritten": "What was the increase in net assets for the company from fiscal 2018 to 2020?"
+  },
+  {
+    "after": 116,
+    "q_id": 711,
+    "follow_up": "How did that change compared to 2019, and what about the margin?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.03,
+      "rewritten": 0.57
+    },
+    "short": "How did that change compared to 2019, and what about the margin?",
+    "rewritten": "How did the company's operating income for Europe change compared to 2019, and what was the margin for that year?"
+  },
+  {
+    "after": 709,
+    "q_id": 716,
+    "follow_up": "And the comprehensive income, from 2018 to 2020?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.5
+    },
+    "short": "And the comprehensive income, from 2018 to 2020?",
+    "rewritten": "What was the comprehensive income of Accenture plc from 2018 to 2020?"
+  },
+  {
+    "after": 218,
+    "q_id": 710,
+    "follow_up": "And how did Growth Markets do compared to 2019?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.44
+    },
+    "short": "And how did Growth Markets do compared to 2019?",
+    "rewritten": "How did the revenue from Growth Markets compare to the revenue from Growth Markets in 2019?"
+  },
+  {
+    "after": 712,
+    "q_id": 720,
+    "follow_up": "What was the trend since 2018?",
+    "found": {
+      "complete": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.48
+    },
+    "short": "What was the trend since 2018?",
+    "rewritten": "What was the trend in net cash from operating activities from 2018 to 2020?"
+  },
+  {
+    "after": 1129,
+    "q_id": 1130,
+    "follow_up": "And the comprehensive income for the same shareholders?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.54
+    },
+    "short": "And the comprehensive income for the same shareholders?",
+    "rewritten": "How did UnitedHealth Group's comprehensive income for the same shareholders change from 2018 to 2020?"
+  },
+  {
+    "after": 1130,
+    "q_id": 1131,
+    "follow_up": "What about the retained earnings in the same years?",
+    "found": {
+      "complete": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "rewritten": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.5
+    },
+    "short": "What about the retained earnings in the same years?",
+    "rewritten": "What was the change in retained earnings for UnitedHealth Group from 2018 to 2020?"
+  },
+  {
+    "after": 1139,
+    "q_id": 1140,
+    "follow_up": "And the gross unrecognized tax benefits?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.48
+    },
+    "short": "And the gross unrecognized tax benefits?",
+    "rewritten": "What was the trend in the gross unrecognized tax benefits from 2018 to 2020?"
+  },
+  {
+    "after": 1134,
+    "q_id": 1135,
+    "follow_up": "How much of it is due after ten years?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.36
+    },
+    "short": "How much of it is due after ten years?",
+    "rewritten": "What is the amount of available-for-sale debt securities due after ten years?"
+  },
+  {
+    "after": 1125,
+    "q_id": 1126,
+    "follow_up": "And what about the PMPM quarterly trend?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.42
+    },
+    "short": "And what about the PMPM quarterly trend?",
+    "rewritten": "What is the quarterly trend in PMPM (Per Million Population) for medical costs payable?"
+  },
+  {
+    "after": 648,
+    "q_id": 649,
+    "follow_up": "And the effective tax rate?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.36
+    },
+    "short": "And the effective tax rate?",
+    "rewritten": "What was the effective tax rate for the company in 2021?"
+  },
+  {
+    "after": 662,
+    "q_id": 666,
+    "follow_up": "And from China?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "rewritten": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.03,
+      "rewritten": 0.67
+    },
+    "short": "And from China?",
+    "rewritten": "How did the revenue from handsets compare across the years 2019, 2020, and 2021 in China?"
+  },
+  {
+    "after": 660,
+    "q_id": 661,
+    "follow_up": "What about goodwill in the two segments?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.85
+    },
+    "short": "What about goodwill in the two segments?",
+    "rewritten": "What is the change in goodwill for the two segments between September 27, 2020, and September 26, 2021, and what are the contributing factors?"
+  },
+  {
+    "after": 650,
+    "q_id": 1629,
+    "follow_up": "How did it change for QCT and QSI?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.7
+    },
+    "short": "How did it change for QCT and QSI?",
+    "rewritten": "How did the EBT as a percentage of revenues change for QCT and QSI from 2020 to 2021?"
+  },
+  {
+    "after": 656,
+    "q_id": 667,
+    "follow_up": "And the unallocated R&D expenses?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.49
+    },
+    "short": "And the unallocated R&D expenses?",
+    "rewritten": "What were the unallocated R&D expenses for the company in 2019 and 2021?"
+  },
+  {
+    "after": 646,
+    "q_id": 652,
+    "follow_up": "And for the whole year, compared to 2020?",
+    "found": {
+      "complete": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "rewritten": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.93
+    },
+    "short": "And for the whole year, compared to 2020?",
+    "rewritten": "What was the average price paid per share during the share repurchase from August 23 to September 26, 2021, compared to the same period in 2020?"
+  },
+  {
+    "after": 521,
+    "q_id": 25,
+    "follow_up": "And for Country, what are album and song sales together?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.28
+    },
+    "short": "And for Country, what are album and song sales together?",
+    "rewritten": "What is the total album and song sales for Country music?"
+  },
+  {
+    "after": 89,
+    "q_id": 527,
+    "follow_up": "And the version before it in Vietnam, from Q2 to Q3?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.27
+    },
+    "short": "And the version before it in Vietnam, from Q2 to Q3?",
+    "rewritten": "What percentage of the global iOS breakdown was iOS 8?"
+  },
+  {
+    "after": 458,
+    "q_id": 62,
+    "follow_up": "How was that for Clinton in 1995?",
+    "found": {
+      "complete": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "rewritten": [
+        false,
+        true,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.44
+    },
+    "short": "How was that for Clinton in 1995?",
+    "rewritten": "How did the perception of Clinton's potential success differ between Republicans and Democrats in 1995?"
+  },
+  {
+    "after": 8,
+    "q_id": 456,
+    "follow_up": "And what is the margin of error for this age group?",
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "short": [
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "rewritten": [
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "short": 0.02,
+      "rewritten": 0.58
+    },
+    "short": "And what is the margin of error for this age group?",
+    "rewritten": "What is the margin of error for the percentage of 18-29 year olds who believe computers can make decisions without human bias?"
+  },
+  {
+    "after": 116,
+    "q_id": 714,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.54
+    },
+    "rewritten": "What is the total number of shares remaining available for future issuance under equity compensation plans for the company in 2020?"
+  },
+  {
+    "after": 709,
+    "q_id": 723,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.57
+    },
+    "rewritten": "How did the total amount spent on buying other companies change from 2018 to 2020?"
+  },
+  {
+    "after": 1129,
+    "q_id": 1142,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.46
+    },
+    "rewritten": "How did the expected volatility for stock options change from 2018 to 2020?"
+  },
+  {
+    "after": 1134,
+    "q_id": 1127,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.62
+    },
+    "rewritten": "How does a 2% increase in market interest rates affect the fair value of financial liabilities in 2020 and 2019?"
+  },
+  {
+    "after": 662,
+    "q_id": 653,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.62
+    },
+    "rewritten": "What is the filing form type for the Officers' Certificate dated May 26, 2017?"
+  },
+  {
+    "after": 648,
+    "q_id": 654,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.42
+    },
+    "rewritten": "Who is listed as the Chair of the Board, and what is their signature date?"
+  },
+  {
+    "after": 29,
+    "q_id": 528,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.34
+    },
+    "rewritten": "What is the peak time for smartphone downloads according to the user behavior data?"
+  },
+  {
+    "after": 497,
+    "q_id": 498,
+    "follow_up": null,
+    "found": {
+      "complete": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "rewritten": [
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "gpu_seconds": {
+      "rewritten": 0.55
+    },
+    "rewritten": "Which company had the highest venture-backed exit value in Germany as of March 2011, and who was the acquirer?"
+  }
+]

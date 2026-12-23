@@ -724,6 +724,7 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "gradio-client" },
+    { name = "httpx" },
     { name = "huggingface-hub" },
     { name = "pymupdf" },
     { name = "python-dotenv" },
@@ -735,6 +736,8 @@ dependencies = [
 backend = [
     { name = "fastapi" },
     { name = "gradio-client" },
+    { name = "httpx" },
+    { name = "huggingface-hub" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "pillow" },
@@ -750,6 +753,7 @@ dev = [
     { name = "fastapi" },
     { name = "gradio-client" },
     { name = "httpx" },
+    { name = "huggingface-hub" },
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "pillow" },
@@ -766,6 +770,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "gradio-client", specifier = ">=2.7" },
+    { name = "httpx", specifier = ">=0.28" },
     { name = "huggingface-hub", specifier = ">=2.8.0" },
     { name = "pymupdf", specifier = ">=2.3" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
@@ -777,6 +782,8 @@ requires-dist = [
 backend = [
     { name = "fastapi", specifier = ">=0.168" },
     { name = "gradio-client", specifier = ">=2.7" },
+    { name = "httpx", specifier = ">=0.28" },
+    { name = "huggingface-hub", specifier = ">=2.8.0" },
     { name = "numpy", specifier = ">=2" },
     { name = "pillow", specifier = ">=12" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3" },
@@ -791,6 +798,7 @@ dev = [
     { name = "fastapi", specifier = ">=0.168" },
     { name = "gradio-client", specifier = ">=2.7" },
     { name = "httpx", specifier = ">=0.28" },
+    { name = "huggingface-hub", specifier = ">=2.8.0" },
     { name = "numpy", specifier = ">=2" },
     { name = "pillow", specifier = ">=12" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3" },

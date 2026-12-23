@@ -14,5 +14,5 @@ preload_from_hub:
 ---
 
 The GPU part of [multimodal-hybrid-rag](https://github.com/fayazhussain2821/multimodal-hybrid-rag).
-It runs two models: ColQwen2 turns pages and questions into vectors, and Qwen2.5-VL answers
-questions from page pictures. The backend calls it, it has no page for visitors.
+It runs two models: ColQwen2 turns pages and questions into vectors. Qwen2.5-VL answers
+questions from page pictures and rewrites follow-up questions. Only the backend calls it.

@@ -4,6 +4,7 @@ version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
     "gradio-client>=2.7",
+    "httpx>=0.28",
     "huggingface-hub>=2.8.0",
     "pymupdf>=2.3",
     "python-dotenv>=1.2.4",
@@ -16,6 +17,8 @@ dependencies = [
 backend = [
     "fastapi>=0.168",
     "gradio-client>=2.7",
+    "httpx>=0.28",
+    "huggingface-hub>=2.8.0",
     "numpy>=2",
     "pillow>=12",
     "psycopg[binary]>=3.3",
@@ -28,7 +31,6 @@ backend = [
 ]
 dev = [
     { include-group = "backend" },
-    "httpx>=0.28",
     "pytest>=9",
 ]
 

@@ -122,7 +122,7 @@ def main(how_many):
     gpu_times, totals, same_order, same_pages, new_scores, old_scores = [], [], 0, 0, [], []
     for i in chosen:
         q, old = questions[i], saved[questions[i]["q_id"], "page_images"]
-        result, gpu_1, total_1 = call(space, "embed_question", q["question"])
+        result, gpu_1, total_1 = call(space, "embed_question", q["question"], [])
         vectors = unpack(result["vectors"])
         text = bm25.search(client, [q], False)[0]
         images = colqwen2_pages.search(client, [q], [vectors])[0]

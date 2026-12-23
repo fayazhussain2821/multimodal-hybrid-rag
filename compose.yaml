@@ -1,6 +1,32 @@
+# The backend and its database on your computer:
+#
+#     docker compose up --build          start
+#     docker compose down                stop, the data stays
+#     docker compose down --volumes      stop and delete the data
+
 services:
   backend:
     build: .
     env_file: .env # stays on your computer, it is never copied into the image
+    environment:
+      DATABASE_URL: postgresql://rag:rag@database/rag
     ports:
       - "127.0.0.1:8000:8000"
+    depends_on:
+      database:
+        condition: service_healthy
+
+  database:
+    image: postgres:17-alpine
+    environment: # only for this computer: nobody outside can reach this database
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: rag
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: pg_isready --username rag --host localhost
+      interval: 2s
+      retries: 30
+
+volumes:
+  database:

@@ -1,4 +1,4 @@
-"""Tests for the backend. They need no internet: Qdrant runs in memory and the GPU service is fake.
+"""Tests for the backend. They need no internet, see conftest.py.
 
     uv run pytest
 """
@@ -6,81 +6,15 @@
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
+from types import SimpleNamespace
 
 import numpy as np
 import pymupdf
 import pytest
-from fastapi.testclient import TestClient
-from qdrant_client import QdrantClient
-from sqlalchemy import create_engine, update
-from sqlalchemy.pool import StaticPool
+from sqlalchemy import update
 
 from backend import database, gpu, main, search
-
-CASH = "The company reports cash flow from operating activities of 500 million dollars this year"
-STAFF = "The number of employees grew in every region and reached a new record in the last quarter"
-
-
-def make_pdf(*texts, **options):
-    with pymupdf.open() as pdf:
-        for text in texts:
-            pdf.new_page().insert_text((50, 50), text, fontsize=8)
-        return pdf.tobytes(**options)
-
-
-class FakeGpu:
-    """Page number i of an upload and the question "page i" get the same vector, so they match."""
-
-    def __init__(self):
-        self.pages = 0
-        self.last_answer = None
-
-    @staticmethod
-    def vector(number):
-        return np.eye(128, dtype=np.float32)[[number]]
-
-    def embed_pages(self, pictures):
-        vectors = [self.vector(self.pages + i) for i in range(len(pictures))]
-        self.pages += len(pictures)
-        return vectors
-
-    def embed_question(self, question):
-        digits = "".join(c for c in question if c.isdigit())
-        return self.vector(int(digits) if digits else 99)
-
-    def answer(self, question, pictures, name):
-        self.last_answer = (question, len(pictures), name)
-        return "Answer: 500 million\nSource: 1"
-
-
-@pytest.fixture
-def fake_gpu(monkeypatch):
-    fake = FakeGpu()
-    for name in ("embed_pages", "embed_question", "answer"):
-        monkeypatch.setattr(gpu, name, getattr(fake, name))
-    return fake
-
-
-@pytest.fixture
-def qdrant(monkeypatch):
-    client = QdrantClient(":memory:")
-    monkeypatch.setattr(search, "client", lambda: client)
-    return client
-
-
-@pytest.fixture
-def api(monkeypatch, fake_gpu, qdrant):
-    engine = create_engine(
-        "sqlite://", poolclass=StaticPool, connect_args={"check_same_thread": False}
-    )
-    monkeypatch.setattr(main, "engine", engine)
-    database.Session.configure(bind=engine)
-    with TestClient(main.app) as client:
-        yield client
-
-
-def upload(api, data, name="report_2020.pdf"):
-    return api.post("/documents", files={"file": (name, data, "application/pdf")})
+from tests.conftest import CASH, STAFF, make_pdf, upload
 
 
 def points(qdrant):
@@ -138,7 +72,7 @@ def test_bad_files_are_refused(api, qdrant, data, status):
     assert points(qdrant) == (0, 0)
 
 
-@pytest.mark.parametrize("question", ["", "   ", "x" * 1001])
+@pytest.mark.parametrize("question", ["", "   ", "x" * 1001, "a\0b"])
 def test_bad_questions_are_refused(api, question):
     url = f"/documents/{upload(api, make_pdf(CASH)).json()['id']}"
     assert api.post(f"{url}/questions", json={"question": question}).status_code == 422
@@ -168,7 +102,7 @@ def test_gpu_errors_become_clear_messages(api, monkeypatch, message, status):
     broken = lambda: Broken()  # noqa: E731
     broken.cache_clear = lambda: None
     monkeypatch.setattr(gpu, "service", broken)
-    monkeypatch.setattr(gpu, "embed_question", lambda q: gpu.call("embed_question", q))
+    monkeypatch.setattr(gpu, "embed_question", lambda *inputs: gpu.call("embed_question", *inputs))
     reply = api.post(f"{url}/questions", json={"question": "cash"})
     assert reply.status_code == status
     assert message not in reply.text  # no internal details for visitors
@@ -188,6 +122,70 @@ def test_gpu_calls_wait_in_a_line(monkeypatch):
     monkeypatch.setattr(gpu.service, "cache_clear", lambda: None, raising=False)
     with ThreadPoolExecutor(5) as visitors:
         assert list(visitors.map(lambda i: gpu.call("embed_question", i), range(10))) == list(range(10))
+
+
+def test_follow_up_questions_use_the_chat(api, fake_gpu):
+    url = f"/documents/{upload(api, make_pdf(STAFF, CASH)).json()['id']}"
+    first = api.post(f"{url}/questions", json={"question": "What is the cash flow?"}).json()
+    assert fake_gpu.last_history == []
+    assert first["search_question"] == first["question"]
+
+    second = api.post(f"{url}/questions", json={"question": "And last year?"}).json()
+    assert fake_gpu.last_history == [["What is the cash flow?", "500 million"]]
+    assert second["question"] == "And last year?"
+    assert second["search_question"] == "What is the cash flow? And last year?"
+    assert fake_gpu.last_answer[0] == second["search_question"]
+    assert second["pages"][0] == 2  # "cash flow" comes from the chat
+
+    assert api.get(f"{url}/messages").json() == [first, second]
+
+
+def test_memory_is_short_and_can_be_cleared(api, fake_gpu):
+    url = f"/documents/{upload(api, make_pdf(CASH)).json()['id']}"
+    for number in range(main.MEMORY + 2):
+        api.post(f"{url}/questions", json={"question": f"cash {number}"})
+    assert [q for q, _ in fake_gpu.last_history] == ["cash 1", "cash 2", "cash 3"]
+
+    assert api.delete(f"{url}/messages").status_code == 204
+    assert api.get(f"{url}/messages").json() == []
+    api.post(f"{url}/questions", json={"question": "cash"})
+    assert fake_gpu.last_history == []
+
+
+def test_chats_are_separate_and_deleted_with_their_pdf(api, fake_gpu):
+    first = f"/documents/{upload(api, make_pdf(CASH)).json()['id']}"
+    second = f"/documents/{upload(api, make_pdf(CASH)).json()['id']}"
+    api.post(f"{first}/questions", json={"question": "cash"})
+    api.post(f"{second}/questions", json={"question": "cash"})
+    assert fake_gpu.last_history == []  # it does not know the other chat
+
+    assert api.delete(first).status_code == 204
+    assert len(api.get(f"{second}/messages").json()) == 1
+    with database.Session() as db:
+        assert db.query(database.Message).count() == 1
+
+
+def test_a_failed_answer_is_not_saved(api, monkeypatch):
+    def no_time_left(*inputs):
+        raise gpu.QuotaError("No GPU time left")
+
+    url = f"/documents/{upload(api, make_pdf(CASH)).json()['id']}"
+    monkeypatch.setattr(gpu, "answer", no_time_left)
+    assert api.post(f"{url}/questions", json={"question": "cash"}).status_code == 429
+    assert api.get(f"{url}/messages").json() == []
+
+
+def test_document_deleted_while_answering(api, monkeypatch):
+    document = upload(api, make_pdf(CASH)).json()["id"]
+
+    def slow_answer(*inputs):
+        main.delete_document_data(document)
+        return "Answer: too late"
+
+    monkeypatch.setattr(gpu, "answer", slow_answer)
+    assert api.post(f"/documents/{document}/questions", json={"question": "cash"}).status_code == 404
+    with database.Session() as db:
+        assert db.query(database.Message).count() == 0
 
 
 def test_old_documents_are_deleted(api, qdrant):
@@ -219,3 +217,57 @@ def test_delete_during_processing(api, qdrant, monkeypatch):
     monkeypatch.setattr(gpu, "embed_pages", deleted_meanwhile)
     upload(api, make_pdf(CASH))
     assert points(qdrant) == (0, 0)
+
+
+def test_key_protects_everything_except_health(api, monkeypatch):
+    document = upload(api, make_pdf(CASH)).json()["id"]
+    monkeypatch.setenv("BACKEND_KEY", "secret")
+    paths = [route.path for route in main.documents.routes]
+    assert len(paths) == 7
+    for route in main.documents.routes:
+        url = route.path.format(document_id=document, number=1)
+        for headers in ({}, {"X-API-Key": "wrong"}, {"X-API-Key": "é".encode()}):
+            assert api.request(next(iter(route.methods)), url, headers=headers).status_code == 401
+    assert api.get("/health").status_code == 200
+    assert api.get(f"/documents/{document}", headers={"X-API-Key": "secret"}).status_code == 200
+
+
+def test_question_limit(api, monkeypatch):
+    monkeypatch.setattr(main, "MAX_QUESTIONS", 2)
+    url = f"/documents/{upload(api, make_pdf(CASH)).json()['id']}"
+
+    def ask():
+        return api.post(f"{url}/questions", json={"question": "cash"}).status_code
+
+    def broken(*inputs):
+        raise gpu.GpuError("Not available")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(gpu, "answer", broken)
+        assert ask() == 503  # does not count
+    assert ask() == 200
+    api.delete(f"{url}/messages")  # a new chat does not reset the limit
+    assert ask() == 200
+    assert ask() == 429
+    assert api.get(url).json()["questions"] == 2
+
+
+def test_waits_for_a_sleeping_gpu_service(monkeypatch):
+    stages = iter(["SLEEPING", "RUNNING_APP_STARTING", "RUNNING"])
+    visits = []
+    monkeypatch.setattr(
+        gpu, "get_space_runtime", lambda space, token: SimpleNamespace(stage=next(stages))
+    )
+    monkeypatch.setattr(gpu.httpx, "get", lambda address, **options: visits.append(address))
+    monkeypatch.setattr(gpu.time, "sleep", lambda seconds: None)
+    gpu.wait_until_awake("Name/my_space", "token")
+    assert visits == ["https://name-my-space.hf.space"]
+    assert list(stages) == []
+
+
+def test_does_not_wait_for_a_broken_gpu_service(monkeypatch):
+    monkeypatch.setattr(
+        gpu, "get_space_runtime", lambda space, token: SimpleNamespace(stage="RUNTIME_ERROR")
+    )
+    with pytest.raises(TimeoutError):
+        gpu.wait_until_awake("name/space", "token")

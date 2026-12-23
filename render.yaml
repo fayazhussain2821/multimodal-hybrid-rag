@@ -1,0 +1,24 @@
+# The backend on Render (free plan). In Render: New > Blueprint, then choose this repository.
+# Render asks for the values with "sync: false". They are never stored on GitHub.
+
+services:
+  - type: web
+    name: multimodal-hybrid-rag
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass # only put a new version online if all tests pass
+    envVars:
+      - key: HF_SPACE
+        value: Babblu2821/multimodal-rag-gpu
+      - key: HF_TOKEN
+        sync: false
+      - key: QDRANT_URL
+        sync: false
+      - key: QDRANT_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: BACKEND_KEY # Render invents this one. The website needs the same value.
+        generateValue: true

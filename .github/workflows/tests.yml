@@ -1,0 +1,29 @@
+# GitHub runs all tests after every push, once with SQLite and once with a real PostgreSQL.
+# Render waits for this result before it puts a new version online.
+name: tests
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 2s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pipx install uv
+      - run: uv sync --locked --python 3.12
+      - run: uv run pytest
+      - run: uv run pytest tests/test_backend.py
+        env:
+          TEST_DATABASE_URL: postgresql+psycopg://postgres:test@localhost:5432/postgres
+      - run: docker build .
