@@ -14,9 +14,8 @@ from collections import defaultdict
 import bm25
 import dense
 from utils.evaluation import chunks_to_pages, evaluate, load_questions
+from utils.fusion import RRF_K
 from utils.vector_db import get_client, load_chunks
-
-RRF_K = 60  # the usual value, from the original RRF paper
 
 
 # --------------------------------------------------------------

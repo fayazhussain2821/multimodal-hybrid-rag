@@ -3,9 +3,35 @@ name = "multimodal-hybrid-rag"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
+    "gradio-client>=2.7",
     "huggingface-hub>=2.8.0",
     "pymupdf>=2.3",
     "python-dotenv>=1.2.4",
     "qdrant-client>=1.20.1",
     "streamlit>=1.68.0",
 ]
+
+[dependency-groups]
+# Only what the live backend needs, so that the Docker image stays small
+backend = [
+    "fastapi>=0.168",
+    "gradio-client>=2.7",
+    "numpy>=2",
+    "pillow>=12",
+    "psycopg[binary]>=3.3",
+    "pymupdf>=2.3",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.37",
+    "qdrant-client>=1.20.1",
+    "sqlalchemy>=2.1",
+    "uvicorn>=0.58",
+]
+dev = [
+    { include-group = "backend" },
+    "httpx>=0.28",
+    "pytest>=9",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

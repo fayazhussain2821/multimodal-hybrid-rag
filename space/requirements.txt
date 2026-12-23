@@ -1,0 +1,4 @@
+torch==2.13.0
+torchvision
+transformers==5.27.1
+sentence-transformers[image]==6.3.0

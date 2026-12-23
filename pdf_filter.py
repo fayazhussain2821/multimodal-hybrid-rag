@@ -18,8 +18,8 @@ import re
 import bm25
 import colqwen2_pages
 from clip_pages import evaluate_pages, list_pages
-from multimodal import combine
 from utils.evaluation import TOP_K, chunks_to_pages, load_questions
+from utils.fusion import combine
 from utils.vector_db import get_client, load_chunks
 
 # Facts from the first page of each financial report: the company and its financial year.

@@ -1,0 +1,9 @@
+# Send nothing to Docker except what the Dockerfile copies
+*
+!pyproject.toml
+!uv.lock
+!bm25.py
+!prepare_chunks.py
+!utils
+!backend
+**/__pycache__

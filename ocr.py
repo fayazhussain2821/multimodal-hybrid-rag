@@ -25,9 +25,9 @@ import colqwen2_pages
 from answers import SETUPS, check
 from clip_pages import evaluate_pages, list_pages
 from compare import likely_range
-from multimodal import combine
 from prepare_chunks import MIN_PAGE_WORDS, split_page
 from utils.evaluation import chunks_to_pages, load_questions
+from utils.fusion import combine
 from utils.pdf_sets import DATA_DIR, PDF_DIR, RESULTS_DIR, SCANNED_PDFS, SUFFIX
 from utils.vector_db import BM25_VECTOR, get_client, load_chunks
 

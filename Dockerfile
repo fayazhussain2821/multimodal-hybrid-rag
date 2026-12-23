@@ -1,0 +1,23 @@
+# The backend in one image. The two big models are not in here, they run on Hugging Face.
+#
+#     docker compose up --build
+
+FROM python:3.12-slim
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /bin/uv
+WORKDIR /app
+ENV PYTHONUNBUFFERED=1 UV_COMPILE_BYTECODE=1 UV_LINK_MODE=copy PATH="/app/.venv/bin:$PATH"
+
+# Packages first: Docker reuses this step as long as the versions don't change
+COPY pyproject.toml uv.lock ./
+RUN uv sync --locked --only-group backend --no-cache
+
+COPY bm25.py prepare_chunks.py ./
+COPY utils utils
+COPY backend backend
+
+# The server doesn't need to be an administrator
+RUN useradd --create-home app && chown app /app
+USER app
+
+EXPOSE 8000
+CMD ["sh", "-c", "exec uvicorn backend.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

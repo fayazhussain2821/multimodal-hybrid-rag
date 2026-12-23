@@ -8,13 +8,13 @@ that the real system produced and saved, for 288 questions about 20 PDFs.
 
 import html
 import json
-import re
 from pathlib import Path
 
 import pymupdf
 import streamlit as st
 
 from answers import is_not_found
+from utils.answer_text import split_answer
 
 # Each PDF set: its results and its PDFs
 SETS = [
@@ -76,15 +76,6 @@ def page_picture(doc_name, page_id):
                 zoom = 1200 / pdf[page_id].rect.width  # every picture is 1,200 pixels wide
                 return pdf[page_id].get_pixmap(matrix=pymupdf.Matrix(zoom, zoom)).tobytes("png")
     return None
-
-
-def split_answer(text):
-    """The model replies "Answer: ... Source: 2". Returns the answer and the page place (1 to 5)."""
-    source = re.search(r"\bsource:\D*(\d+)", text, flags=re.IGNORECASE)
-    answer = re.split(r"\s*\bsource:", text, flags=re.IGNORECASE)[0]
-    answer = re.sub(r"^\s*answer:\s*", "", answer, flags=re.IGNORECASE).strip()
-    place = int(source.group(1)) if source else None
-    return answer, place
 
 
 # --------------------------------------------------------------
