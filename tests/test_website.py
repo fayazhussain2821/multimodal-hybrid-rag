@@ -13,6 +13,8 @@ from website import api as website_api
 @pytest.fixture
 def site(api, monkeypatch):
     monkeypatch.setattr(website_api, "client", lambda: api)
+    # It runs in its own thread, and must not use the test server while that one shuts down
+    monkeypatch.setattr(website_api, "wake_up", lambda: None)
 
     def page():
         from website import chat
@@ -118,6 +120,19 @@ def test_backend_is_asleep(site, monkeypatch):
     site.run()
     assert not site.exception
     assert "try again in a minute" in all_text(site)
+
+
+def test_wake_up_never_fails(monkeypatch):
+    visited = []
+
+    def refuse(request):
+        visited.append(request.url.path)
+        raise httpx.ConnectError("refused")
+
+    client = httpx.Client(base_url="http://test", transport=httpx.MockTransport(refuse))
+    monkeypatch.setattr(website_api, "client", lambda: client)
+    website_api.wake_up()
+    assert visited == ["/health"]
 
 
 def test_question_limit_is_visible(site, api, monkeypatch):
